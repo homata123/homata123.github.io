@@ -1,5 +1,27 @@
 [
   {
+    "ts": "2026-11-29T20:49:59+07:00",
+    "flow": "facebook",
+    "category": "Bảng tin cư dân",
+    "title": "Dịch vụ giặt là trong khu: giặt sấy, xử lý rèm mốc, giặt tối lấy trong ngày",
+    "summary": "Một dịch vụ giặt là trong khu nhận giặt sấy quần áo và xử lý rèm bị mốc ố trên máy công nghiệp; giặt buổi tối có thể lấy trong ngày, rèm tháo buổi sáng được giặt trắng và mang trả lại.",
+    "content": "Dịch vụ giặt là trong khu nhận giặt sấy trên máy công nghiệp, xử lý trắng sáng quần áo và rèm cửa bị mốc ố.\nGiặt buổi tối có thể lấy được trong ngày; rèm tháo buổi sáng được giặt sạch và mang trả lại vào hôm sau.\nThông tin liên hệ nằm trong bài gốc tại group.",
+    "url": "https://facebook.com/groups/1770535389850168/permalink/4800224966881180/",
+    "image": null,
+    "source": "Chợ cư dân"
+  },
+  {
+    "ts": "2026-11-29T20:08:48+07:00",
+    "flow": "facebook",
+    "category": "Bảng tin cư dân",
+    "title": "Menu ăn sáng thứ 2 (30/11): ngô luộc, cháo, bánh bao nóng — ship treo cửa",
+    "summary": "Một sạp trong chợ khu nhận đặt đồ ăn sáng thứ 2 (30/11): ngô ngọt luộc, cháo dưỡng nhan, cháo trai, set ngô khoai trứng, trứng gà luộc, cơm nắm và bánh bao nóng các vị; ship treo cửa.",
+    "content": "Menu ăn sáng thứ 2 (30/11), ship treo cửa:\nNgô ngọt luộc 45k/5 bắp; cháo dưỡng nhan 25k/suất; cháo trai 25k/suất; set ngô khoai trứng 17k/suất; trứng gà luộc 6k/quả; cơm nắm tam giác 10k.\nBánh bao nóng: bò ngô phomai 32k/2 cái; xá xíu phomai, xúc xích phomai, gà nấm phomai 30k/2 cái; truyền thống 28k/2 cái.\nThông tin liên hệ nằm trong bài gốc tại group.",
+    "url": "https://facebook.com/groups/1770535389850168/permalink/4800173096886367/",
+    "image": null,
+    "source": "Chợ cư dân"
+  },
+  {
     "ts": "2026-11-29T20:28:48+07:00",
     "flow": "facebook",
     "category": "Bảng tin cư dân",
@@ -3276,27 +3298,5 @@
     "url": "https://home.deepl.com/en/press-release/aure-v2",
     "image": null,
     "source": "DeepL"
-  },
-  {
-    "ts": "2026-11-27T10:00:00+07:00",
-    "flow": "internet",
-    "category": "AI & Công nghệ",
-    "title": "JetBrains phát hành Mellum 2.1 Instruct, model code mở 12B chạy được trên máy cá nhân",
-    "summary": "Mellum 2.1 Instruct (Apache 2.0) trả lời trực tiếp không chain-of-thought, tiết kiệm ~45% token so với bản Thinking; SWE-bench Verified 40,4%, gấp đôi bản trước; có bản GGUF chạy local qua llama.cpp/Ollama.",
-    "content": "JetBrains phát hành Mellum 2.1 Instruct ngày 26/11 — mô hình code mở 12 tỷ tham số dạng mixture-of-experts (chỉ 2,5 tỷ tham số hoạt động mỗi token), giấy phép Apache 2.0.\nKhác bản Thinking, bản Instruct trả lời trực tiếp không trình bày chuỗi suy luận, tiết kiệm khoảng 45% token và giảm độ trễ — phù hợp làm sub-agent trong hệ thống coding agent, vòng lặp công cụ, sửa lỗi nhỏ và hỏi đáp về codebase.\nĐiểm SWE-bench Verified đạt 40,4%, gấp đôi bản Mellum 2 Instruct trước (20,2%); cửa sổ ngữ cảnh 131.072 token. Model có cả bản GGUF để chạy trên máy cá nhân qua llama.cpp, Ollama và LM Studio.",
-    "url": "https://blog.jetbrains.com/ai/2026/11/mellum2-1-instruct-is-out-bringing-faster-answers-for-coding-agents/",
-    "image": "https://blog.jetbrains.com/wp-content/uploads/2026/11/mellum2.1-instruct-cover-2560x1440-jetbrains-nvidia-1.png",
-    "source": "JetBrains Blog"
-  },
-  {
-    "ts": "2026-11-27T10:00:00+07:00",
-    "flow": "internet",
-    "category": "AI & Công nghệ",
-    "title": "OpenAI gộp hạn mức ChatGPT và Codex thành một từ tháng 12",
-    "summary": "Từ tháng 12, gói Plus, Pro và Business dùng chung một hạn mức tính theo token cho cả ChatGPT lẫn coding agent Codex; Instant Chat không tính vào hạn mức. Triển khai bắt đầu từ 24/11 với gói Pro.",
-    "content": "OpenAI gộp hạn mức sử dụng của ChatGPT và Codex thành một từ tháng 12/2026: các gói Plus, Pro và Business sẽ dùng chung một hạn mức tính theo token cho cả trò chuyện ChatGPT lẫn coding agent Codex.\nĐiều này có nghĩa dùng Codex nặng buổi sáng sẽ làm giảm hạn mức ChatGPT buổi chiều và ngược lại; mức tiêu thụ tùy thuộc vào model được chọn và độ phức tạp của tác vụ. Chế độ Instant Chat (trả lời nhanh) không tính vào hạn mức.\nViệc triển khai bắt đầu từ 24/11 với gói Pro. Đây là thay đổi đáng chú ý nối tiếp việc OpenAI sửa lỗi tính phí GPT-6.2 khiến người dùng chạm giới hạn nhanh hơn, mà bản tin 07:00 hôm nay đã đưa.",
-    "url": "https://cryptobriefing.com/openai-merges-chatgpt-chat-work-usage-limits/",
-    "image": "https://static.cryptobriefing.com/wp-content/uploads/2026/11/25150654/library-openai-merges-chatgpt-chat-and-work-tabs-adds-shared-usa-800x450.jpg",
-    "source": "Crypto Briefing"
   }
 ]
