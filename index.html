@@ -141,6 +141,29 @@
   .ytsec{font-family:"Newsreader",Georgia,serif;font-weight:700;font-size:20px;margin:22px 0 12px}
   .expandbtn{margin-top:16px;border:1px solid var(--ink);background:none;color:var(--ink);font-family:inherit;font-size:13.5px;font-weight:600;padding:9px 16px;border-radius:6px;cursor:pointer}
 
+  /* ---------- Facebook phone lookup tab ---------- */
+  .fbview h2{font-family:"Newsreader",Georgia,serif;font-weight:700;font-size:25px;margin:0 0 4px}
+  .fbform{display:flex;gap:10px;flex-wrap:wrap;margin:6px 0 18px}
+  .fbform input{flex:1;min-width:200px;font-family:inherit;font-size:15px;padding:10px 12px;border:1px solid var(--line);border-radius:6px;background:var(--paper);color:var(--ink)}
+  .fbform input:focus{outline:none;border-color:var(--ink)}
+  .fbform button{border:none;background:var(--ink);color:var(--paper);font-family:inherit;font-size:14px;font-weight:600;padding:10px 18px;border-radius:6px;cursor:pointer}
+  .fbform button:hover{background:var(--accent)}
+  .fbform button:disabled{opacity:.5;cursor:wait}
+  .fbcard{border:1px solid var(--line);border-radius:8px;padding:16px 18px;margin:0 0 14px}
+  .fbcard .fbname{font-family:"Newsreader",Georgia,serif;font-weight:700;font-size:21px;margin:0 0 6px}
+  .fbcard .fbmeta{font-size:13.5px;color:var(--ink-soft);margin:0 0 10px}
+  .fblink{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .fblink a{color:var(--accent);font-weight:600;word-break:break-all}
+  .copybtn{border:1px solid var(--line);background:none;color:var(--ink-soft);font-family:inherit;font-size:12.5px;font-weight:600;padding:4px 10px;border-radius:5px;cursor:pointer}
+  .copybtn:hover{border-color:var(--ink);color:var(--ink)}
+  .fbraw{background:var(--rail);border-radius:6px;padding:12px 14px;font-family:ui-monospace,Consolas,monospace;font-size:12.5px;line-height:1.5;white-space:pre-wrap;word-break:break-all;margin:0 0 6px;max-height:360px;overflow:auto;color:var(--ink)}
+  .fberr{color:var(--accent);font-size:13.5px;margin:0 0 12px}
+  .fbhist tr.clickable{cursor:pointer}
+  .fbhist tr.clickable:hover td{color:var(--ink)}
+  .fbhist td a{color:var(--accent);word-break:break-all}
+  .stattable.fbhist td:first-child{font-weight:400;color:var(--ink-soft)}
+  .fbhist td.fbn{color:var(--ink);font-weight:600}
+
   /* ---------- Visitor stats tab ---------- */
   .statsview h2{font-family:"Newsreader",Georgia,serif;font-weight:700;font-size:25px;margin:0}
   .statshead{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:4px}
@@ -292,6 +315,7 @@
 <script>
 const YTCAT = "YouTube Favorite & Live";
 const STATCAT = "Lượt ghé thăm";
+const FBCAT = "Tìm Facebook";
 const CATS = ["Tất cả","AI & Công nghệ","Bảo mật","Khoa học","Game","Video",YTCAT,"Facebook","Bảng tin cư dân"];
 const CATCOLOR = {
   "AI & Công nghệ":"#205E3B",
@@ -405,6 +429,10 @@ function render(){
   if (activeCat === STATCAT){
     main.innerHTML = statsViewHtml();
     if (!statsData && !statsLoading) loadStats();
+    return;
+  }
+  if (activeCat === FBCAT){
+    main.innerHTML = fbViewHtml();
     return;
   }
   if (activeCat === YTCAT){
@@ -620,6 +648,129 @@ async function loadStats(manual){
   renderStats();
 }
 
+// ---- Facebook phone lookup tab (via /api/fb-phone → fbnumber.com) ----
+// Recent lookups (max 50) are kept only in this browser's localStorage.
+const FBHIST_KEY = "fbLookupHistory", FBHIST_MAX = 50;
+let fbPhone = "", fbLoading = false, fbError = "", fbLast = null; // fbLast = {phone, status, raw, parsed, ts}
+function fbHistLoad(){
+  try { const a = JSON.parse(localStorage.getItem(FBHIST_KEY) || "[]"); return Array.isArray(a) ? a : []; }
+  catch (e) { return []; }
+}
+function fbHistSave(list){
+  try { localStorage.setItem(FBHIST_KEY, JSON.stringify(list.slice(0, FBHIST_MAX))); } catch (e) {}
+}
+function fbInfo(parsed){
+  // Upstream nests the person under data.data; tolerate a flatter shape too.
+  const d = parsed && parsed.data;
+  const p = d && (d.data || d);
+  return (p && typeof p === "object" && (p.name || p.linkFb)) ? p : null;
+}
+function fbSafeLink(u){ return /^https?:\/\//i.test(u || "") ? u : ""; }
+function escAttr(t){ return esc(t).replace(/"/g, "&quot;").replace(/'/g, "&#39;"); }
+function fbLinkHtml(u){
+  const link = fbSafeLink(u);
+  if (!link) return `<span class="ytsub">—</span>`;
+  return `<span class="fblink"><a href="${escAttr(link)}" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">${esc(link)}</a><button class="copybtn" data-copy="${escAttr(link)}" onclick="event.stopPropagation();fbCopy(this, this.dataset.copy)">Sao chép</button></span>`;
+}
+function fbCopy(btn, text){
+  const done = () => { const o = btn.textContent; btn.textContent = "Đã chép ✓"; setTimeout(() => { btn.textContent = o; }, 1400); };
+  if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done, () => fbCopyFallback(text, done));
+  else fbCopyFallback(text, done);
+}
+function fbCopyFallback(text, done){
+  const ta = document.createElement("textarea"); ta.value = text; ta.style.position = "fixed"; ta.style.opacity = "0";
+  document.body.appendChild(ta); ta.select();
+  try { document.execCommand("copy"); done(); } catch (e) {}
+  ta.remove();
+}
+function fbPretty(raw){
+  try { return JSON.stringify(JSON.parse(raw), null, 2); } catch (e) { return raw; }
+}
+function fbCardHtml(entry){
+  const p = fbInfo(entry.parsed);
+  if (!p) return "";
+  const meta = [p.gender, p.location, p.number].filter(Boolean).map(esc).join(" · ");
+  return `<div class="fbcard"><div class="fbname">${esc(p.name || "(không có tên)")}</div>${meta ? `<div class="fbmeta">${meta}</div>` : ""}${fbLinkHtml(p.linkFb)}</div>`;
+}
+function fbViewHtml(){
+  let h = `<div class="fbview"><h2>Tìm Facebook theo số điện thoại</h2>
+  <p class="ytsub">Tra cứu qua fbnumber.com. Danh sách ${FBHIST_MAX} truy vấn gần nhất chỉ lưu trong trình duyệt này.</p>
+  <form class="fbform" onsubmit="event.preventDefault();fbLookup()">
+    <input id="fbphone" type="tel" inputmode="tel" placeholder="Nhập số điện thoại, ví dụ 0368130149" value="${escAttr(fbPhone)}" autocomplete="off">
+    <button type="submit" ${fbLoading ? "disabled" : ""}>${fbLoading ? "Đang tra…" : "Tìm"}</button>
+  </form>`;
+  if (fbError) h += `<p class="fberr">${esc(fbError)}</p>`;
+  if (fbLast){
+    h += fbCardHtml(fbLast);
+    h += `<h3 class="statssec">Response${fbLast.status ? ` (HTTP ${fbLast.status})` : ""}</h3><pre class="fbraw">${esc(fbPretty(fbLast.raw))}</pre>`;
+  }
+  const hist = fbHistLoad();
+  h += `<div class="statshead" style="margin-top:22px"><h3 class="statssec" style="margin:0">Truy vấn gần đây (${hist.length}/${FBHIST_MAX})</h3>${hist.length ? `<button class="expandbtn" style="margin-top:0" onclick="fbClearHist()">Xóa lịch sử</button>` : ""}</div>`;
+  if (!hist.length) h += `<p class="ytsub">Chưa có truy vấn nào.</p>`;
+  else h += `<table class="stattable fbhist"><thead><tr><th>Thời gian</th><th>Số điện thoại</th><th>Tên FB</th><th>Link</th></tr></thead><tbody>${
+    hist.map((e, i) => { const p = fbInfo(e.parsed) || {};
+      return `<tr class="clickable" tabindex="0" onclick="openFbHist(${i})" onkeydown="if(event.key==='Enter')openFbHist(${i})"><td>${fullDate(e.ts)}</td><td>${esc(e.phone)}</td><td class="fbn">${esc(p.name || "—")}</td><td>${fbLinkHtml(p.linkFb)}</td></tr>`;
+    }).join("")
+  }</tbody></table>`;
+  return h + `</div>`;
+}
+function renderFb(){
+  if (activeCat !== FBCAT) return;
+  const main = document.getElementById("main");
+  if (main) main.innerHTML = fbViewHtml();
+}
+async function fbLookup(){
+  if (fbLoading) return;
+  const inp = document.getElementById("fbphone");
+  fbPhone = (inp ? inp.value : fbPhone).trim();
+  if (!/^\+?\d{9,15}$/.test(fbPhone.replace(/[\s.\-()]/g, ""))){
+    fbError = "Số điện thoại không hợp lệ (9-15 chữ số)."; renderFb(); return;
+  }
+  fbLoading = true; fbError = ""; renderFb();
+  try {
+    const r = await fetch("/api/fb-phone", { method: "POST", cache: "no-store", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ phone: fbPhone }) });
+    const raw = await r.text();
+    let parsed = null; try { parsed = JSON.parse(raw); } catch (e) {}
+    fbLast = { phone: fbPhone, status: r.status, raw: raw, parsed: parsed, ts: new Date().toISOString() };
+    if (!r.ok) fbError = "Yêu cầu thất bại (HTTP " + r.status + ").";
+    else if (parsed && parsed.ok === false) fbError = "Không tìm thấy hoặc dịch vụ từ chối — xem response bên dưới.";
+    const hist = fbHistLoad();
+    hist.unshift(fbLast);
+    fbHistSave(hist);
+  } catch (e) {
+    fbError = "Không gọi được máy chủ tra cứu (" + e.message + ").";
+  }
+  fbLoading = false;
+  renderFb();
+}
+function fbClearHist(){
+  if (!confirm("Xóa toàn bộ lịch sử tra cứu trong trình duyệt này?")) return;
+  try { localStorage.removeItem(FBHIST_KEY); } catch (e) {}
+  renderFb();
+}
+function openFbHist(i){
+  const e = fbHistLoad()[i]; if (!e) return;
+  const p = fbInfo(e.parsed) || {};
+  const rows = [["Số đã nhập", e.phone], ["Số chuẩn hoá", p.number || (e.parsed && e.parsed.phone)], ["Tên", p.name], ["Giới tính", p.gender], ["Nơi ở", p.location],
+    ["Lượt còn lại", e.parsed && e.parsed.left != null ? String(e.parsed.left) : ""], ["Thời gian", fullDate(e.ts)], ["HTTP", e.status ? String(e.status) : ""]]
+    .filter(x => x[1]);
+  document.getElementById("dialog").innerHTML = `
+    <button class="closebtn" onclick="closeItem()" aria-label="Đóng">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <div class="dbody">
+      <span class="catmark"><span class="sq" style="background:#2B4C9A"></span>${FBCAT}</span>
+      <h2>${esc(p.name || e.phone)}</h2>
+      <table class="stattable" style="margin:10px 0 14px"><tbody>${rows.map(x => `<tr><td>${esc(x[0])}</td><td>${esc(x[1])}</td></tr>`).join("")}
+        <tr><td>Link FB</td><td>${fbLinkHtml(p.linkFb)}</td></tr></tbody></table>
+      <h3 class="statssec">Response</h3><pre class="fbraw">${esc(fbPretty(e.raw || ""))}</pre>
+      ${fbSafeLink(p.linkFb) ? `<div class="dactions"><a class="btn" href="${escAttr(fbSafeLink(p.linkFb))}" target="_blank" rel="noopener noreferrer">Mở Facebook</a></div>` : ""}
+    </div>`;
+  document.getElementById("overlay").classList.add("open");
+  document.body.style.overflow = "hidden";
+  document.getElementById("overlay").scrollTop = 0;
+}
+
 function loadYt(){
   return fetch("youtube.json", {cache:"no-store"})
     .then(r => r.ok ? r.json() : null)
@@ -679,6 +830,11 @@ if (location.hostname === "adas-feed.pages.dev"){
   sb.textContent = STATCAT;
   sb.onclick = () => { activeCat = STATCAT; document.querySelectorAll(".tab").forEach(x => x.classList.toggle("active", x === sb)); render(); };
   tabsEl.appendChild(sb);
+  const fb = document.createElement("button");
+  fb.className = "tab";
+  fb.textContent = FBCAT;
+  fb.onclick = () => { activeCat = FBCAT; document.querySelectorAll(".tab").forEach(x => x.classList.toggle("active", x === fb)); render(); };
+  tabsEl.appendChild(fb);
 }
 document.getElementById("search").addEventListener("input", e=>{ query=e.target.value.trim().toLowerCase(); page=1; listPage=1; render(); });
 
