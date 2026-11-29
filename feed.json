@@ -1,5 +1,38 @@
 [
   {
+    "ts": "2026-11-28T15:48:00+07:00",
+    "flow": "internet",
+    "category": "Bảo mật",
+    "title": "Ứng dụng CIC Hong Kong: dữ liệu khoảng 500.000 công nhân xây dựng có thể đã lộ",
+    "summary": "Construction Industry Council phát hiện truy cập trái phép vào máy chủ ứng dụng CIC APP ngày 27/11, công bố 28/11: dữ liệu có thể gồm tên, ngày sinh, giới tính, số điện thoại và số giấy tờ tùy thân của khoảng 500.000 lao động đã đăng ký (85% tổng số); không có dữ liệu tài chính.",
+    "content": "Construction Industry Council (CIC) — cơ quan theo luật định quản lý lao động xây dựng Hong Kong — cho biết đã phát hiện hoạt động đáng ngờ trên máy chủ của ứng dụng di động CIC APP vào ngày 27/11 và xác nhận có truy cập trái phép vào dữ liệu cá nhân.\nĐiều tra sơ bộ cho thấy vụ việc có thể liên quan tới dữ liệu của khoảng 500.000 công nhân đã đăng ký, gồm tên, ngày sinh, giới tính, số điện thoại và số giấy tờ tùy thân — tương đương khoảng 85% trong tổng số ~587.000 lao động đã đăng ký tính đến tháng 10. CIC khẳng định không có dữ liệu tài chính bị ảnh hưởng.\nCIC đã tạm dừng hoạt động của ứng dụng, thuê chuyên gia pháp y an ninh mạng độc lập, báo cảnh sát và thông báo cho Văn phòng Ủy viên Bảo vệ Dữ liệu Cá nhân cùng Văn phòng Chính sách Số. Các hệ thống khác của CIC và hệ thống chấm công tại công trường vẫn hoạt động bình thường.",
+    "url": "https://clb.org.hk/en/hong-kong/Hong-Kong-construction-app-breach-may-expose-data-of-500-000-2b0730",
+    "image": "https://clb.org.hk/en/static/img/placeholders/clb-hong-kong-1200.jpg",
+    "source": "China Labour Bulletin"
+  },
+  {
+    "ts": "2026-11-28T04:00:00+07:00",
+    "flow": "internet",
+    "category": "Bảo mật",
+    "title": "Bưu điện Hàn Quốc lộ dữ liệu ít nhất 113.855 khách hàng",
+    "summary": "Korea Post xác nhận ngày 28/11: kẻ tấn công từ IP nước ngoài lợi dụng tính năng đổi địa chỉ giao hàng trên cổng bưu điện di động, xem được tên, địa chỉ và số điện thoại người nhận thư bảo đảm gửi trong 17–24/11; con số 113.855 mới chỉ là dữ liệu rà soát của một ngày.",
+    "content": "Korea Post (Bưu điện Hàn Quốc, thuộc Bộ Khoa học và CNTT) xác nhận ngày 28/11 rằng một vụ tấn công mạng vào cổng bưu điện trực tuyến trên di động đã làm lộ thông tin cá nhân của khách hàng.\nKẻ tấn công dùng địa chỉ IP nước ngoài để truy cập tính năng đổi địa điểm giao hàng dành cho người nhận thư bảo đảm, và xem được tên, địa chỉ, số điện thoại của người nhận có thư đang giao trong giai đoạn 17–24/11. Rà soát ban đầu trên dữ liệu của một ngày trong khoảng đó đã xác định 113.855 khách hàng bị ảnh hưởng, gồm cả khách hàng doanh nghiệp; tổng số sau 8 ngày vẫn đang được thống kê và dự kiến công bố khoảng 30/11.\nVụ xâm nhập được phát hiện ngày 25/11. Korea Post đã báo cáo Ủy ban Bảo vệ Thông tin Cá nhân, đề nghị cảnh sát điều tra, tạm dừng dịch vụ đổi địa điểm giao hàng và đăng nhập khách, đồng thời chặn truy cập từ địa chỉ IP nước ngoài vào trang bưu điện di động. Bưu điện cảnh báo khách hàng đề phòng tin nhắn hoặc cuộc gọi giả mạo yêu cầu đổi địa chỉ hay thanh toán thêm phí giao hàng.",
+    "url": "https://www.isec.news/2026/11/29/south-korea-internet-post-office-breach/",
+    "image": "https://www.isec.news/wp-content/uploads/2026/11/wpacg-image-6b0b6b88bde079.63071835.png",
+    "source": "iSec News (dẫn Yonhap)"
+  },
+  {
+    "ts": "2026-11-27T12:00:00+07:00",
+    "flow": "internet",
+    "category": "Bảo mật",
+    "title": "Hệ thống thanh toán Octopus (Hong Kong) bị tấn công, khoảng 30.000 khách hàng và đơn vị chấp nhận thanh toán bị ảnh hưởng",
+    "summary": "Octopus xác nhận vụ tấn công mạng làm lộ dữ liệu khoảng 30.000 người dùng và đơn vị chấp nhận thanh toán (The Standard chi tiết: 7.500 khách hàng + 22.000 đơn vị chấp nhận thanh toán); nhóm tấn công chưa được xác định.",
+    "content": "Octopus — hệ thống thanh toán thông minh được dùng rộng rãi tại Hong Kong — xác nhận đã bị tấn công mạng, làm lộ dữ liệu của khoảng 30.000 khách hàng và đơn vị chấp nhận thanh toán.\nTheo South China Morning Post, vụ tấn công ảnh hưởng khoảng 30.000 người dùng và đơn vị chấp nhận thanh toán; The Standard chi tiết hơn: dữ liệu của 7.500 khách hàng và 22.000 đơn vị chấp nhận thanh toán bị lộ. Mức độ thiệt hại chính xác vẫn chưa được đánh giá đầy đủ.\nNhóm tấn công chưa được xác định và chưa có thông tin về nhóm chịu trách nhiệm. Người dùng được khuyến nghị đổi mật khẩu, theo dõi tài khoản để phát hiện hoạt động đáng ngờ và cảnh giác với các nỗ lực lừa đảo (phishing).",
+    "url": "https://danieljesus.pt/en/2026/11/29/data-breach-octopus-hong-kong/",
+    "image": "https://danieljesus.pt/storage/incidents/inc-420-en-1200w.webp",
+    "source": "Daniel Jesus (tổng hợp SCMP, The Standard, GBHackers News)"
+  },
+  {
     "ts": "2026-11-29T21:24:10+07:00",
     "flow": "facebook",
     "category": "Bảng tin cư dân",
@@ -3265,38 +3298,5 @@
     "url": "https://facebook.com/groups/j2team.community/permalink/3268132130185551/",
     "image": null,
     "source": "J2Team Community"
-  },
-  {
-    "ts": "2026-11-27T11:31:39+07:00",
-    "flow": "facebook",
-    "category": "Bảng tin cư dân",
-    "title": "Rau bắp cải Đà Lạt và cải thảo tươi",
-    "summary": "Một sạp trong chợ khu về tiếp rau bắp cải Đà Lạt và cải thảo: bắp cải 30k/2 cái (hơn 2kg), cải thảo 12k/kg, rau tươi mới được chọn kỹ.",
-    "content": "Một sạp trong chợ khu về tiếp rau bắp cải Đà Lạt ngon: 30k/2 cái, hơn 2kg.\nCải thảo 12k/1kg, một cái to.\nRau tươi mới, được chọn cái không sâu.\nThông tin liên hệ nằm trong bài gốc tại group.",
-    "url": "https://facebook.com/groups/1770535389850168/permalink/4796593463910997/",
-    "image": null,
-    "source": "Chợ cư dân"
-  },
-  {
-    "ts": "2026-11-27T11:30:32+07:00",
-    "flow": "facebook",
-    "category": "Bảng tin cư dân",
-    "title": "Chả cá mối sale 85k/kg",
-    "summary": "Một sạp trong chợ khu sale chả cá mối 85k/kg: làm từ cá mối tươi và thịt xay dẻo, không chất phụ gia, không chất bảo quản; rán, sốt cà chua ăn cơm hay thả lẩu đều ngon.",
-    "content": "Một sạp trong chợ khu sale chả cá mối 85k/kg.\nChả cá làm từ cá mối tươi và thịt xay dẻo, không chất phụ gia, không chất bảo quản.\nRán một đĩa hết veo; trẻ con cũng thích cá viên chiên; sốt cà chua ăn cơm hay thả lẩu đều ngon.\nThông tin liên hệ nằm trong bài gốc tại group.",
-    "url": "https://facebook.com/groups/1770535389850168/permalink/4796592250577785/",
-    "image": null,
-    "source": "Chợ cư dân"
-  },
-  {
-    "ts": "2026-11-27T11:30:10+07:00",
-    "flow": "facebook",
-    "category": "Bảng tin cư dân",
-    "title": "Nem chua vip chuẩn Thanh Hóa",
-    "summary": "Một sạp trong chợ khu bán nem chua chuẩn Thanh Hóa, sản xuất tại quê nhà, không qua trung gian: nem vuông/dài vip 55k/chục, nem nướng 30k/chiếc; nhận đặt nem cối, nem nướng các loại, sỉ/lẻ 24/7.",
-    "content": "Một sạp trong chợ khu bán nem chua vip chuẩn Thanh Hóa, cơ sở sản xuất tại quê nhà Thanh Hóa, không buôn lại qua trung gian, bảo hành chất lượng nem đã 5 năm trong khu.\nGiá nem vuông/dài vip: 55k/chục; nem nướng 1 lạng nhân: 30k/chiếc.\nNhận đặt hàng theo yêu cầu các loại nem cối, nem nướng các loại; sỉ, lẻ nem chua 24/7.\nThông tin liên hệ nằm trong bài gốc tại group.",
-    "url": "https://facebook.com/groups/1770535389850168/permalink/4796591847244492/",
-    "image": null,
-    "source": "Chợ cư dân"
   }
 ]
