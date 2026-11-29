@@ -1,5 +1,82 @@
 [
   {
+    "ts": "2026-11-29T16:00:00+07:00",
+    "flow": "internet",
+    "category": "AI & Công nghệ",
+    "title": "OpenRouter: giá token hiệu dụng giảm 83% trong năm 2026",
+    "summary": "Giá hiệu dụng mỗi triệu token trả phí giảm từ 0,84 USD xuống 0,15 USD; gần một nửa nhờ caching tốt hơn, gần một phần ba nhờ chuyển sang mô hình open-weight rẻ hơn — giá niêm yết cắt chưa tới 1%.",
+    "content": "OpenRouter công bố báo cáo ngày 26/11: giá hiệu dụng mỗi triệu token trả phí trên nền tảng này giảm từ 0,84 USD (đầu tháng 1) xuống 0,15 USD (16/11), tức giảm 83% trong năm 2026.\nĐáng chú ý, gần một nửa mức giảm đến từ caching tốt hơn (-47%), gần một phần ba nhờ người dùng chuyển workload sang các mô hình open-weight rẻ hơn (-30%); các hãng cắt giá niêm yết chỉ đóng góp chưa tới 1%. Lượng token xử lý tăng 44 lần nhưng tổng chi tiêu chỉ tăng 7,6 lần.\nOpenRouter cũng ghi nhận \"nghịch lý Jevons\" đang yếu dần: hệ số co giãn của nhu cầu theo giá rơi từ 5,5 (quý 2) xuống 1,2 (quý 4) — nghĩa là giá rẻ thêm giờ đây gần như không làm tổng chi tiêu tăng nữa. Số liệu chỉ tính lưu lượng trả phí qua OpenRouter, không bao gồm mô hình miễn phí hay bring-your-own-key.",
+    "url": "https://officechai.com/ai/caching-not-price-cuts-drove-the-83-fall-in-price-per-token-on-openrouter-this-year/",
+    "image": "http://officechai.com/wp-content/uploads/2026/11/HYOAzEpbsAAUhED.jpg",
+    "source": "OfficeChai"
+  },
+  {
+    "ts": "2026-11-29T16:00:00+07:00",
+    "flow": "internet",
+    "category": "AI & Công nghệ",
+    "title": "Sakana AI ra mắt Namazu Small — mô hình 30B tham số cho doanh nghiệp Nhật",
+    "summary": "Mô hình 30 tỷ tham số xây dựng trên nền Nvidia Nemotron 3 Nano, hướng tới các công ty Nhật muốn chạy AI trên hạ tầng của mình; chi tiết triển khai on-premise công bố đầu tháng 12.",
+    "content": "Sakana AI công bố ngày 25/11 mô hình Namazu Small, 30 tỷ tham số, xây dựng trên nền Nvidia Nemotron 3 Nano.\nMô hình hướng tới các doanh nghiệp Nhật Bản muốn triển khai AI trên hạ tầng của chính mình thay vì dùng cloud, phục vụ các ngành công nghiệp và workload nhạy cảm trong nước.\nSakana cho biết sẽ công bố thêm chi tiết về gói triển khai on-premise vào đầu đến giữa tháng 12.",
+    "url": "https://aiworldtoday.com/news/sakana-namazu-small-nemotron-30b",
+    "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:630/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Faiworldtoday.com%2Fimages%2F2026-11%2Fsakana-namazu-small-workstation-6b0b77f60598a.png",
+    "source": "AI World Today"
+  },
+  {
+    "ts": "2026-11-29T15:14:30+07:00",
+    "flow": "internet",
+    "category": "Bảo mật",
+    "title": "Lỗ hổng Drupal CVE-2026-136716 (CVSS 9.8) đang bị khai thác ngoài thực địa",
+    "summary": "CISA đưa CVE-2026-136716 vào danh mục KEV ngày 27/11, hạn vá 30/11; lỗ hổng thứ hai trong trình cài đặt Drupal chỉ trong một tuần — site để install.php truy cập từ xa có thể bị chiếm toàn quyền.",
+    "content": "CISA đã đưa CVE-2026-136716 vào danh mục lỗ hổng đã biết bị khai thác (Known Exploited Vulnerabilities) ngày 27/11, yêu cầu các cơ quan liên bang Mỹ khắc phục trước 30/11.\nĐây là lỗ hổng truy cập trái phép (improper check for unusual conditions) trong trình cài đặt của Drupal core, được đánh giá \"Highly critical\" 21/25. Nó xuất hiện chỉ một tuần sau CVE-2026-132165 (CVSS 9.8, cũng đang bị khai thác): bản vá trước chưa xử lý hết các site ở trạng thái cài đặt dở dang, và Drupal Security Team cảnh báo \"đang bị khai thác ngoài thực địa — site nào để trình cài đặt truy cập được từ xa sau SA-CORE-2026-017 vẫn có thể đã bị xâm nhập\".\nQuản trị viên cần cập nhật lên Drupal 10.6.23, 11.3.23 hoặc 11.4.14, chạy update.php và khóa install.php. Khai thác trên các site thực đã được ghi nhận từ 19/11.",
+    "url": "https://securityonline.info/cve-2026-136716-drupal-installer-vulnerabilities/",
+    "image": "https://securityonline.info/wp-content/uploads/2026/11/drupal-installer-vulnerabilities-cve-2026-136716-exploited.webp",
+    "source": "SecurityOnline.info"
+  },
+  {
+    "ts": "2026-11-29T16:00:00+07:00",
+    "flow": "internet",
+    "category": "Bảo mật",
+    "title": "Hai lỗ hổng GeoServer đang bị khai thác, nối chuỗi thành RCE không cần xác thực",
+    "summary": "CISA đưa CVE-2026-120705 (8.6) và CVE-2026-129243 (8.8) vào KEV ngày 27/11; watchTowr ghi nhận khai thác thực tế từ 25/11 — cần cập nhật lên GeoServer 3.0.2, 2.28.6 hoặc 2.27.7.",
+    "content": "CISA đã đưa hai lỗ hổng GeoServer vào danh mục KEV ngày 27/11: CVE-2026-120705 (CVSS 8.6, XML injection trong thao tác WFS GetFeatureById, cho phép đọc file cục bộ hoặc gây SSRF) và CVE-2026-129243 (CVSS 8.8, lỗi phân quyền — chỉ cần thêm tiền tố như \"x/WFS\" vào tên service là qua mặt được kiểm tra bảo mật).\nTheo watchTowr, kẻ tấn công đã khai thác thực tế từ rạng sáng 25/11. Hai lỗi này nằm trong chuỗi 5 lỗ hổng có thể nối thành thực thi mã từ xa không cần xác thực trên bản cài mặc định, theo nghiên cứu của Rapid7 (Jonah Burgess, bí danh CryptoCat).\nCác bản vá đã có trong GeoServer 3.0.2, 2.28.6 và 2.27.7; các phiên bản cũ hơn 2.27 không còn được vá. Hạn khắc phục cho cơ quan liên bang Mỹ là 30/11.",
+    "url": "https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhi8jBS9UW1bUouUo2cLun5A5rtqPOFJoVQctV4ZsoX9uuMottAxM0HLjLZrvTVGU1GtrewszjOwVMBkvHgyFIBsOndc049nwMidNiVnnoKCOePOhy-XDsjiVjxFvubbxn-Z6ca8VJAxxgLmyQ9KGYBRMWV5GP2et02dmXzcG3jKJw1p_njPdaPuJAaxAz1/s1600/geoserver.png",
+    "source": "The Hacker News"
+  },
+  {
+    "ts": "2026-11-27T22:00:00+07:00",
+    "flow": "internet",
+    "category": "Game",
+    "title": "Silksong: bản mở rộng miễn phí Sea of Sorrow ra mắt ngày 11/12",
+    "summary": "Team Cherry chốt ngày 27/11: bản mở rộng đầu tiên của Hollow Knight: Silksong miễn phí cho mọi người sở hữu game — Hornet vượt đại dương đã lãng quên của Pharloom, với boss mới, nhạc mới và cả câu cá.",
+    "content": "Team Cherry công bố trong buổi showcase Cherry Time ngày 27/11: Sea of Sorrow, bản mở rộng đầu tiên của Hollow Knight: Silksong, sẽ ra mắt ngày 11/12/2026, miễn phí cho mọi người sở hữu game, trên mọi nền tảng.\nTrong Sea of Sorrow, Hornet sẽ du hành lên trên và xuống dưới đại dương đã lãng quên của Pharloom — qua các đảo, pháo đài và hang động dưới sóng. Team Cherry cho biết đã dành cả năm để lấp đầy bản mở rộng với nhân vật điên rồ, phiêu lưu và boss hoành tráng, cùng nhạc mới của Christopher Larkin — và cả tính năng câu cá.\nHãng giữ đúng lời hứa đưa bản mở rộng ra trong năm 2026. Cùng dịp này Team Cherry mở nhãn phát hành Team Cherry Presents cho game của các studio bạn bè, với thành viên thứ tư của studio, Huy Le, làm giám đốc kỹ thuật.",
+    "url": "https://www.polygon.com/hollow-knight-silksong-dlc-release-date-sea-of-sorrow/",
+    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/12/hollow-knight-silksong-sea-sorrow.png?w=1600&h=900&fit=crop",
+    "source": "Polygon"
+  },
+  {
+    "ts": "2026-11-29T16:00:00+07:00",
+    "flow": "internet",
+    "category": "Game",
+    "title": "Warframe: Tau ra mắt 9/12 — hệ sao thứ hai sau 13 năm",
+    "summary": "Bản cập nhật miễn phí mang tới Star Chart mới đầu tiên kể từ khi game ra mắt tháng 3/2013: thành phố vòng Fornax theo phong cách noir và mặt trăng sa mạc Perita, quest ~2 giờ với Brysko — Warframe đầu tiên biết nói.",
+    "content": "Digital Extremes công bố ngày 27/11 (Devstream 199): bản cập nhật miễn phí Warframe: Tau ra mắt ngày 9/12/2026 trên PC, PlayStation, Xbox, Nintendo và mobile, mang tới Star Chart mới đầu tiên kể từ khi Warframe ra mắt tháng 3/2013.\nTau mở ra hệ sao thứ hai với hai vùng chơi lúc đầu: Fornax, thành phố vòng mưa triền miên theo phong cách noir do Sentient xây dựng, với ba khu vực liên thông; và Perita, mặt trăng sa mạc đầy biến động. Quest cốt truyện khoảng 2 giờ theo chân Brysko — Warframe thám tử noir do Matthew Mercer lồng tiếng, Warframe đầu tiên biết nói.\nBản cập nhật còn thêm các chế độ mới (Racket, Mayhem), ba loại sát thương mới (Rend, Marrow, Bind), syndicate mới Fornax Informer và trò chơi bài Portau. Cùng ngày ra mắt Kullervo Prime Access với súng Rauta Prime và kiếm Vitrica Prime.",
+    "url": "https://www.gamereactor.eu/warframe-tau-launches-december-9-a-second-solar-system-free/",
+    "image": "https://www.gamereactor.eu/wp-content/uploads/sites/3/2026/11/cover-365851-1795908054520.jpg",
+    "source": "Gamereactor"
+  },
+  {
+    "ts": "2026-11-27T16:42:00+07:00",
+    "flow": "internet",
+    "category": "Game",
+    "title": "Cảnh báo: bản \"port GTA 6 lên PC\" giả đang phát tán malware ClickFix",
+    "summary": "Bitdefender phát hiện hai repo GitHub giả mạo rao tải GTA 6 cho Windows, dụ người dùng chạy PowerShell với quyền admin rồi cài infostealer — Rockstar chưa công bố bản PC chính thức.",
+    "content": "Bitdefender phát hiện hai repo GitHub giả mạo rao tải GTA 6 cho Windows — một tự nhận là game crack hoàn chỉnh, một tự nhận là port cộng đồng (Neowin đưa tin 27/11).\nThay vì tải game, các trang này yêu cầu chạy Windows Terminal hoặc PowerShell với quyền admin, dán một lệnh rồi nhấn Enter — chiêu ClickFix quen thuộc — và còn hướng dẫn thêm ngoại lệ trong Windows Security nếu tải không chạy. Theo Bitdefender, giai đoạn cuối nhiều khả năng là nhiễm infostealer, đánh cắp mật khẩu trình duyệt, cookie, tài khoản Discord/Steam và dữ liệu ví crypto.\nRockstar chưa công bố bản PC chính thức, nên mọi link tải \"GTA 6 PC\" đều nên coi là lừa đảo. Ai đã chạy lệnh độc hại nên ngắt mạng, quét toàn bộ máy, đổi mật khẩu từ thiết bị khác và rà soát giao dịch bất thường.",
+    "url": "https://www.neowin.net/news/fake-gta-vi-for-pc-ports-are-infecting-victims-with-clickfix-malware-on-github/",
+    "image": null,
+    "source": "Neowin"
+  },
+  {
     "ts": "2026-11-29T14:29:48+07:00",
     "flow": "facebook",
     "category": "Bảng tin cư dân",
@@ -3221,82 +3298,5 @@
     "url": "https://facebook.com/groups/1770535389850168/permalink/4795659484004395/",
     "image": null,
     "source": "Chợ cư dân"
-  },
-  {
-    "ts": "2026-11-26T20:23:02+07:00",
-    "flow": "facebook",
-    "category": "Bảng tin cư dân",
-    "title": "Gom đơn rau chiều mai: súp lơ, bắp cải 35k/2 cây",
-    "summary": "Một cư dân gom đơn rau nhà trồng, cắt chiều mai rồi ship luôn: súp lơ và bắp cải 35k/2 cây; rau non, tươi nguyên phấn.",
-    "content": "Một cư dân gom đơn ship chiều mai: súp lơ và bắp cải, 35k/2 cây.\nRau do gia đình trồng để nhà ăn; trời ấm nên rau lên nhanh, bán bớt một ít. Cây không to đẹp nhưng non và ngon, rau tươi nguyên phấn.\nGom đơn chiều mai, cắt xong chở lên ship luôn.\nThông tin liên hệ nằm trong bài gốc tại group.",
-    "url": "https://facebook.com/groups/1770535389850168/permalink/4795656500671360/",
-    "image": null,
-    "source": "Chợ cư dân"
-  },
-  {
-    "ts": "2026-11-26T20:22:03+07:00",
-    "flow": "facebook",
-    "category": "Bảng tin cư dân",
-    "title": "Mẹt lợn 650k/mẹt, nhận làm cỗ, tất niên, liên hoan trong khu",
-    "summary": "Một bếp trong chợ khu nhận làm mẹt lợn từ 600–1.000k/mẹt, 8 món, đủ 6–8 người ăn; nhận làm mẹt gà, lẩu hải sản, lẩu ếch và cỗ cưới, hỏi, đầy tháng, sinh nhật, tất niên.",
-    "content": "Một bếp trong chợ khu nhận làm mẹt lợn, giá 650k/mẹt; các mức 600–700–850–1.000k tùy mẹt.\nMẹt lợn 8 món, đủ 6–8 người ăn thoải mái: mán nướng, giả cầy, mán quay hoặc tái chanh, hấp, xào sả ớt, lòng/dồi/dạ dày/tim gan, xôi hoặc nộm, canh xương.\nThịt làm mẹt là thịt tươi ngon, không dùng đồ đông lạnh; 1 mẹt cũng ship.\nNgoài mẹt lợn còn nhận làm mẹt gà, lẩu hải sản, lẩu ếch, lẩu thập cẩm; nhận phục vụ liên hoan, tổng kết cuối năm, tất niên, cỗ cưới, hỏi, đầy tháng, sinh nhật.\nNgoài ra còn bán lợn hơi, lợn móc hàm và thịt lợn để tự chế biến.\nThông tin liên hệ nằm trong bài gốc tại group.",
-    "url": "https://facebook.com/groups/1770535389850168/permalink/4795655007338176/",
-    "image": null,
-    "source": "Chợ cư dân"
-  },
-  {
-    "ts": "2026-11-26T20:19:39+07:00",
-    "flow": "facebook",
-    "category": "Bảng tin cư dân",
-    "title": "Thịt quay còn 8 lạng và 1 chân, sale nốt 170k",
-    "summary": "Một sạp trong chợ khu còn 8 lạng thịt quay và 1 chân, bán nốt 170k, nhận ship.",
-    "content": "Một sạp trong chợ khu còn 8 lạng thịt quay và 1 chân, sale nốt 170k.\nNhận ship tận nơi.\nThông tin liên hệ nằm trong bài gốc tại group.",
-    "url": "https://facebook.com/groups/1770535389850168/permalink/4795652027338474/",
-    "image": null,
-    "source": "Chợ cư dân"
-  },
-  {
-    "ts": "2026-11-26T20:16:44+07:00",
-    "flow": "facebook",
-    "category": "Facebook",
-    "title": "YouTuber Hậu Hoàng chia sẻ việc mắc bệnh ung thư",
-    "summary": "YouTuber Hậu Hoàng đăng trên fanpage và trang cá nhân rằng mình được bác sĩ chẩn đoán mắc bệnh máu trắng; cô chia sẻ tâm trạng lẫn lộn và mong mọi người đồng hành, truyền động lực trong chặng đường sắp tới.",
-    "content": "YouTuber Hậu Hoàng bất ngờ chia sẻ việc bản thân mắc bệnh ung thư trên fanpage và trang cá nhân.\nNguyên văn đoạn chia sẻ của cô: \"Không nghĩ 2 chữ ung thư lại khiến cho một người siêu tích cực, vui vẻ, yêu đời, yêu cuộc sống lại có thể trở nên suy sụp và mất khát khao sống nhanh đến vậy. Ngày xưa xem phim Hàn Quốc, thấy diễn viên trong phim hay bị bệnh máu trắng, vậy mà tới một ngày chính mình lại nghe bác sĩ nói vậy... Haiz cảm xúc bây giờ lẫn lộn lắm, tui cũng đang chưa biết phải đối mặt hay tích cực lên thế nào nữa, mong là mọi người vẫn ở đây cùng tui, đồng hành và truyền động lực cho tui trong chặng đường sắp tới. Đúng là càng lớn càng thấm thía câu: Có sức khoẻ là có tất cả. Mọi người giữ gìn sức khoẻ nha.\"\nBài đăng nhận hơn 1.500 tương tác và gần 100 bình luận.",
-    "url": "https://facebook.com/groups/kosocho/permalink/2905340916541642/",
-    "image": null,
-    "source": "Kosocho"
-  },
-  {
-    "ts": "2026-11-26T20:11:24+07:00",
-    "flow": "facebook",
-    "category": "Facebook",
-    "title": "Workshop: Data Engineering in the AI Era — 03/12/2026 tại ĐH Bách khoa Hà Nội",
-    "summary": "Workshop về Data Engineering trong thời AI, 18:30–21:00 thứ Năm 03/12/2026 tại Hội trường C1-302, ĐH Bách khoa Hà Nội, offline kết hợp livestream, với 3 diễn giả từ Vingroup, Techcombank và FPT.",
-    "content": "Workshop DATA ENGINEERING IN THE AI ERA mang đến góc nhìn thực tế từ 3 chuyên gia Data & AI đang làm việc tại Vingroup, Techcombank và FPT, về hành trình xây dựng nền tảng dữ liệu, ứng dụng Data & AI trong doanh nghiệp và phát triển các ứng dụng AI hiện đại.\nDiễn giả Nguyễn Minh Hà (Acting Director of Data, VinSmart Future – Vingroup, hơn 20 năm kinh nghiệm) chia sẻ \"Từ Data Warehouse đến Data Lakehouse: Xây nền móng dữ liệu cho AI\".\nTS. Phạm Tiến Dũng (Quản lý Cao cấp, Khối Dữ liệu & Phân tích, Techcombank; từng là Data Scientist tại Zalo, nghiên cứu tại Huawei Ireland Research Center) chia sẻ sự khác biệt trong cách ứng dụng Data & AI ở công ty công nghệ, công ty AI và ngân hàng.\nTrần Bảo Hiếu (AI Technical Lead, FPT IS; từng làm việc tại VinAI Research, có công bố tại ICCV, ICMLA, RIVF) chia sẻ cách biến văn bản, tài liệu thành nguồn tri thức cho AI bằng OCR, NLP, LLM và RAG, ví dụ Legal Chatbot trong doanh nghiệp.\nHost: Đào Việt Bách (Founder & CEO iConnex).\nBên cạnh 3 phần chia sẻ chuyên sâu, workshop có phiên thảo luận về định hướng nghề nghiệp: AI có thực sự thay thế Data Engineer không, nếu chỉ có 12 tháng để chuẩn bị thì người trẻ nên ưu tiên học kỹ năng gì, doanh nghiệp đang tìm kiếm nhân lực Data & AI với những năng lực nào.\nThông tin sự kiện: 18:30–21:00, thứ Năm 03/12/2026, Hội trường C1-302, ĐH Bách khoa Hà Nội; hình thức offline kết hợp livestream; đăng ký tại iconnex.vn/workshop-data-engineering-in-the-ai-era/; số lượng chỗ ngồi trực tiếp có hạn.\nĐơn vị tổ chức: Hệ sinh thái kết nối tài năng iConnex, Tổ chức Giáo dục Rikkei Education và Viện Công nghệ & Kinh tế số, ĐHBKHN.",
-    "url": "https://facebook.com/groups/j2team.community/permalink/3267313023600795/",
-    "image": null,
-    "source": "J2Team Community"
-  },
-  {
-    "ts": "2026-11-26T19:37:40+07:00",
-    "flow": "facebook",
-    "category": "Facebook",
-    "title": "Viettel bắt đầu cung cấp Internet vệ tinh Starlink",
-    "summary": "Viettel Telecom bắt đầu cung cấp thương mại Internet vệ tinh quỹ đạo thấp Starlink tại Việt Nam, mở thêm lựa chọn kết nối cho vùng khó tiếp cận hạ tầng mặt đất.",
-    "content": "Từ nay, người dân và doanh nghiệp Việt Nam có thêm lựa chọn kết nối Internet qua vệ tinh quỹ đạo thấp Starlink do Viettel Telecom cung cấp.\nDịch vụ mở ra khả năng truy cập Internet tại những khu vực hạ tầng viễn thông mặt đất khó tiếp cận như miền núi, hải đảo, vùng sâu, vùng xa; đồng thời hỗ trợ kết nối trên biển, tại các công trình biệt lập và cung cấp đường truyền dự phòng khi xảy ra sự cố mạng.\nViệc đưa Internet vệ tinh vào cung cấp thương mại góp phần mở rộng không gian kết nối, thu hẹp khoảng cách số và tạo thêm điều kiện để người dân, doanh nghiệp tiếp cận các dịch vụ số.\nTin từ Thông tin Chính phủ.",
-    "url": "https://facebook.com/groups/j2team.community/permalink/3267277503604347/",
-    "image": null,
-    "source": "J2Team Community"
-  },
-  {
-    "ts": "2026-11-26T19:23:27+07:00",
-    "flow": "facebook",
-    "category": "Facebook",
-    "title": "Chú bảo vệ gần nhà vẽ tranh, cộng đồng khen \"đi làm vì đam mê\"",
-    "summary": "Bài đăng chia sẻ ảnh những bức tranh do một chú bảo vệ gần nhà vẽ, nhận hơn 1.100 tương tác; cộng đồng khen chú đi làm vì đam mê.",
-    "content": "Người đăng chia sẻ: \"Đây là chú bảo vệ gần nhà tôi. Và tranh của chú vẽ. Khả năng chú đi làm vì đam mê.\"\nBài đăng kèm ảnh các bức tranh của chú bảo vệ, nhận hơn 1.100 tương tác và 43 bình luận. Ảnh: Lan Thy Phạm.",
-    "url": "https://facebook.com/groups/kosocho/permalink/2905281646547569/",
-    "image": null,
-    "source": "Kosocho"
   }
 ]
