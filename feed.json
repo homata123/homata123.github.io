@@ -1,5 +1,126 @@
 [
   {
+    "ts": "2026-11-28T01:42:21+07:00",
+    "flow": "internet",
+    "category": "AI & Công nghệ",
+    "title": "OpenAI kiện ngược Apple vì cáo buộc chèn ép nhà cung cấp thiết bị AI",
+    "summary": "Ngày 27/11, OpenAI cùng đơn vị phần cứng io Products và hai cựu kỹ sư Apple nộp 12 phản tố tại tòa liên bang San Jose, cáo buộc Apple gây sức ép buộc nhà cung cấp tẩy chay thiết bị AI của OpenAI; phiên xử dự kiến 19/7/2027.",
+    "content": "OpenAI, đơn vị phần cứng io Products và hai cựu kỹ sư Apple (Chang Liu, Tang Yew Tan) đã nộp đơn phản tố dài 81 trang với 12 yêu cầu tại tòa liên bang San Jose ngày 27/11, đáp trả vụ kiện Apple khởi xướng hồi tháng 7.\nOpenAI cáo buộc Apple gây sức ép buộc các nhà cung cấp phải khai báo dự án OpenAI của họ, giữ nhân viên từng làm việc với OpenAI khỏi các dự án của Apple, khiến một nhà cung cấp phải chuyển công việc gia công kim loại cho OpenAI sang ca đêm để tránh trùng giờ với Apple.\nĐơn kiện cũng cáo buộc Apple khuyến khích nhân viên lưu file công việc trên thiết bị và tài khoản cá nhân, rồi dùng đó làm \"bẫy\" để cáo buộc trộm bí mật thương mại khi họ rời đi; đồng thời cho rằng một nhân viên quay lại Apple đã gửi hơn 100 file mật về thiết bị chưa ra mắt của OpenAI về tài khoản cá nhân.\nApple gọi các phản tố là \"chiêu đánh lạc hướng\" và khẳng định vụ kiện gốc là về nhân viên OpenAI cố tình lấy cắp thông tin mật. Phiên xử dự kiến ngày 19/7/2027. Thiết bị AI đầu tiên của OpenAI dự kiến là một loa thông minh hình bánh donut.",
+    "url": "https://www.cnn.com/2026/11/27/tech/openai-apple-countersuit",
+    "image": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-1445281649-20261127190319038.jpg?c=16x9&q=w_800,c_fill",
+    "source": "CNN"
+  },
+  {
+    "ts": "2026-11-27T03:00:00+07:00",
+    "flow": "internet",
+    "category": "AI & Công nghệ",
+    "title": "Sber ra mắt GigaChat 4: mô hình mở 708B, giấy phép MIT, cửa sổ 1 triệu token",
+    "summary": "Ra mắt 26/11 tại hội nghị AI Journey ở Moscow: bản flagship 708B tham số (41B active/token), kiến trúc MoE lai Gated DeltaNet + DeepSeek Sparse Attention; điểm tự báo SWE-bench Verified 80,89 nhưng DeepSWE chỉ 35,4%.",
+    "content": "Sber, ngân hàng lớn nhất Nga, đã ra mắt hai mô hình ngôn ngữ GigaChat 4 ngày 26/11 tại hội nghị AI Journey ở Moscow, cả hai đều có cửa sổ ngữ cảnh tối đa 1.048.576 token.\nBản flagship GigaChat4-708B-A41B có 708 tỷ tham số (41 tỷ active mỗi token), kiến trúc Mixture-of-Experts kết hợp 48 lớp Gated DeltaNet (linear attention) và 16 lớp DeepSeek Sparse Attention, gộp hai chế độ instant và reasoning vào một checkpoint duy nhất.\nBản 708B được phát hành theo giấy phép MIT trên Hugging Face — hiếm ở quy mô này, cho phép dùng thương mại — trong khi bản nhỏ 37B chỉ dành cho cá nhân phi thương mại.\nCác điểm số đều do Sber tự báo, chưa có kiểm chứng độc lập: SWE-bench Verified 80,89 (reasoning) nhưng DeepSWE chỉ 35,4%, thấp xa 74,34% của DeepSeek V4.1 Flash. Chạy đầy đủ bản FP8 cần tối thiểu hai node, mỗi node 8 GPU Nvidia H100.\nLưu ý: Sber là ngân hàng nhà nước Nga thuộc diện trừng phạt chặn (blocking sanctions) của Mỹ — người dùng tại Mỹ cần kiểm tra tuân thủ trước khi tải trọng số.",
+    "url": "https://www.techtimes.com/articles/331654/20261127/sber-releases-gigachat-4-1m-token-window-lists-35-coding-test-where-deepseek-gets-74.htm",
+    "image": "https://d.techtimes.com/en/full/479307/sber.jpg",
+    "source": "Tech Times"
+  },
+  {
+    "ts": "2026-11-28T01:46:00+07:00",
+    "flow": "internet",
+    "category": "Bảo mật",
+    "title": "Timee công bố rò rỉ dữ liệu Notion AI qua vụ xâm nhập nhà cung cấp Fireworks AI",
+    "summary": "Thông báo 27/11: bản ghi chat Notion AI của nhân viên Timee từ 5–24/10 bị lộ sau khi Fireworks AI bị truy cập trái phép — tới 4.124 tên, 334 email đối tác, 410 số điện thoại; Notion nói chưa tới 1% workspace bị ảnh hưởng.",
+    "content": "Ngày 27/11, công ty Nhật Bản Timee thông báo một phần nội dung nhân viên của họ nhập vào Notion AI đã bị rò rỉ ra ngoài, sau vụ truy cập trái phép vào Fireworks AI — nhà thầu hạ tầng AI của Notion.\nDữ liệu bị lộ gồm thông tin đối tác và nhân viên trong các đoạn chat Notion AI từ 5–24/10: tới 4.124 họ tên (tiếng Nhật), 1.492 tên Latinh, 334 địa chỉ email đối tác, 410 số điện thoại của doanh nghiệp tuyển dụng và 1.153 email nhân viên. Không có dữ liệu đăng ký của người tìm việc trên nền tảng Timee bị lộ; hệ thống của Timee cũng không bị xâm nhập.\nTheo thông báo bảo mật của Notion (9/11), Fireworks thông báo vụ việc ngày 2/11; Notion ngắt kết nối và xóa dữ liệu khỏi Fireworks ngày 3–4/11, sau đó ngày 6/11 Fireworks báo có thể đã lộ dữ liệu khách hàng và ngày 8/11 xác nhận tập dữ liệu chứa bản ghi chat Notion AI dùng cho tính năng Insights. Chưa tới 1% workspace bị ảnh hưởng; Notion đã thu hồi các API key bị lộ.\nĐây là vụ rò rỉ thứ hai liên quan tới Fireworks trong hai tháng — trước đó Cursor cũng truy vết vụ tiện ích mở rộng độc hại ngày 29/10 về phía Fireworks.",
+    "url": "https://smartscope.blog/en/blog/timee-client-employee-data-leaked-notion-ai-vendor-2026/",
+    "image": "https://smartscope.blog/blog/timee-client-employee-data-leaked-notion-ai-vendor-2026/images/timee-client-employee-data-leaked-notion-ai-vendor-2026-overview.en.webp",
+    "source": "SmartScope (dẫn thông báo Timee 27/11)"
+  },
+  {
+    "ts": "2026-11-27T22:40:27+07:00",
+    "flow": "internet",
+    "category": "Khoa học",
+    "title": "Siêu tân tinh mờ nhất từng quan sát vẫn sáng gần một năm",
+    "summary": "SN 2024vjm trong thiên hà NGC 6744, cách khoảng 30 triệu năm ánh sáng, chỉ sáng chưa tới 1% siêu tân tinh thường nhưng vẫn sáng gần một năm; công bố trên Nature Astronomy.",
+    "content": "Nhóm thiên văn quốc tế, trong đó có Paul Groot (Đại học Radboud), đã xác định siêu tân tinh mờ nhất từng quan sát được: SN 2024vjm, phát hiện bằng hệ kính BlackGEM tại đài La Silla (Chile) trong thiên hà NGC 6744, cách khoảng 30 triệu năm ánh sáng.\nVụ nổ chỉ sáng chưa tới 1% siêu tân tinh điển hình — mờ hơn 100–300 lần — và khí giãn nở chỉ khoảng 3.000 km/s, chậm hơn nhiều so với mức trên 10.000 km/s thường thấy. Phổ của nó trùng khớp với siêu tân tinh loại Ia, cho thấy thủ phạm là một sao lùn trắng.\nKính Euclid đã chụp thiên hà này 11 tháng trước vụ nổ mà không thấy ngôi sao nào tại vị trí đó, nên sao tiền thân phải rất mờ: có thể là hệ sao lùn trắng + bạn đồng hành mờ, hoặc một cặp sao lùn trắng.\nĐiều bất ngờ là thay vì mờ nhanh, nó tiếp tục sáng gần một năm: vụ nổ yếu khiến đám mây khí còn đặc lâu (mất hơn 70 ngày mới đủ loãng để bức xạ thoát), giữ nhiệt và kéo dài độ sáng. Phát hiện gợi ý sao lùn trắng nhẹ hơn 1,4 lần khối lượng Mặt Trời cũng có thể phát nổ, và có thể ảnh hưởng cách đo độ giãn nở của vũ trụ vì các \"nến chuẩn\" loại Ia có thể không đồng nhất như vẫn tưởng.",
+    "url": "https://phys.org/news/2026-11-faintest-supernova-staying-visible-year.html",
+    "image": "https://scx1.b-cdn.net/csz/news/800a/2026/the-faintest-supernova.jpg",
+    "source": "phys.org"
+  },
+  {
+    "ts": "2026-11-27T21:20:01+07:00",
+    "flow": "internet",
+    "category": "Khoa học",
+    "title": "Ánh chớp đầu tiên của sao chết tiết lộ môi trường xung quanh nó",
+    "summary": "Nghiên cứu trên The Astrophysical Journal mô phỏng sao khổng lồ đỏ nổ trong đám mây khí dày: tia chớp \"shock breakout\" đạt đỉnh 1–3×10⁴⁴ erg/giây, sáng nhất 4–35 giờ; bức xạ rò rỉ trước cả sóng xung kích.",
+    "content": "Nghiên cứu do Wun-Yi Chen và Ke-Jung Chen (Viện Thiên văn và Vật lý thiên văn, Academia Sinica) dẫn đầu, cùng đồng nghiệp ở Đại học Kyoto và Đại học Heidelberg, mô phỏng vụ nổ của sao khổng lồ đỏ bao quanh bởi đám mây khí dày mà sao đã phun ra trước khi chết.\nDùng mã CASTRO, nhóm theo dõi vụ nổ trong hai chiều đồng thời tính bức xạ ở 16 nhóm bước sóng, từ hồng ngoại tới tia X mềm — kết hợp được cả hình dạng nhiễu loạn của vụ nổ lẫn màu sắc của bức xạ, điều các tính toán trước đây thường phải chọn một trong hai.\nKết quả bất ngờ: bức xạ không chỉ thoát ra sau khi sóng xung kích làm việc xong, mà rò rỉ về phía trước, làm nóng và đẩy khí xung quanh trước cả khi sóng xung kích tới — gọi là \"radiative precursor\" — tạo ra các ngón tay, gợn sóng và trộn lẫn phức tạp.\nTổng tia chớp đạt đỉnh khoảng 1–3×10⁴⁴ erg/giây và ở gần pha sáng nhất trong 4–35 giờ; phần lớn năng lượng ban đầu ở dạng cực tím và tia X mềm. Đám mây dày hơn thường làm tia chớp tới muộn và kéo dài hơn, đồng thời thay đổi bước sóng thoát ra dễ nhất.\nCác tính toán cũng giải thích được dấu vết heli ion hóa He II 4686 tồn tại nhiều ngày trong phổ sớm của một số siêu tân tinh. Nhóm cho rằng kính Einstein Probe (săn tia X nhanh) và ULTRASAT (tín hiệu cực tím kéo dài) có thể dùng các dự báo này để phân biệt mây khí đặc hay loãng khi bắt gặp vụ nổ sao tiếp theo.",
+    "url": "https://phys.org/news/2026-11-dying-star-reveal-hidden.html",
+    "image": "https://scx1.b-cdn.net/csz/news/800a/2026/asiaa-science-highligh-3.jpg",
+    "source": "phys.org"
+  },
+  {
+    "ts": "2026-11-29T18:57:49+07:00",
+    "flow": "facebook",
+    "category": "Bảng tin cư dân",
+    "title": "Trứng gà ta nhà nuôi, 130k/30 quả, giao sáng mai",
+    "summary": "Một sạp trong chợ khu rao trứng gà ta nhà nuôi, quả nhỏ, thơm, giá 130k/30 quả, giao vào sáng mai; số lượng có ít.",
+    "content": "Trứng gà ta nhà nuôi, gà ăn ngô và cơm nguội, quả nhỏ nhưng thơm. Giá 130k/30 quả.\nSạp giao vào sáng mai, số lượng có ít.\nThông tin liên hệ nằm trong bài gốc tại group.",
+    "url": "https://facebook.com/groups/1770535389850168/permalink/4800085316895145/",
+    "image": null,
+    "source": "Chợ cư dân"
+  },
+  {
+    "ts": "2026-11-29T18:54:36+07:00",
+    "flow": "facebook",
+    "category": "Bảng tin cư dân",
+    "title": "Bắp cải còn 7 túi, 25k/2 cây hơn 2kg",
+    "summary": "Một sạp trong chợ khu bán nốt 7 túi bắp cải, giá 25k/2 cây (hơn 2kg), luộc hoặc xào đều được.",
+    "content": "Bắp cải: 25k/2 cây, hơn 2kg. Sạp còn 7 túi, bán nốt.\nBắp cải về luộc hoặc xào ăn dần.\nThông tin liên hệ nằm trong bài gốc tại group.",
+    "url": "https://facebook.com/groups/1770535389850168/permalink/4800081946895482/",
+    "image": null,
+    "source": "Chợ cư dân"
+  },
+  {
+    "ts": "2026-11-29T18:54:32+07:00",
+    "flow": "facebook",
+    "category": "Bảng tin cư dân",
+    "title": "Chuối sấy mè gừng giòn, 70k/túi, hàng sẵn",
+    "summary": "Một sạp trong chợ khu rao chuối sấy mè gừng giòn tan, vị ngọt thơm, giá 70k/túi, hàng sẵn ship ngay.",
+    "content": "Chuối sấy mè gừng giòn tan: 70k/túi. Vị chuối hòa với thơm của mè và gừng, ăn vặt hợp cả trẻ con lẫn người lớn.\nHàng sẵn, ship ngay.\nThông tin liên hệ nằm trong bài gốc tại group.",
+    "url": "https://facebook.com/groups/1770535389850168/permalink/4800081896895487/",
+    "image": null,
+    "source": "Chợ cư dân"
+  },
+  {
+    "ts": "2026-11-29T18:53:46+07:00",
+    "flow": "facebook",
+    "category": "Bảng tin cư dân",
+    "title": "Dừa xiêm Bến Tre size đại, 80k/5 quả, miễn ship",
+    "summary": "Một sạp trong chợ khu bán dừa xiêm Bến Tre size đại, ngọt nhiều nước, giá 80k/5 quả và 150k/10 quả, miễn ship tận nơi, gọt đầu sẵn kèm ống hút.",
+    "content": "Dừa xiêm Bến Tre size đại, ngọt, nhiều nước. Giá 80k/5 quả, 150k/10 quả; gọt đầu sẵn kèm ống hút.\nMiễn ship tận nơi, uống xong mới thanh toán cũng được; không ưng có thể hoàn trả.\nMua trực tiếp 10 quả được tặng 1 quả.\nThông tin liên hệ nằm trong bài gốc tại group.",
+    "url": "https://facebook.com/groups/1770535389850168/permalink/4800081000228910/",
+    "image": null,
+    "source": "Chợ cư dân"
+  },
+  {
+    "ts": "2026-11-29T18:53:30+07:00",
+    "flow": "facebook",
+    "category": "Bảng tin cư dân",
+    "title": "Bánh cuốn nóng đặc sản Tây Bắc, phục vụ từ sáng thứ 2",
+    "summary": "Một quán trong khu thông báo từ sáng thứ 2 phục vụ bánh cuốn nóng đặc sản Tây Bắc, kèm bún chả, trứng vịt lộn và trứng vịt lộn ngải cứu.",
+    "content": "Từ sáng thứ 2, quán phục vụ bánh cuốn nóng đặc sản Tây Bắc các loại: bánh cuốn chả quế, chả mỡ và bánh cuốn giò.\nKèm theo: bún chả các loại, trứng vịt lộn, trứng vịt lộn ngải cứu.\nQuán ở khu An Khánh.\nThông tin liên hệ nằm trong bài gốc tại group.",
+    "url": "https://facebook.com/groups/1770535389850168/permalink/4800080630228947/",
+    "image": null,
+    "source": "Chợ cư dân"
+  },
+  {
+    "ts": "2026-11-29T18:49:21+07:00",
+    "flow": "facebook",
+    "category": "Bảng tin cư dân",
+    "title": "Bánh canh Huế O Bê: suất 35k–75k, mở cửa tới nửa đêm",
+    "summary": "Một quán bánh canh Huế trong khu ra thực đơn bánh canh O Bê với các suất 35k, 45k, 60k và 75k, thêm bánh canh đầu cá 50k; mở cửa 9h–24h, freeship các sảnh trong khu.",
+    "content": "Menu bánh canh Huế O Bê: suất 35k (chả cua, trứng cút, tóp mỡ); suất 45k (thêm thịt cá lóc); suất 60k (thêm tôm); suất đặc biệt 75k (đầy đủ topping, thêm chả giò Huế). Bánh canh đầu cá 50k (đầu cá, trứng cút, nước dùng).\nMở cửa 9h00–00h00. Freeship các sảnh trong khu; khu vực Tây Mỗ – Đại Mỗ ship 10–15k tùy xa gần.\nThông tin liên hệ nằm trong bài gốc tại group.",
+    "url": "https://facebook.com/groups/1770535389850168/permalink/4800075906896086/",
+    "image": null,
+    "source": "Chợ cư dân"
+  },
+  {
     "ts": "2026-11-29T17:55:05+07:00",
     "flow": "facebook",
     "category": "Bảng tin cư dân",
@@ -3177,126 +3298,5 @@
     "url": "https://facebook.com/groups/1770535389850168/permalink/4796383777265299/",
     "image": null,
     "source": "Chợ cư dân"
-  },
-  {
-    "ts": "2026-11-27T08:26:00+07:00",
-    "flow": "facebook",
-    "category": "Bảng tin cư dân",
-    "title": "Nấm các loại đang sale",
-    "summary": "Một sạp trong chợ khu sale nấm: nấm sò nâu 40k/túi, nấm kim châm 45k/túi, nấm đùi gà 65k/túi, nấm hương tươi 70k/túi. Thông tin liên hệ nằm trong bài gốc tại group.",
-    "content": "Một sạp trong chợ khu đang sale nấm: nấm sò nâu 40k/túi; nấm kim châm 45k/túi; nấm đùi gà 65k/túi; nấm hương tươi 70k/túi.\nThông tin liên hệ nằm trong bài gốc tại group.",
-    "url": "https://facebook.com/groups/1770535389850168/permalink/4796383757265301/",
-    "image": null,
-    "source": "Chợ cư dân"
-  },
-  {
-    "ts": "2026-11-27T08:20:00+07:00",
-    "flow": "facebook",
-    "category": "Bảng tin cư dân",
-    "title": "Kiwi xanh, hồng thạch, dưa hấu ruột vàng, nho kẹo mini",
-    "summary": "Một sạp trong chợ khu bán kiwi xanh 180k/thùng 20 quả, hồng thạch 65k/2 khay (12 quả/hộp), dưa hấu ruột vàng 18k/kg, nho kẹo mini 90k/rành khoảng 2kg. Thông tin liên hệ nằm trong bài gốc tại group.",
-    "content": "Một sạp trong chợ khu bán trái cây: kiwi xanh 180k/thùng 20 quả, cứng đẹp; hồng thạch 12 quả/hộp, giá 65k/2 khay; dưa hấu ruột vàng 18k/kg; nho kẹo mini 90k/rành, tươi đẹp, khoảng 2kg.\nThông tin liên hệ nằm trong bài gốc tại group.",
-    "url": "https://facebook.com/groups/1770535389850168/permalink/4796377290599281/",
-    "image": null,
-    "source": "Chợ cư dân"
-  },
-  {
-    "ts": "2026-11-27T07:00:00+07:00",
-    "flow": "internet",
-    "category": "AI & Công nghệ",
-    "title": "OpenAI sửa lỗi tính phí GPT-6.2: Astra chạm giới hạn nhanh hơn 40%",
-    "summary": "OpenAI thừa nhận đã tính phí sai khi ra mắt GPT-6.2: cùng một khối lượng công việc nay ngốn hạn mức nhanh hơn 40% với Astra và 25% với Sol; hãng tặng mỗi tài khoản trả phí một lần reset hạn mức để xin lỗi.",
-    "content": "Thibault Sottiaux, người phụ trách Codex và ChatGPT tại OpenAI, công bố trên X ngày 26/11 rằng hãng đã mắc lỗi tính phí khi ra mắt GPT-6.2 Astra và Sol ngày 17/11: mức sử dụng của đa số người dùng đã bị tính thấp hơn thực tế.\nSau khi sửa lỗi, cùng một khối lượng công việc sẽ tiêu tốn hạn mức nhanh hơn: chạm giới hạn nhanh hơn 40% với GPT-6.2 Astra và 25% với Sol. OpenAI khẳng định hai model vẫn cho hiệu quả sử dụng tốt hơn các thế hệ trước (GPT-6 Astra và GPT-6.1 Sol), và sẽ không truy thu phần chênh lệch đã dùng.\nĐể xin lỗi, OpenAI tặng một lần reset hạn mức (banked reset) cho mọi tài khoản Go, Plus, Pro và Business, nhận trong phần Usage của Settings. Đáng chú ý vì từ tháng 12, ChatGPT và Codex sẽ dùng chung một hạn mức — người dùng nặng sẽ cảm nhận việc chạm giới hạn sớm hơn gấp đôi.",
-    "url": "https://www.bleepingcomputer.com/news/artificial-intelligence/openai-warns-gpt-62-astra-will-hit-usage-limits-40-percent-faster-because-it-fixed-a-bug/",
-    "image": null,
-    "source": "BleepingComputer"
-  },
-  {
-    "ts": "2026-11-27T07:00:00+07:00",
-    "flow": "internet",
-    "category": "AI & Công nghệ",
-    "title": "Chứng minh Riemann bằng Lean rút gọn từ 17,4 triệu dòng xuống còn 76.000 dòng",
-    "summary": "Luke Sernau (Anthropic) cùng đồng nghiệp và Claude viết lại bản chứng minh của Levent Alpöge: bản gọn 76.000 dòng, bản đọc được khoảng 300.000 dòng kèm hướng dẫn; Andrew Sutherland (MIT) đã kiểm chứng bằng máy cả hai bản.",
-    "content": "Chưa đầy một tuần sau khi bản chứng minh giả thuyết Riemann bằng Lean dài 17,4 triệu dòng (175.187 file) của Levent Alpöge xuất hiện, nhà nghiên cứu Luke Sernau của Anthropic đã cùng đồng nghiệp và Claude viết lại toàn bộ: repo grh-lean chứng minh cùng 5 định lý trong khoảng 76.000 dòng (bản gọn) và khoảng 300.000 dòng (bản đọc được, kèm hướng dẫn GUIDE.md) — giảm 99,56%, nhỏ hơn chừng 228 lần.\nBản mới chỉ cần 3 tiên đề chuẩn của Lean (propext, Classical.choice, Quot.sound) và build xong trong 1–2 giờ trên máy 12 nhân, 24 GB RAM, thay vì 21 giờ trên máy AWS cao cấp như bản gốc.\nAndrew Sutherland (MIT) đã kiểm chứng cả hai bản trong vòng vài giờ (cập nhật 02:50 UTC 26/11). Khung đánh giá không đổi: mới chỉ là kiểm chứng bằng máy — chưa có bài báo khoa học, chưa nhà toán học nào đọc hết chứng minh, và Viện Clay vẫn liệt kê giả thuyết Riemann là chưa giải quyết.",
-    "url": "https://officechai.com/ai/anthropic-researchers-use-claude-to-shrink-riemann-hypothesis-proof-from-17-4-million-lines-of-lean-to-76000/",
-    "image": "http://officechai.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-21-at-00.40.47.jpeg",
-    "source": "OfficeChai"
-  },
-  {
-    "ts": "2026-11-27T07:00:00+07:00",
-    "flow": "internet",
-    "category": "Bảo mật",
-    "title": "Worm PolinRider mở rộng sang Go, Packagist và tiện ích Chrome",
-    "summary": "Chiến dịch gắn với Triều Tiên đã chèn loader độc hại vào ít nhất 7.609 repo GitHub của 2.330 tài khoản bằng commit giả mạo; loader đọc địa chỉ máy chủ điều khiển từ ví Ethereum nên chặn một máy chủ không có tác dụng.",
-    "content": "PolinRider dùng quyền truy cập GitHub bị đánh cắp để force-push bản sao của commit mà chủ repo đã tạo — giữ nguyên tác giả, nội dung và ngày giờ — cộng thêm một loader Python ẩn sau hàng trăm khoảng trắng trong file cấu hình build (tailwind.config.js, postcss.config.mjs...). Mở thư mục bằng VS Code cũng đủ để loader chạy trong làn sóng mới nhất.\nQuy mô theo Apiiro: ít nhất 7.609 repo của 2.330 tài khoản, phần lớn là repo cá nhân của lập trình viên; nạn nhân gồm Neutralinojs, InstaWP Connect, fxhash. Riêng 27/10–6/11, loader đã được đẩy vào 2.040 repo.\nCập nhật 26/11: chiến dịch mở rộng sang hệ sinh thái Go, Packagist và tiện ích Chrome, và SafeDep phát hiện thêm loader Python trong 375 repo. Dọn mã chưa đủ: 1.949 repo bị nhiễm lại sau khi đã xuất hiện trong danh sách công khai — phải thu hồi token và quyền truy cập bị đánh cắp.",
-    "url": "https://corgea.com/research/polinrider-npm-packagist-go-chrome-july-2026",
-    "image": "https://corgea.com/cms/research/polinrider-npm-packagist-go-chrome-july-2026/cover.png",
-    "source": "Corgea"
-  },
-  {
-    "ts": "2026-11-27T07:00:00+07:00",
-    "flow": "internet",
-    "category": "Khoa học",
-    "title": "Siêu tân tinh mờ nhất từng quan sát mờ dần chậm một cách bất thường",
-    "summary": "SN 2024vjm — siêu tân tinh mờ nhất từng được ghi nhận — lại mờ dần rất chậm: vụ nổ quá yếu nên đám mây khí phải hơn 70 ngày mới đủ loãng để bức xạ thoát ra, thách thức một nguyên tắc tồn tại hơn 30 năm.",
-    "content": "Nhóm của giáo sư Avishay Gal-Yam tại Viện Weizmann (Israel) theo dõi siêu tân tinh mờ nhất từng quan sát, SN 2024vjm, và công bố kết quả trên Nature Astronomy ngày 26/11. Siêu tân tinh mờ thường tắt rất nhanh, nhưng SN 2024vjm tiếp tục tỏa sáng trong thời gian dài bất thường.\nNguyên nhân: vụ nổ quá yếu nên không thổi bay được đám mây khí bao quanh; phải hơn 70 ngày sau đám mây mới đủ loãng để bức xạ thoát ra. Thành phần vật chất xác nhận đây đúng là một vụ nổ siêu tân tinh do phản ứng tổng hợp hạt nhân.\nPhát hiện thách thức nguyên tắc hơn 30 năm rằng một siêu tân tinh ngoạn mục phải đến từ một ngôi sao sáng: vụ nổ này có thể xuất phát từ một sao lùn trắng và bạn đồng hành mờ, hoặc một cặp sao lùn trắng. Kính BlackGEM tại sa mạc Atacama (Chile) đã phát hiện ra nó.",
-    "url": "https://weizmann-usa.org/news-media/news-releases/slow-burn-the-faintest-supernova-ever-observed-refused-to-fade/",
-    "image": "https://www.weizmann-usa.org/media/4zdmast4/slow_burn_1.jpg",
-    "source": "Viện Weizmann"
-  },
-  {
-    "ts": "2026-11-27T07:00:00+07:00",
-    "flow": "internet",
-    "category": "Khoa học",
-    "title": "Pulsar J1909+0749 'chạy trốn' khỏi tàn dư siêu tân tinh của chính nó",
-    "summary": "Nhóm thiên văn do Rohit Dokara dẫn đầu phát hiện một pulsar hiếm hoi đã thoát khỏi đám mây mảnh vụn của vụ nổ siêu tân tinh tạo ra nó, với vận tốc ngang trên 1.400 km/s — một trong những giá trị lớn nhất ở Ngân Hà.",
-    "content": "Kết hợp các khảo sát vô tuyến, nhóm của Rohit Dokara (trước đây tại Viện Max Planck về Thiên văn Vô tuyến) tình cờ phát hiện một pulsar đã di chuyển ra ngoài vỏ tàn dư siêu tân tinh nơi nó hình thành — chỉ một số ít trường hợp tương tự từng được biết.\nBằng chứng: một vỏ tàn dư siêu tân tinh mới G42.1-0.2, với pulsar J1909+0749 nằm hẳn bên ngoài vỏ nhưng phần đuôi của nó chỉ thẳng về tâm vỏ. Vận tốc ngang ước tính trên 1.400 km/s, thuộc hàng lớn nhất từng đo cho pulsar trong Ngân Hà.\nKết quả đã được chấp nhận đăng trên Astronomy & Astrophysics và có trên arXiv; các thế hệ kính viễn vọng vô tuyến mới có thể giúp tìm thêm nhiều trường hợp tương tự, làm sáng tỏ nguồn gốc của các pulsar chuyển động nhanh và sự khan hiếm bất ngờ của tàn dư siêu tân tinh trong thiên hà.",
-    "url": "https://phys.org/news/2026-11-runaway-pulsar-remnant-supernova.html",
-    "image": null,
-    "source": "phys.org"
-  },
-  {
-    "ts": "2026-11-27T07:00:00+07:00",
-    "flow": "internet",
-    "category": "Khoa học",
-    "title": "Bài lượng tử hấp dẫn của OpenAI bị giới vật lý bác bỏ thẳng thừng",
-    "summary": "Bài arXiv ngày 25/11 của Venkatesa Chandrasekaran (ghi nhận dùng GPT-6 Astra) tuyên bố lượng tử hóa hấp dẫn, nhưng nhà vật lý Jonathan Oppenheim chỉ ra bài báo không chứng minh được bất biến vi phân đồng hình và không đếm vi trạng thái cho entropy hố đen.",
-    "content": "Bài báo 'An algebraic quantization of gravity from the null cone' của Venkatesa Chandrasekaran (Stanford, đồng thời làm việc tại OpenAI), với lời cảm ơn ghi nhận đã dùng GPT-6 Astra, xuất hiện trên arXiv ngày 25/11 và được chủ tịch OpenAI Greg Brockman chia sẻ, tạo ra làn sóng chú ý sau loạt bản thảo toán của OpenAI.\nNhà vật lý Jonathan Oppenheim (UCL) phản biện rằng bài báo đi theo hướng lượng tử hóa chính tắc — chương trình đã bế tắc từ thập niên 1980 — và không giải quyết các vấn đề cốt lõi: nó giải các ràng buộc ở mức cổ điển rồi mới lượng tử hóa phần còn lại, và áp đặt bất biến vi phân đồng hình như một tiên đề thay vì chứng minh.\nOppenheim nhờ một bầy referee Claude liệt kê 21 trở ngại đã biết của lượng tử hóa chính tắc rồi đối chiếu: bài báo chỉ giải được 1 trở ngại nhỏ (bằng thủ thuật chuẩn), né 7, giả định cho qua 6 và không nhắc tới 7. Ông cũng chỉ ra bài báo không đếm vi trạng thái cho entropy hố đen mà chỉ dùng một lập luận giải tích tiếp tục cũ. Đây là bản thảo chưa bình duyệt, chưa được thiết lập.",
-    "url": "https://superposer.substack.com/p/has-ai-come-for-quantum-gravity",
-    "image": null,
-    "source": "Substack — Jonathan Oppenheim"
-  },
-  {
-    "ts": "2026-11-26T18:00:15+07:00",
-    "flow": "internet",
-    "category": "Game",
-    "title": "Phê Game: GTA 6 Đang Bị Game Thủ HÃM HẠI Như Thế Nào?",
-    "summary": "Video phân tích mới của Phê Game về GTA VI, đăng tối 26/11 — cách cộng đồng game thủ 'hãm hại' tựa game trong tuần ra mắt.",
-    "content": "Video mới của kênh Phê Game về GTA VI, đăng ngày 26/11 lúc 18:00 (giờ Việt Nam).\nVideo phân tích cách cộng đồng game thủ tương tác — và 'hãm hại' — GTA VI trong tuần đầu ra mắt, khi tựa game đang phá mọi kỷ lục doanh thu và lượng người chơi.",
-    "url": "https://www.youtube.com/watch?v=lMoizE0ya2A",
-    "image": "https://i.ytimg.com/vi/lMoizE0ya2A/hqdefault.jpg",
-    "source": "Phê Game"
-  },
-  {
-    "ts": "2026-11-26T18:30:04+07:00",
-    "flow": "internet",
-    "category": "Game",
-    "title": "Cờ Su: Hey, Don't Look At Me - Cái chết do ai?",
-    "summary": "Video mới của kênh Cờ Su (26/11 18:30) — phân tích câu chuyện đằng sau 'Hey, Don't Look At Me'.",
-    "content": "Video mới của kênh Cờ Su, đăng ngày 26/11 lúc 18:30 (giờ Việt Nam).\nVideo phân tích 'Hey, Don't Look At Me' — cái chết trong câu chuyện là do ai gây ra.",
-    "url": "https://www.youtube.com/watch?v=6wyNyeGTXQM",
-    "image": "https://i.ytimg.com/vi/6wyNyeGTXQM/hqdefault.jpg",
-    "source": "Cờ Su"
-  },
-  {
-    "ts": "2026-11-26T18:00:23+07:00",
-    "flow": "internet",
-    "category": "Game",
-    "title": "Game Cực Hay: Bạn còn nhớ Dragon Nest? | Dragon Nest: Tái Hiện Kinh Điển",
-    "summary": "Video mới của kênh Game Cực Hay (26/11 18:00) nhìn lại Dragon Nest và phiên bản 'Tái Hiện Kinh Điển'.",
-    "content": "Video mới của kênh Game Cực Hay, đăng ngày 26/11 lúc 18:00 (giờ Việt Nam).\nVideo nhìn lại Dragon Nest — tựa game từng gắn với nhiều game thủ Việt — và phiên bản 'Tái Hiện Kinh Điển'.",
-    "url": "https://www.youtube.com/watch?v=3Ouokp3Y0QQ",
-    "image": "https://i.ytimg.com/vi/3Ouokp3Y0QQ/hqdefault.jpg",
-    "source": "Game Cực Hay"
   }
 ]
