@@ -1,5 +1,60 @@
 [
   {
+    "ts": "2026-11-30T21:55:18+07:00",
+    "flow": "internet",
+    "category": "AI & Công nghệ",
+    "title": "Anthropic hoãn huấn luyện mô hình frontier tiếp theo ít nhất 6 tuần, đề xuất luật \"giới hạn tốc độ\" cho AI tự cải tiến",
+    "summary": "CEO Dario Amodei công bố trong bài luận \"We Must Pace the Frontier, Part 2\" ngày 30/11: Anthropic dời lịch pretraining mô hình thế hệ mới từ tháng 11 sang tháng 1/2027 để siết bảo mật trọng số mô hình và căn chỉnh; hơn 100 nhân sự được chuyển sang đội an toàn; công ty thử nghiệm chờ 14 ngày trước khi dùng mô hình frontier mới cho nghiên cứu nâng cấp mô hình kế tiếp.",
+    "content": "CEO Anthropic Dario Amodei công bố trong bài luận \"We Must Pace the Frontier, Part 2\" ngày 30/11 rằng Anthropic đang làm chậm quá trình phát triển các mô hình mạnh nhất của mình.\nCông ty đã hoãn pretraining cho thế hệ mô hình tiếp theo ít nhất 6 tuần, từ tháng 11 sang tháng 1/2027, với lý do yêu cầu cao hơn về căn chỉnh (alignment) và bảo vệ trọng số mô hình. Nếu tới tháng 1 tiến độ chưa đủ, Anthropic sẽ kéo dài thời gian hoãn. Công ty cũng tạm dừng phát hành rộng rãi các mô hình frontier mới và hoãn một số lần ra mắt vì các biện pháp bảo vệ chống lạm dụng nội bộ chưa đáp ứng yêu cầu của mô hình mạnh hơn.\nTrong thời gian này Anthropic chuyển hàng chục nhân sự kỹ thuật từ các đội pretraining, reinforcement learning và vận hành mô hình sang các dự án an toàn, và đang chuyển thêm hơn 100 người nữa, gồm nhiều lãnh đạo cấp cao. Công ty cho biết đã dùng chính mô hình của mình để tìm và sửa hơn 18.000 lỗ hổng bảo mật trong hệ thống nội bộ, đồng thời xây dựng các cụm máy tính tách biệt cao để huấn luyện và chạy các mô hình nhạy cảm nhất.\nAmodei cũng đề xuất 5 nguyên tắc cho luật AI bắt buộc, chỉ áp dụng cho các công ty ở hoặc gần frontier: đánh giá rủi ro bắt buộc (bao gồm cả huấn luyện và sử dụng nội bộ), kiểm tra của chính phủ và quyền dừng huấn luyện/phát hành, đánh giá viên nhúng bên trong lab theo mô hình giám sát ngân hàng, \"thanh điều khiển\" 60–90 ngày cho tự cải tiến đệ quy, và đặt ngưỡng an toàn theo khả năng thay vì giới hạn compute. Anthropic tự áp dụng thử nghiệm chờ 14 ngày trước khi dùng mô hình frontier mới cho nghiên cứu nâng cấp mô hình kế tiếp.",
+    "url": "https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/",
+    "image": "https://the-decoder.com/wp-content/uploads/2026/11/anthropic_claude_logo.png",
+    "source": "The Decoder (bài luận của Dario Amodei)"
+  },
+  {
+    "ts": "2026-11-30T22:00:00+07:00",
+    "flow": "internet",
+    "category": "Bảo mật",
+    "title": "Lỗ hổng nghiêm trọng RabbitMQ: chiếm quyền quản trị không cần đăng nhập (CVSS 9.1)",
+    "summary": "Lỗ hổng OAuth2 trong plugin quản trị RabbitMQ (GHSA-cfvg-5q96-8mhm) cho phép bất kỳ ai chạm được cổng quản trị cũng đúc được token đặc quyền mà không cần thông tin đăng nhập; đã có bản vá 4.4.1 và 4.3.8 từ 16/11.",
+    "content": "Một lỗ hổng nghiêm trọng trong message broker RabbitMQ cho phép bất kỳ ai chạm được cổng quản trị cũng đúc được token đặc quyền mà không cần thông tin đăng nhập, trên các triển khai dùng tính năng đăng nhập OAuth2 của plugin quản trị.\nLỗ hổng được theo dõi là GHSA-cfvg-5q96-8mhm (chưa có CVE), được dự án đánh giá Critical 9.1 trên thang CVSS. Plugin quản trị có một proxy chuyển tiếp yêu cầu token từ luồng đăng nhập tới nhà cung cấp danh tính; ở các phiên bản bị ảnh hưởng, proxy này trả lời cả những người gọi chưa từng xác thực, tự gắn client secret đã lưu của broker vào các yêu cầu thiếu secret và giữ nguyên scope được yêu cầu. Người gọi ẩn danh vì vậy có thể khiến broker hành xử như chính OAuth2 client của nó và yêu cầu một token đã ký với bất kỳ scope nào mà nhà cung cấp cấp.\nNhà nghiên cứu shanz0ng đã chứng minh trên image Docker quản trị RabbitMQ 4.4.0 chính thức: đúc token không cần thông tin đăng nhập, xác nhận token mang quyền quản trị, tạo tài khoản quản trị bền vững và đăng nhập qua AMQP bằng cùng token đó. Token được chấp nhận trên AMQP chạm tới hàng đợi và tin nhắn trên mọi virtual host, không chỉ giao diện quản trị.\nBản vá đã được merge ngày 22/10 và phát hành trong 4.4.1 và 4.3.8 từ 16/11. Ai chưa nâng cấp có hai biện pháp tạm thời theo khuyến cáo: gỡ cấu hình management.oauth_client_secret hoặc đặt xác thực trước cổng quản trị. Lưu ý: vá không gỡ bỏ tài khoản quản trị đã bị tạo ra qua lỗ hổng, và khuyến cáo không giải thích cách xác định token đã từng bị đúc hay chưa.",
+    "url": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhoSmv1wVrvDjv-wA339pSP0_Z4HGtw1JngF5I6qBEC6NYUfAcPSpSDzFJBbKNGwOEZ5f119weBXHmo5gtdjetJm64uqyVs2iqY1dWZUaJxoN3tzQJ5OoY-kPNvG3mrBdRSD9TvcqzTZEnSf3cSehG6neViAmVnKG6pNzDNeygTowIJg0nfXfgIsfdHIDw/s1600/rabbitmq.jpg",
+    "source": "The Hacker News"
+  },
+  {
+    "ts": "2026-11-30T22:00:00+07:00",
+    "flow": "internet",
+    "category": "Bảo mật",
+    "title": "Lỗ hổng TLS nghiêm trọng trên Erlang/OTP: mạo danh máy chủ, chặn lưu lượng mã hóa (CVE-2026-124286, CVSS 9.1)",
+    "summary": "Client TLS của Erlang/OTP hoàn tất bắt tay TLS 1.2 với máy chủ độc hại mà không cần chứng chỉ — chấp nhận kết nối như đã xác thực; ảnh hưởng OTP ≥ 17.0, vá lên 29.0.3 / 28.5.0.9 / 27.3.4.14 hoặc giới hạn client chỉ dùng TLS 1.3.",
+    "content": "Một lỗ hổng bảo mật nghiêm trọng đã được công bố trong phần cài đặt TLS client của Erlang/Open Telecom Platform (OTP), cho phép kẻ tấn công mạo danh một máy chủ HTTPS/TLS hợp lệ và chặn luồng liên lạc đã mã hóa.\nLỗ hổng được theo dõi là CVE-2026-124286, điểm CVSS 9.1/10.0. Một TLS client của Erlang/OTP được cấu hình xác thực đầy đủ phía máy chủ sẽ hoàn tất bắt tay TLS 1.2 — ví dụ với cipher suite ECDHE_RSA — khi máy chủ độc hại không gửi thông điệp Certificate và gửi một ServerKeyExchange không có chữ ký (tức ECDH ẩn danh được trình bày như một suite đã xác thực). Kết quả là client chấp nhận kết nối như đã xác thực dù không có chứng chỉ số nào chứng minh danh tính.\nKẻ tấn công ở vị trí adversary-in-the-middle vì vậy có thể mạo danh máy chủ hợp lệ đối với client bị ảnh hưởng, đọc và sửa đổi toàn bộ lưu lượng, ngay cả khi client được cấu hình xác thực đầy đủ phía máy chủ. Lỗ hổng ảnh hưởng OTP ≥ 17.0 (vá trong 29.0.3, 28.5.0.9, 27.3.4.14) và ssl ≥ 5.3.4 (vá trong 11.7.3, 11.6.0.8, 11.2.12.10).\nBiện pháp khắc phục: nâng cấp lên bản đã vá, hoặc giới hạn client chỉ dùng TLS 1.3 (không bị ảnh hưởng). Phương án cuối cùng — chỉ dùng các suite vận chuyển khóa RSA tĩnh — không được khuyến nghị vì thiếu forward secrecy. Đây là lỗ hổng critical thứ năm liên quan Erlang/OTP trong khoảng một năm qua; sau khi CVE-2025-32433 (CVSS 10.0) được công bố, lỗ hổng này đã bị khai thác thực tế nhắm vào y tế, nông nghiệp, truyền thông và công nghệ cao.",
+    "url": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjSV7VTLNMK923QJh8PgwDBLvHpDfXp0nPkruTsKNpTxvql17Egs7oaHcn_ULspUPfy0vdzPs3odx69ae4LKf4IlUhZSQMmuWm6rkT48-RcYdSH2ZOJmd0HGAMVjro9ALQH8gBlby1iOSN55mni-mJGsvZ1LdFul6LNe3Lb2y8dmo1WrBL_nAkVbAcZp2GY/s1600/erlang.jpg",
+    "source": "The Hacker News"
+  },
+  {
+    "ts": "2026-11-30T15:53:56+07:00",
+    "flow": "internet",
+    "category": "Bảo mật",
+    "title": "easyDNS bị xâm nhập: lộ dữ liệu ~100.000 khách hàng và khóa AWS",
+    "summary": "Nhà đăng ký tên miền easyDNS (Canada) xác nhận kẻ tấn công đột nhập qua hệ thống giám sát nội bộ ngày 25/11, sao chép bảng dữ liệu khách hàng và đọc khóa AWS API; lộ hash mật khẩu easyMail của 28.941 hộp thư (SHA256 không salt) cùng ~600 khóa AWS BYOK.",
+    "content": "Nhà đăng ký tên miền easyDNS (Canada) cho biết kẻ tấn công đã đánh cắp thông tin cá nhân của một số khách hàng và khóa AWS sau khi xâm nhập tài khoản AWS của công ty vào tuần trước.\nKẻ tấn công truy cập hệ thống của easyDNS qua một hệ thống giám sát nội bộ vào sáng thứ Tư 25/11. Cùng ngày, chúng sao chép các bảng cơ sở dữ liệu khách hàng và đọc khóa AWS API. Vụ xâm nhập được phát hiện sáng thứ Năm 26/11 sau khi khách hàng báo cáo khóa AWS của họ bị dùng trái phép; tới khoảng 17h ET cùng ngày, pháp y xác nhận điểm xâm nhập và khống chế được tấn công — và phát hiện vụ việc vượt ra ngoài khóa AWS.\nDữ liệu lộ tùy theo khách hàng, có thể gồm tên, địa chỉ email, địa chỉ thực, số điện thoại và fax, thông tin thanh toán giới hạn (4 số cuối thẻ, tháng/năm hết hạn, mã bưu chính), hash mật khẩu email cho 28.941 hộp thư easyMail (trên 14.780 tên miền) và một file cũ chứa 6.413 mật khẩu SMTP đi cho các tài khoản không còn hoạt động. Đáng chú ý, hash mật khẩu easyMail dùng SHA256 nhưng không có salt, nên dễ bị bẻ bằng brute-force.\nNgày 26/11 easyDNS đã thông báo cho khoảng 550 khách hàng trên ~600 khóa BYOK (Bring Your Own Key, dùng cho tích hợp easyRoute53) cộng 150 khóa sub-account trong tài khoản AWS của công ty; ngày thứ Sáu 27/11 thông báo cho khoảng 100.000 người dùng đang hoạt động. Công ty đang bắt buộc đặt lại mật khẩu ở lần đăng nhập tiếp theo vào control panel, yêu cầu khách hàng xoay ngay khóa AWS đã lưu và đổi mật khẩu easyMail. Kẻ tấn công không lấy được số thẻ tín dụng, mật khẩu tài khoản easyDNS hay khóa REST API.",
+    "url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
+    "image": null,
+    "source": "BleepingComputer"
+  },
+  {
+    "ts": "2026-11-30T21:00:10+07:00",
+    "flow": "internet",
+    "category": "Video",
+    "title": "Thư Viện Thiên Văn: Tại sao khoa học không thể loại bỏ sự tồn tại của \"CHÚA\"",
+    "summary": "Video mới của Thư Viện Thiên Văn đăng tối nay 30/11 (21:00 +07): bàn về giới hạn của khoa học trước câu hỏi về sự tồn tại của Chúa.",
+    "content": "Video mới của kênh Thư Viện Thiên Văn, đăng tối nay 30/11 lúc 21:00 (giờ Việt Nam).\nTiêu đề: \"Tại sao khoa học không thể loại bỏ sự tồn tại của \\\"CHÚA\\\"\" — video bàn về giới hạn của phương pháp khoa học trước câu hỏi về sự tồn tại của Chúa.",
+    "url": "https://www.youtube.com/watch?v=VJw3vjx0wsg",
+    "image": "https://i.ytimg.com/vi/VJw3vjx0wsg/hqdefault.jpg",
+    "source": "Thư Viện Thiên Văn"
+  },
+  {
     "ts": "2026-11-30T21:28:39+07:00",
     "flow": "facebook",
     "category": "Bảng tin cư dân",
@@ -3243,60 +3298,5 @@
     "url": "https://www.notebookcheck.net/GTA-6-PS5-and-PS5-Pro-players-note-downgraded-graphics-following-first-update.1461721.0.html",
     "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/LuciaSunsetGTA6.jpg",
     "source": "Notebookcheck"
-  },
-  {
-    "ts": "2026-11-27T16:33:00+07:00",
-    "flow": "internet",
-    "category": "Game",
-    "title": "Bản port PC không chính thức của GTA 6 đã chạy được multiplayer ở 25–30 FPS",
-    "summary": "Modder TeK đăng video 26/11: hai người chơi cùng xuất hiện trong một thế giới GTA 6 trên bản PC không chính thức, đồng bộ nhân vật và xe, có voice chat theo khoảng cách. Cộng đồng PortWatch VI xác nhận video là thật nhưng bản build vẫn riêng tư, chưa kiểm chứng độc lập.",
-    "content": "Modder TeK đăng video ngày 26/11 cho thấy hai người chơi cùng xuất hiện trong một thế giới GTA 6 trên bản PC không chính thức, đồng bộ nhân vật và xe, có voice chat theo khoảng cách, chạy ổn định 25–30 FPS.\nCộng đồng theo dõi PortWatch VI xác nhận đoạn video là thật, nhưng bản build vẫn là bản riêng tư và chưa được kiểm chứng độc lập. Rockstar vẫn chưa công bố ngày ra mắt bản PC chính thức.\nĐây là bản port không chính thức, dựng từ file game bị rò rỉ; Take-Two đã gỡ bỏ nhiều dự án port tương tự, trong đó có 3.007 repository GitHub bị DMCA ngày 24/11.",
-    "url": "https://www.tweaktown.com/news/114929/gta-6-pc-port-now-has-multiplayer-running-at-30fps/index.html",
-    "image": "https://static.tweaktown.com/news/1/1/114929_1_gta-6-pc-port-now-has-multiplayer-running-at-30fps.png?v=1795769975",
-    "source": "TweakTown"
-  },
-  {
-    "ts": "2026-11-27T18:00:00+07:00",
-    "flow": "internet",
-    "category": "Game",
-    "title": "Phân Tích Game: Tôi kể lại toàn bộ diễn biến trong GTA VI (Chương 1-3)",
-    "summary": "Video dài 30 phút 41 giây kể lại toàn bộ cốt truyện GTA VI từ chương 1 đến chương 3 — đúng dạng phân tích/lore của mục game, đăng 27/11 trên kênh Phân Tích Game.",
-    "content": "Video dài 30 phút 41 giây kể lại toàn bộ cốt truyện GTA VI từ chương 1 đến chương 3.\nĐăng 27/11/2026 18:00 +07 trên kênh Phân Tích Game (Người Già Chơi Game) — đúng dạng phân tích cốt truyện/lore của mục game.",
-    "url": "https://www.youtube.com/watch?v=uHJu5TKxYe8",
-    "image": "https://i.ytimg.com/vi/uHJu5TKxYe8/hqdefault.jpg",
-    "source": "Phân Tích Game"
-  },
-  {
-    "ts": "2026-11-28T11:28:15+07:00",
-    "flow": "facebook",
-    "category": "Bảng tin cư dân",
-    "title": "Giò lụa, chả mỡ, mọc tươi và gà mái làm sạch — pass trong ngày",
-    "summary": "Giò lụa không hàn the 75k/5 lạng, chả mỡ 70k/5 lạng, mọc tươi 75k/5 lạng, gà mái 2kg làm sạch 240k (giá đúng 260k); ship luôn trong ngày.",
-    "content": "Một sạp trong chợ khu pass nốt trong ngày: giò lụa không hàn the 75.000đ/5 lạng, chả mỡ ngon không ngấy, không phụ gia 70.000đ/5 lạng, mọc tươi 75.000đ/5 lạng, gà mái 2kg cả lông vừa làm sạch 240.000đ (giá đúng 260.000đ).\nShip luôn trong ngày.\nThông tin liên hệ nằm trong bài gốc tại group.",
-    "url": "https://facebook.com/groups/1770535389850168/permalink/4798141837089493/",
-    "image": null,
-    "source": "Chợ cư dân"
-  },
-  {
-    "ts": "2026-11-28T11:26:05+07:00",
-    "flow": "facebook",
-    "category": "Bảng tin cư dân",
-    "title": "Quýt sen Mường Khương 75k/2kg, cắt tận vườn",
-    "summary": "Quýt sen chuẩn Mường Khương, size VIP 5–6 quả/kg, vị ngọt đậm, thơm; 75.000đ/2kg.",
-    "content": "Quýt sen Mường Khương: hàng chuẩn sạch, vị ngọt đậm, thơm; size VIP 5–6 quả/kg, 75.000đ/2kg.\nMột sạp trong chợ khu cắt tận vườn, đảm bảo nguồn gốc, xuất xứ.\nThông tin liên hệ nằm trong bài gốc tại group.",
-    "url": "https://facebook.com/groups/1770535389850168/permalink/4798139700423040/",
-    "image": null,
-    "source": "Chợ cư dân"
-  },
-  {
-    "ts": "2026-11-28T11:23:08+07:00",
-    "flow": "facebook",
-    "category": "Bảng tin cư dân",
-    "title": "Cơm nhà cuối tuần: thực đơn đầy đủ, ship tận nơi",
-    "summary": "Bếp cơm nhà nhận đơn cuối tuần, ship tận nơi, freeship cư dân: cá trắm kho chuối 135k/h, thịt nấu đông 99k/h, gà kho gừng 99k/h, bò sốt vang 129k/h, sườn các món 135k/h, kèm canh, rau, cơm trắng 10k/2 bát.",
-    "content": "Bếp cơm nhà trong khu nhận đơn cuối tuần, ship tận nơi, freeship cư dân. Thực đơn: cá trắm kho chuối 135.000đ/hộp, thịt nấu đông 99.000đ/hộp, thịt kho tàu 105.000đ/hộp, thịt rang dừa/cháy cạnh/tôm 105.000đ/hộp, gà kho gừng 99.000đ/hộp, đậu nhồi thịt sốt cà chua 69.000đ/hộp, chả lá lốt 69.000đ/hộp, thịt viên sốt cà 75.000đ/hộp, thịt chưng mắm tép 99.000đ/hộp, sườn sốt cà chua/chua ngọt/hầm dưa chua 135.000đ/hộp, bò sốt vang 129.000đ/hộp, bò hầm dưa 115.000đ/bát to, cá thu rim mắm gừng/sốt cà chua 129.000đ/hộp, cá rô phi chiên 139.000đ/con to kèm nước chấm, tôm rang lá chanh 105.000đ/hộp, nõn tôm rim mắm hành 149.000đ/hộp, thịt luộc 115.000đ/hộp, trứng rán 59.000đ/hộp, chả mực Quảng Ninh 185.000đ/hộp, chả cốm Hà Nội 109.000đ/hộp, muối vừng giã tay/lạc rang muối 39.000đ/hộp.\nKèm canh rau ngót thịt 39.000đ/bát to, canh mướp hương/bầu/bí đỏ/chua thịt 49.000đ/bát to, khoai tây/su su/bắp cải xào thịt 49.000đ/hộp, cơm trắng 10.000đ/2 bát.\nBếp vẫn nhận đặt xôi, gà, mâm cỗ theo yêu cầu.\nThông tin liên hệ nằm trong bài gốc tại group.",
-    "url": "https://facebook.com/groups/1770535389850168/permalink/4798136333756710/",
-    "image": null,
-    "source": "Chợ cư dân"
   }
 ]
