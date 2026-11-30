@@ -1,5 +1,93 @@
 [
   {
+    "ts": "2026-11-29T12:00:00+07:00",
+    "flow": "internet",
+    "category": "AI & Công nghệ",
+    "title": "EngineAI ra mắt hai mô hình nền cho robot hình người, sẽ mở mã nguồn",
+    "summary": "Tại hội nghị nhà phát triển toàn cầu ở Thâm Quyến ngày 29/11, EngineAI công bố hai robot foundation model Awaken-HI và EngineAI-BFM, dự định mở mã nguồn trọng số BFM cùng quỹ hệ sinh thái 150 triệu USD.",
+    "content": "Awaken-HI là mô hình VLA cho vận động–thao tác của robot hình người, đạt 90% thành công với tổ hợp lệnh chưa từng gặp sau khi tiền huấn luyện trên 50.000 giờ dữ liệu chuyển động toàn thân người.\nEngineAI-BFM là mô hình hành vi đa dụng, mang tải trên 35 kg và tự di chuyển trên địa hình phức tạp.\nHãng dự định mở mã nguồn trọng số EngineAI-BFM và agent chuyển động RSI, kèm quỹ hỗ trợ hệ sinh thái 150 triệu USD.",
+    "url": "https://www.morningstar.com/news/pr-newswire/20261129cn07713/one-person-goes-fast-a-group-goes-far-engineai-wishes-to-build-a-global-ecosystem-on-its-worldwide-developer-conference",
+    "image": null,
+    "source": "PR Newswire"
+  },
+  {
+    "ts": "2026-11-28T21:00:00+07:00",
+    "flow": "internet",
+    "category": "AI & Công nghệ",
+    "title": "Sakana AI huấn luyện mô hình nền tự chủ Sawara, bản nhỏ ra mắt đầu 2027",
+    "summary": "CEO David Ha xác nhận với TechCrunch rằng Sakana AI bắt đầu huấn luyện Sawara ngay trong tháng 11/2026, bản nhỏ nhắm ra mắt đầu 2027 rồi mới tới bản lớn.",
+    "content": "Sawara là mảnh ghép pre-training còn thiếu để Sakana thành công ty AI full-stack.\nMô hình phục vụ sản xuất/công nghiệp Nhật Bản và nhu cầu an ninh, chạy on-premise để kiểm toán được, giảm phụ thuộc vào mô hình nước ngoài.\nHa cũng bác tin IPO trong ngắn hạn.",
+    "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+    "image": null,
+    "source": "TechCrunch"
+  },
+  {
+    "ts": "2026-11-29T12:00:00+07:00",
+    "flow": "internet",
+    "category": "Bảo mật",
+    "title": "Zero-day Cacti 4HTTP2SHELL có khuyến cáo chính thức, vá đã merge nhưng chưa phát hành",
+    "summary": "Dự án đã công bố khuyến cáo GHSA-5x85-g4vc-gq53 ngày 29/11 (đánh giá 8.8); bản vá đã merge vào nhánh 1.2.31 từ 28/11 nhưng vẫn chưa có bản phát hành chứa vá.",
+    "content": "Đây là diễn biến mới của zero-day Cacti đã được báo ngày 28/11: bản mới nhất trên GitHub vẫn là 1.2.31 từ 15/06.\nwatchTowr xác nhận đã ghi nhận khai thác thực tế từ 27/11. Chưa có mã CVE nên chưa vào CISA KEV.\nKhuyến nghị: tắt tài khoản guest và hạn chế truy cập giao diện web tới mạng quản trị cho tới khi có bản 1.2.32.",
+    "url": "https://blog.ostorlab.co/cacti-4http2shell-unauthenticated-rce.html",
+    "image": null,
+    "source": "Ostorlab"
+  },
+  {
+    "ts": "2026-11-29T12:00:00+07:00",
+    "flow": "internet",
+    "category": "Khoa học",
+    "title": "Hố đen nguyên thủy tí hon có thể đã làm nóng vũ trụ sơ khai lặng lẽ hơn dự tính",
+    "summary": "Nhóm Gouttenoire, Leister và Schwaller (Physical Review Letters) tính lại quá trình bay hơi của các hố đen nguyên thủy siêu nhẹ: tín hiệu sóng hấp dẫn 'poltergeist' yếu đi hàng bậc độ lớn so với mô hình cũ.",
+    "content": "Vì vật lý sụp đổ hấp dẫn bắt buộc các hố đen nguyên thủy siêu nhẹ (dưới ~1 tỷ gam) phải có một độ trải khối lượng tối thiểu, quá trình bay hơi diễn ra rải ra theo thời gian.\nNhờ đó một số vùng tham số khối lượng/mật độ từng bị loại trừ nay được mở lại — nhưng tín hiệu bay hơi cũng rơi xuống dưới tầm với của các đài quan sát tương lai.\nHy vọng còn lại là sóng hấp dẫn phát ra ngay từ lúc các hố đen hình thành.",
+    "url": "https://phys.org/news/2026-11-tiny-black-holes-early-universe.html",
+    "image": "https://scx1.b-cdn.net/csz/news/800a/2026/tiny-black-holes-could.jpg",
+    "source": "phys.org"
+  },
+  {
+    "ts": "2026-11-29T12:00:00+07:00",
+    "flow": "internet",
+    "category": "Khoa học",
+    "title": "Thiên hà xa xôi có thể chứa hai hố đen siêu nặng đang sáp nhập",
+    "summary": "Nhóm Jed McKinney (Đại học Texas tại Austin) dùng quang phổ JWST quan sát thiên hà AzTEC-1 ở z = 4,3 và ưu tiên giả thuyết đây là một cặp hố đen siêu nặng đang ở giai đoạn quỹ đạo cận-parsec cuối cùng.",
+    "content": "Vạch H-alpha rộng lệch xanh khoảng 1.245 km/s, hố đen ước tính ~160 triệu khối lượng Mặt Trời, vùng phát xạ nhỏ hơn ~675 parsec.\nGiả thuyết cặp hố đen sáp nhập được ưu tiên hơn gió thổi mạnh hay hố đen đã sáp nhập bị đá văng với tốc độ ~1.000 km/s.\nPhát hiện giúp hiểu cách các cặp hố đen siêu nặng tiến hóa sau khi thiên hà chủ sáp nhập, và nguồn sóng hấp dẫn tần số thấp mà các mảng định thời pulsar đang săn tìm.",
+    "url": "https://phys.org/news/2026-11-distant-galaxy-host-supermassive-black.html",
+    "image": "https://scx1.b-cdn.net/csz/news/800a/2026/-a-distant-galaxy-may.jpg",
+    "source": "phys.org"
+  },
+  {
+    "ts": "2026-11-29T12:00:00+07:00",
+    "flow": "internet",
+    "category": "Khoa học",
+    "title": "Hai thí nghiệm kéo dài tuổi thọ qubit mà không cần đo hội chứng lỗi lặp lại",
+    "summary": "Hai nhóm độc lập (Đại học Thanh Hoa/USTC và International Quantum Academy) cùng trình diễn trên Nature Physics phương pháp sửa lỗi lượng tử tự trị (AQEC), giúp qubit logic giữ thông tin lâu hơn qubit vật lý tốt nhất.",
+    "content": "Phương pháp chỉ dùng xung vi sóng điều khiển và tiêu tán được thiết kế để chuyển entropy do lỗi sang qubit phụ rồi reset qubit phụ, không cần đo hội chứng lỗi hay phản hồi thời gian thực.\nQubit logic giữ thông tin lâu hơn qubit vật lý tốt nhất trong cùng hệ thống: dài hơn ~4% (nhóm Cai, vượt điểm break-even) và ~2 mili-giây, dài hơn 18% (nhóm Ni, đồng thời cải thiện cả cảm biến lượng tử).\nCách này giảm mạnh nhu cầu phần cứng điều khiển nhanh (FPGA, đo QND lặp lại) và có thể dễ mở rộng hơn các phương pháp sửa lỗi dựa trên đo lường.",
+    "url": "https://phys.org/news/2026-11-qubit-lifetime-error-syndrome.html",
+    "image": "https://scx1.b-cdn.net/csz/news/800a/2026/two-distinct-studies-e.jpg",
+    "source": "phys.org"
+  },
+  {
+    "ts": "2026-11-29T19:00:25+07:00",
+    "flow": "internet",
+    "category": "Game",
+    "title": "Cờ Su phân tích game kinh dị The Treehouse Incident: \"Tôi vẫn đang thở dưới lòng đất\"",
+    "summary": "Cờ Su phân tích và lý giải game kinh dị The Treehouse Incident — câu chuyện về người vẫn 'đang thở' dưới lòng đất — theo đúng mạch game theory/lore của kênh.",
+    "content": "Video phân tích dựa trên video nguồn của kênh ɅM1NE.\nĐây là video mới của Cờ Su đăng ngày 29/11, theo đúng mạch game theory/lore mà kênh theo đuổi.",
+    "url": "https://www.youtube.com/watch?v=YeeDAPL0slo",
+    "image": "https://i.ytimg.com/vi/YeeDAPL0slo/hqdefault.jpg",
+    "source": "Cờ Su"
+  },
+  {
+    "ts": "2026-11-30T02:39:23+07:00",
+    "flow": "internet",
+    "category": "Game",
+    "title": "Red Dead Redemption 2 lập kỷ lục mới trên Steam nhờ cơn sốt GTA 6",
+    "summary": "Red Dead Redemption 2 vừa đạt đỉnh 105.000 người chơi cùng lúc trên Steam (theo SteamDB) — cao hơn ~6.000 so với kỷ lục tháng 2/2025 — khi game thủ PC quay lại miền Tây của Arthur Morgan trong lúc chờ tin chính thức về bản port GTA 6 lên PC.",
+    "content": "Đỉnh mới cao hơn ~6.000 so với kỷ lục tháng 2/2025 và hơn 50.000 so với thời điểm ra mắt PC 2019.\nĐợt giảm giá Black Friday (đến 7/12) cũng góp phần kéo người chơi quay lại.\nBài báo nhắc lại GamesBeat từng đưa tin Rockstar hướng tới bản PC trong Q1/2027, nhưng Rockstar chưa xác nhận.",
+    "url": "https://store.steampowered.com/news/group/9869/view/705537902631716872",
+    "image": "https://assets-prd.ignimgs.com/2021/07/05/rdr21280-1540446855527-1625498596567.jpg",
+    "source": "IGN"
+  },
+  {
     "ts": "2026-11-28T15:48:00+07:00",
     "flow": "internet",
     "category": "Bảo mật",
@@ -3210,93 +3298,5 @@
     "url": "https://facebook.com/groups/1770535389850168/permalink/4796792880557722/",
     "image": null,
     "source": "Chợ cư dân"
-  },
-  {
-    "ts": "2026-11-27T14:27:23+07:00",
-    "flow": "facebook",
-    "category": "Bảng tin cư dân",
-    "title": "Nem chua Thanh Hóa: nem dài 35k/chục, nem vuông 50k/chục",
-    "summary": "Một sạp trong chợ khu rao nem chua Thanh Hóa chuẩn vị truyền thống, nem sạch: nem dài 35k/chục (ship từ 2 chục), nem vuông 50k/chục.",
-    "content": "Nem chua Thanh Hóa chuẩn nem sạch, vị truyền thống: vị chua nhè nhẹ, mùi thơm ngậy của thịt nạc hòa quyện với tiêu, ớt, tỏi, lá đinh lăng; chấm tương ớt.\nGiá: nem dài 35k/chục (ship từ 2 chục), nem vuông 50k/chục.\nBảo quản ngăn mát tủ lạnh, ăn dần.\nThông tin liên hệ nằm trong bài gốc tại group.",
-    "url": "https://facebook.com/groups/1770535389850168/permalink/4796792387224438/",
-    "image": null,
-    "source": "Chợ cư dân"
-  },
-  {
-    "ts": "2026-11-27T14:24:22+07:00",
-    "flow": "facebook",
-    "category": "Bảng tin cư dân",
-    "title": "Cá bạc má tươi: 85k/kg, còn 2 kg",
-    "summary": "Một sạp trong chợ khu rao cá bạc má tươi, còn đúng 2 kg, bán nhanh 85k/kg; cá căng tròn, bao tươi, gợi ý làm nồi cá kho.",
-    "content": "Cá bạc má tươi ngon, còn đúng 2 kg. Cá căng tròn, bao tươi.\nGiá bán nhanh: 85k/kg. Sạp gợi ý mua về làm nồi cá kho.\nThông tin liên hệ nằm trong bài gốc tại group.",
-    "url": "https://facebook.com/groups/1770535389850168/permalink/4796789550558055/",
-    "image": null,
-    "source": "Chợ cư dân"
-  },
-  {
-    "ts": "2026-11-27T14:21:28+07:00",
-    "flow": "facebook",
-    "category": "Bảng tin cư dân",
-    "title": "Ba chỉ lợn bản: 175k/kg, vai giòn 150k/kg, giả cầy ướp sẵn 135k/kg",
-    "summary": "Một sạp trong chợ khu rao thịt lợn bản: ba chỉ rút sườn 175k/kg (mua từ 2 kg còn 160k/kg), vai giòn 150k/kg, giả cầy ướp sẵn 135k/kg.",
-    "content": "Ba chỉ lợn bản siêu sạch, nạc thơm, giòn: 6 kg ba chỉ rút sườn, 175k/kg, mua từ 2 kg còn 160k/kg.\nVai giòn: 150k/kg.\nGiả cầy ướp sẵn: 135k/kg (5 kg).\nThông tin liên hệ nằm trong bài gốc tại group.",
-    "url": "https://facebook.com/groups/1770535389850168/permalink/4796786213891722/",
-    "image": null,
-    "source": "Chợ cư dân"
-  },
-  {
-    "ts": "2026-11-27T14:20:26+07:00",
-    "flow": "facebook",
-    "category": "Bảng tin cư dân",
-    "title": "Hải sản tươi sống full bể: tôm sú 470k/kg, ghẹ xanh 600k/kg, hàu sữa 60k/kg",
-    "summary": "Một sạp hải sản trong chợ khu rao hàng tươi sống bơi trong bể đủ loại: tôm sú 470k/kg, tôm bộp biển 430k/kg, ốc hương 280k/kg, ngao hoa 190k/kg, hàu sữa 60k/kg, cá tầm Sapa 180k/kg, cá chép giòn 190k/kg, ghẹ xanh 600k/kg; có cả hàng cấp đông, mực câu tay và đồ khô, miễn ship khu vực lân cận.",
-    "content": "Hải sản tươi sống bơi trong bể, đủ loại: tôm sú sống to vip 470k/kg; tôm bộp biển tự nhiên 430k/kg; ốc hương to 280k/kg; ngao hoa đen to 190k/kg; ngao 2 cồi to 210k/kg; ngao trắng 40k/kg; hàu sữa to béo 60k/kg (tách +5k/kg, ship từ 2 kg); ruột hàu sữa 170k/kg.\nCá bơi sống: cá tầm Sapa 180k/kg; cá chép giòn 190k/kg; cá lăng đen 150k/kg; cá song hổ (cá mú) 290k/kg; cá chim vàng anh 300k/kg; cá hồi Nauy phi lê tươi 690k/kg.\nGhẹ xanh lưới to vip 600k/kg; cua tự nhiên không dây: cua thịt 450k–690k/kg tùy loại, cua gạch 820k–870k/kg, cua thịt sale 390k/kg; cốt lẩu hải sản 70k/túi; set lẩu hải sản tươi sống 400k–1 triệu.\nHàng cấp đông: tôm sú 340k/kg, tôm bộp 280k/kg, tôm he biển 280k/kg, bạch tuộc 230k–320k/kg; mực câu tay Cô Tô 320k–540k/kg tùy loại; cá phèn hồng 1 nắng 150k/kg, cá nục 1 nắng 140k/kg, cá thu 1 nắng 320k/kg; chả mực giã tay 450k/kg, nõn tôm 220k–380k/kg.\nĐồ khô: cá mờm cơm khô 360k/kg, cá chỉ vàng 250k–300k/kg, tép biển khô 160k/kg, mực khô Quảng Ninh 1,35–1,5 triệu/kg.\nMiễn ship khu vực lân cận.\nThông tin liên hệ nằm trong bài gốc tại group.",
-    "url": "https://facebook.com/groups/1770535389850168/permalink/4796784900558520/",
-    "image": null,
-    "source": "Chợ cư dân"
-  },
-  {
-    "ts": "2026-11-27T13:00:00+07:00",
-    "flow": "internet",
-    "category": "Game",
-    "title": "Phê Game: GTA VI & Một Ngày Hoàn Toàn Bình Thường Ở Leonida | SOI GAME #149",
-    "summary": "Phê Game đăng tập mới của series Soi Game lúc 12:00 trưa nay: dạo quanh một ngày 'bình thường' ở Leonida để soi chi tiết thế giới mở, NPC và đời sống trong GTA VI sau gần một tuần ra mắt.",
-    "url": "https://www.youtube.com/watch?v=ZvxsuRXNwWg",
-    "image": "https://i.ytimg.com/vi/ZvxsuRXNwWg/hqdefault.jpg",
-    "source": "Phê Game",
-    "content": "Phê Game đăng tập mới của series Soi Game lúc 12:00 trưa nay: 'GTA VI & Một Ngày Hoàn Toàn Bình Thường Ở Leonida | SOI GAME #149'. Video dạo quanh một ngày 'bình thường' ở Leonida để soi các chi tiết trong thế giới mở của GTA VI — cách NPC sinh hoạt, những chi tiết nhỏ trong thành phố và đời sống thường nhật sau gần một tuần game ra mắt.\nSoi Game là series phân tích/soi chi tiết quen thuộc của Phê Game; tập này tiếp tục mạch nội dung GTA VI của kênh sau video 'GTA 6 Đang Bị Game Thủ HÃM HẠI Như Thế Nào?' hôm qua."
-  },
-  {
-    "ts": "2026-11-27T13:00:00+07:00",
-    "flow": "internet",
-    "category": "Game",
-    "title": "The Wolf Among Us Remastered lên Nintendo Switch ngày 29/11 (Bắc Mỹ), 3/12 (châu Âu)",
-    "summary": "Bản làm lại của game trinh thám chọn-lựa-hậu-quả của Telltale theo truyện tranh Fables — Bigby Wolf điều tra vụ án mạng ở Fabletown; thêm chế độ Noir Mode đen trắng và hơn 1 giờ nội dung hậu trường.",
-    "url": "https://www.nintendo-insider.com/the-wolf-among-us-remastered-nintendo-switch-release-date/",
-    "image": "https://www.nintendo-insider.com/wp-content/uploads/2026/09/the_wolf_among_us_remastered_banner.jpeg",
-    "source": "Nintendo Insider",
-    "content": "Telltale Games xác nhận The Wolf Among Us Remastered sẽ lên Nintendo Switch ngày 29/11/2026 ở Bắc Mỹ và 3/12/2026 ở châu Âu, phát hành số trên eShop.\nBản remaster giữ nguyên lối chơi trinh thám chọn-lựa-hậu-quả của bản gốc: Bigby Wolf, cảnh sát trưởng của Fabletown, điều tra một vụ án mạng có nguy cơ phơi bày cộng đồng nhân vật cổ tích đang sống ẩn trong Manhattan những năm 1980, qua 5 tập truyện — Faith, Smoke & Mirrors, A Crooked Mile, In Sheep's Clothing và Cry Wolf.\nBản này nâng cấp hình ảnh, giao diện, hoạt ảnh và âm thanh, độ phân giải cao hơn, hiệu năng mượt hơn; thêm chế độ Noir Mode biến toàn bộ game thành đen trắng kiểu phim noir cổ điển và hơn 1 giờ nội dung hậu trường gồm phỏng vấn diễn viên và các cảnh bị cắt có thể chơi được."
-  },
-  {
-    "ts": "2026-11-27T13:00:00+07:00",
-    "flow": "internet",
-    "category": "Game",
-    "title": "HARK THE GHOUL chốt ngày ra mắt 21/1/2027 trên PS5, Xbox, Switch/Switch 2 và PC",
-    "summary": "Dungeon crawler góc nhìn thứ nhất trong một thành phố bị hổ phách ám ảnh, khám phá tự do với nhiều lối tắt và bí mật; demo đã có trên Steam.",
-    "url": "https://www.capsulecomputers.com.au/2026/11/seek-your-true-purpose-in-an-amber-crazed-city-full-of-secrets-hark-the-ghoul-comes-to-pc-and-consoles-in-january-2027/",
-    "image": null,
-    "source": "Capsule Computers",
-    "content": "Nhà phát hành Kwalee và studio Deep Denizens công bố HARK THE GHOUL sẽ ra mắt ngày 21/1/2027 trên PlayStation 5, Xbox Series X|S, Nintendo Switch, Nintendo Switch 2 và PC (Steam, GOG).\nĐây là game dungeon crawler góc nhìn thứ nhất, lấy bối cảnh một thành phố liên thông bị hổ phách ám ảnh, đầy bí mật, lối tắt và kẻ thù; lối chơi nhấn mạnh khám phá tự do. Game có artbook 72 trang trong game với bình luận của nhà phát triển và bộ lọc hình ảnh tùy chỉnh theo phong cách đồ họa xưa.\nBản demo cập nhật đã có trên Steam."
-  },
-  {
-    "ts": "2026-11-27T10:54:43+07:00",
-    "flow": "facebook",
-    "category": "Facebook",
-    "title": "Đánh giá model AI giá rẻ và model local chạy trên OpenClaw",
-    "summary": "Trải nghiệm thực tế dùng các model AI giá rẻ/miễn phí và model local trên OpenClaw để code tool đơn giản, ghi chú công việc và tổng hợp tin ngành: GPT-6-Luna bị chê 'tuyệt đối vô dụng', GLM 5.3 Flash hiểu nhầm sau khoảng 1 tuần, DeepSeek 4.1 Flash ghi chú tốt nhưng code phải sửa nhiều, còn Qwen 3.8 27B chạy local được khen chất lượng cực tốt.",
-    "content": "Tác giả chia sẻ trải nghiệm thực tế dùng các model AI giá rẻ/miễn phí và model local trên OpenClaw để code các tool đơn giản, ghi chú công việc hằng ngày và tổng hợp tin tức về ngành.\nClaude Sonnet 5.5 free được đánh giá ở đẳng cấp khác nên không nằm trong bài so sánh.\nGPT-6-Luna bị chê 'tuyệt đối vô dụng' cả khi code lẫn tổng hợp tin (bảo tổng hợp thì chỉ cho một câu rất ngắn); bản Terra cũng không khá hơn.\nGLM 5.3 Flash ghi chú công việc ổn lúc đầu nhưng sau khoảng 1 tuần bắt đầu hiểu nhầm nhiều, code khá tệ — dù vậy vẫn tốt hơn và rẻ hơn GPT-6.\nDeepSeek 4.1 Flash ghi chú rất tốt, đôi khi tìm ra cách hay (nhờ tạo ảnh trình bày thì tự tạo trang HTML rồi mở trình duyệt chụp lại khi tạo ảnh lỗi template), nhưng code thì phải prompt sửa miệt mài; hướng dẫn triển khai web TypeScript cơ bản thì loay hoay cả tiếng không xong.\nDeepSeek 4.1 Pro tổng hợp kiến thức về một lĩnh vực kém hơn hẳn bản Flash.\nQwen 3.8 27B chạy local qua Ray backend và vLLM trên 2 máy i9/RTX 4090 (chạy được trên máy Mac 32GB), mô hình dense truyền thống nên chậm nhưng chất lượng cực tốt: code web quản lý thiết bị server, switch, đấu nối port, cloud server gần như không lỗi; tổng hợp lỗ hổng bảo mật 24h vừa đủ, tự chia chủ đề, phân đoạn, đánh giá mức độ nghiêm trọng và đối chiếu với hệ thống đang quản lý để kết luận có bị ảnh hưởng không. Bản FP4 rất tốt, xuống 2-bit thì kém hẳn. Tác giả đang cho team dùng luôn model này.",
-    "url": "https://facebook.com/groups/j2team.community/permalink/3268132130185551/",
-    "image": null,
-    "source": "J2Team Community"
   }
 ]
