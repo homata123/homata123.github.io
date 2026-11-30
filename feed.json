@@ -1,5 +1,38 @@
 [
   {
+    "ts": "2026-11-30T09:00:00+07:00",
+    "flow": "internet",
+    "category": "AI & Công nghệ",
+    "title": "SpaceX và Tesla sắp sáp nhập toàn cổ phiếu — vụ hợp nhất lớn nhất lịch sử doanh nghiệp",
+    "summary": "Hai công ty của Elon Musk đang tiến gần tới thỏa thuận sáp nhập toàn cổ phiếu, có thể đạt được trước cuối năm hoặc ngay sau đó; tổng giá trị khoảng 3,4 nghìn tỷ USD.",
+    "content": "Theo The Wall Street Journal, SpaceX và Tesla đang tiến gần tới một thỏa thuận sáp nhập toàn cổ phiếu, qua đó hợp nhất đế chế kinh doanh của Elon Musk và trở thành vụ hợp nhất doanh nghiệp lớn nhất mọi thời đại. Hai bên có thể đạt thỏa thuận trước cuối năm hoặc ngay sau đó, dù các cuộc đàm phán vẫn có thể kéo dài.\nSpaceX — hãng phóng tên lửa thương mại và vận hành internet vệ tinh lớn nhất thế giới — được định giá khoảng 1,8 nghìn tỷ USD, trong khi Tesla, hãng xe có giá trị nhất nước Mỹ, khoảng 1,6 nghìn tỷ USD.\nVấn đề then chốt còn đàm phán là tỷ lệ hoán đổi: số cổ phiếu SpaceX dành cho mỗi cổ phiếu Tesla. Musk cho biết hồi tháng 10 rằng hai công ty đã lập các ủy ban đặc biệt để thảo luận về khả năng hợp nhất; ông tự rút khỏi quá trình vì xung đột lợi ích khi đồng thời là CEO cả hai bên.\nThương vụ vẫn cần đa số cổ đông Tesla thông qua và sự chấp thuận của các cơ quan quản lý toàn cầu.",
+    "url": "https://www.wsj.com/business/deals/spacex-and-tesla-close-in-on-merger-to-consolidate-musks-empire-3c294f3e",
+    "image": null,
+    "source": "The Wall Street Journal"
+  },
+  {
+    "ts": "2026-11-30T07:52:00+07:00",
+    "flow": "internet",
+    "category": "AI & Công nghệ",
+    "title": "China Telecom công bố mô hình Xingchen 4.1 Preview — 285 tỷ tham số, huấn luyện trên 8.192 chip Huawei Ascend 910C",
+    "summary": "Mô hình ngôn ngữ lớn 285 tỷ tham số (MoE, 17 tỷ tham số active, context 1 triệu token) được huấn luyện hoàn toàn trên chip AI nội địa Huawei Ascend 910C và framework MindSpore; trọng số mở theo giấy phép Apache 2.0.",
+    "content": "China Telecom vừa công bố báo cáo kỹ thuật và trọng số của mô hình ngôn ngữ lớn tự phát triển 'Xingchen (Star) 4.1 Preview', theo truyền thông Trung Quốc đưa tin ngày 30/11. Điểm đáng chú ý: mô hình được tiền huấn luyện bằng 8.192 bộ tăng tốc AI Huawei Ascend 910C cùng framework AI tự phát triển MindSpore — không dùng chip Nvidia.\nXingchen 4.1 có tổng cộng 285 tỷ tham số theo kiến trúc mixture-of-experts (MoE), với 17 tỷ tham số active cho mỗi token, xử lý được context tới 1 triệu token, hướng tới các tác vụ lập trình phức tạp và AI agent chạy dài.\nKiến trúc và hệ thống huấn luyện được thiết kế riêng theo đặc tính phần cứng của Ascend 910C: mô hình rộng và nông hơn (giảm từ 60 xuống 45 lớp), áp dụng DeepSeek Sparse Attention (DSA) cho xử lý context dài, đồng thời tối ưu vận hành cụm để kết nối hiệu quả 8.192 chip.\nTrọng số mô hình được phát hành theo giấy phép Apache 2.0, cho phép sử dụng thương mại và chỉnh sửa — một bước đi nhằm lan tỏa hệ sinh thái phát triển dựa trên bán dẫn nội địa trong ngành AI Trung Quốc. Tuy nhiên bài báo lưu ý vẫn chưa có kiểm chứng độc lập so sánh thời gian, chi phí và hiệu suất năng lượng huấn luyện với GPU Nvidia.",
+    "url": "https://www.ajupress.com/view/20261130095270085",
+    "image": "https://image.ajunews.com/images/site/ajupress/img/ajupress_share.png",
+    "source": "Aju Press"
+  },
+  {
+    "ts": "2026-11-30T02:12:00+07:00",
+    "flow": "internet",
+    "category": "AI & Công nghệ",
+    "title": "Black Friday: AI agent mua sắm đạt kỷ lục — có đơn vượt 10.000 USD",
+    "summary": "Dữ liệu Stripe cho thấy Black Friday là ngày bận rộn nhất từ trước tới nay của các AI shopping agent: khối lượng giao dịch tăng 36% so với kỷ lục trước, chi tiêu gần gấp đôi so với thứ Sáu tuần trước, một phần ba người dùng lần đầu để agent mua hộ.",
+    "content": "Theo dữ liệu giao dịch của Stripe và ví Link do kinh tế trưởng Ernie Tedeschi công bố, Black Friday là ngày bận rộn nhất từ trước tới nay đối với các AI shopping agent. Khối lượng giao dịch tăng 36% so với kỷ lục trước đó, chi tiêu gần gấp đôi so với thứ Sáu tuần trước (+95%), số đơn mua tăng 71% và số người dùng tăng 49%.\nMột phần ba người mua bằng agent trong ngày Black Friday là lần đầu tiên sử dụng hình thức này. Ngành bán lẻ chiếm tỷ trọng lớn nhất, gấp đôi mức trung bình tháng 10; các đơn hàng dao động từ 1 USD tới hơn 10.000 USD.\nStripe không công bố tổng doanh thu tuyệt đối hay tỷ trọng của mua sắm qua agent trong toàn bộ thương mại điện tử, nên quy mô thực tế có thể vẫn còn nhỏ — nhưng xu hướng tăng trưởng đang rõ ràng và liên tục, với mức chi tiêu qua agent trong 7 ngày qua gấp 99 lần mức ngày 1/9.",
+    "url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/",
+    "image": "https://the-decoder.com/wp-content/uploads/2026/11/stripe_logo_wall.png",
+    "source": "The Decoder"
+  },
+  {
     "ts": "2026-11-30T08:32:25+07:00",
     "flow": "facebook",
     "category": "Bảng tin cư dân",
@@ -3265,38 +3298,5 @@
     "url": "https://facebook.com/groups/aiartworksvn/permalink/4631902813689233/",
     "image": null,
     "source": "AI Artworks VN"
-  },
-  {
-    "ts": "2026-11-27T17:27:46+07:00",
-    "flow": "facebook",
-    "category": "Bảng tin cư dân",
-    "title": "Cam Canh Mộc Châu vào vụ: 125k/2kg, Táo Mật Phú Sỹ 100k/2kg",
-    "summary": "Một sạp trong chợ khu rao cam Canh Mộc Châu đợt mới vào vụ, vỏ mỏng, mọng nước, ngọt: hàng chọn 125k/2kg, 180k/3kg; kèm táo Mật Phú Sỹ đang vào vụ, ngọt, tỷ lệ mật 70–80%, 100k/2kg; freeship quanh khu.",
-    "content": "Cam Canh Mộc Châu đợt này vào vụ: vỏ mỏng dính, mọng nước, ngọt, đã được test kỹ, không khô đầu.\nGiá: hàng chọn 125k/2kg, 180k/3kg. Cam về chuyến mới tươi rói.\nTáo Mật Phú Sỹ đang vào vụ, ăn ngon, ngọt, chất táo đanh, tỷ lệ mật 70–80%: 100k/2kg.\nFreeship quanh khu.\nThông tin liên hệ nằm trong bài gốc tại group.",
-    "url": "https://facebook.com/groups/1770535389850168/permalink/4797009677202709/",
-    "image": null,
-    "source": "Chợ cư dân"
-  },
-  {
-    "ts": "2026-11-27T17:26:12+07:00",
-    "flow": "facebook",
-    "category": "Bảng tin cư dân",
-    "title": "Set nướng từ 250k/set, ship tận nơi 24/7",
-    "summary": "Một sạp trong chợ khu rao set nướng cho buổi tối quây quần bên bếp than: nướng than hoa, nướng chảo đều có, từ 250k/set, ship tận nơi 24/7.",
-    "content": "Set nướng thơm ngon cho buổi tối quây quần bên bếp than hồng: nướng than hoa, nướng chảo đều có.\nGiá từ 250k/set. Ship tận nơi 24/7.\nThông tin liên hệ nằm trong bài gốc tại group.",
-    "url": "https://facebook.com/groups/1770535389850168/permalink/4797008083869535/",
-    "image": null,
-    "source": "Chợ cư dân"
-  },
-  {
-    "ts": "2026-11-27T17:25:28+07:00",
-    "flow": "facebook",
-    "category": "Bảng tin cư dân",
-    "title": "Nhót chẩm chéo: 150k/set đầy đủ",
-    "summary": "Một sạp trong chợ khu rao nhót chẩm chéo 150k/set đầy đủ, nước chấm tự làm giã tay theo kiểu Tây Bắc; sẵn ship.",
-    "content": "Nhót chẩm chéo: 150k/set đầy đủ.\nNước chấm tự làm, chẩm chéo Tây Bắc giã tay — sạp cho biết năm ngoái đã bán cả nghìn set nhờ khách truyền tai nhau về nước chấm.\nSẵn ship.\nThông tin liên hệ nằm trong bài gốc tại group.",
-    "url": "https://facebook.com/groups/1770535389850168/permalink/4797007460536264/",
-    "image": null,
-    "source": "Chợ cư dân"
   }
 ]
