@@ -1,5 +1,27 @@
 [
   {
+    "ts": "2026-12-01T22:00:00+07:00",
+    "flow": "internet",
+    "category": "Bảo mật",
+    "title": "5.000+ trang game-cheat giả trên Hugging Face và GitHub phát tán mã độc đánh cắp dữ liệu",
+    "summary": "JFrog phát hiện 3.501 Hugging Face Spaces và 1.559 repo GitHub quảng cáo cheat/bot game giả, dẫn người dùng tới mã độc đánh cắp mật khẩu trình duyệt, cookie và phiên Roblox/Steam; kẻ tấn công dùng thủ thuật ClickFix và ẩn máy chủ điều khiển trong hợp đồng thông minh Ethereum.",
+    "content": "Công ty an ninh chuỗi cung ứng JFrog cho biết đã phát hiện 3.501 Hugging Face Spaces và 1.559 kho GitHub quảng cáo các công cụ cheat, bot game giả mạo, tất cả đều dẫn người dùng tới mã độc. Đợt mới nhất xuất hiện từ tối Chủ nhật đến sáng thứ Hai, với tốc độ khoảng một repo mới mỗi 30 giây trong 11 giờ; các tài khoản đứng sau đã trao đổi khoảng 340.000 lượt sao GitHub giả để tạo vẻ uy tín.\nTrong chuỗi tấn công được phân tích, nạn nhân bị dụ dán lệnh cài đặt vào Win+R để PowerShell tải và chạy mã từ xa (thủ thuật ClickFix), hoặc mở file ZIP bảo vệ bằng mã PIN 5852 chứa trình cài đặt Go giải mã và chạy một trình đánh cắp thông tin trong bộ nhớ. Trình này thu thập mật khẩu trình duyệt, cookie, lịch sử, dữ liệu autofill, dữ liệu phiên Roblox và Steam, nội dung clipboard và ảnh chụp màn hình.\nĐáng chú ý, mã độc không hard-code máy chủ điều khiển mà đọc địa chỉ từ một hợp đồng thông minh trên blockchain Ethereum (kỹ thuật EtherHiding, đã dùng từ 2023); hợp đồng đã đổi địa chỉ 14 lần, gần nhất là sang tefhvibe[.]com. Chưa có số liệu nạn nhân. JFrog đã báo cáo cho cả hai nền tảng; GitHub đã gỡ đợt khoảng 500 repo trước đó. Lời khuyên: tuyệt đối không dán lệnh cài đặt từ trang tải về vào Win+R/PowerShell; ai đã chạy nên ngắt mạng, đổi mật khẩu và thu hồi phiên từ thiết bị sạch.",
+    "url": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi5hSqO-gBKfO7KCmp4i33pQvmhaceN8D3w_jEj9K9QEwkfYmgBBcPf2PXpQgFTT6zwi1voex8hyphenhyphenMbm3mBRFG7BcXTPnrOFlDEvXgx_p80tja-oMxnkJ8Rt4zUJoex5NWCjiF-SQL4OzLHigDMLvK0X0-l_aKUXIdTSYY9hUas4VlKCfWhT_0sG7pledzY/s1600/hugging.jpg",
+    "source": "The Hacker News"
+  },
+  {
+    "ts": "2026-12-01T22:00:00+07:00",
+    "flow": "internet",
+    "category": "Bảo mật",
+    "title": "Spyware Protopterus mới nhắm vào gia đình tù nhân chính trị Azerbaijan",
+    "summary": "Điều tra chung của Access Now, Citizen Lab (Toronto) và Qurium phát hiện họ mã độc Windows chưa từng được ghi nhận, phát tán qua spear-phishing giả danh tổ chức nhân quyền; có khả năng ghi phím, chụp màn hình, ghi âm và tự hủy sau 2,5 giờ.",
+    "content": "Một chiến dịch do Access Now, Citizen Lab (Đại học Toronto) và Qurium điều tra đã phát tán họ mã độc Windows mới mang tên Protopterus tới người thân và đồng nghiệp của các nhà bất đồng chính kiến Azerbaijan đang bị giam giữ — gồm vợ của các tù nhân chính trị như nhà báo Samira Gasimli và nhân viên trung tâm nghiên cứu KharCenter. Các vụ tấn công được quan sát từ tháng 11/2025 đến tháng 3/2026 và được đánh giá là của một actor nghi do chính phủ Azerbaijan hậu thuẫn.\nKẻ tấn công giả danh Quỹ châu Âu vì Dân chủ (qua tài khoản Proton Mail giả) và một nhân vật Facebook giả mạo tự xưng là nhân viên Ủy ban Bảo vệ Nhà báo, dụ nạn nhân bấm link rút gọn để tải file RAR/ZIP. Chuỗi tấn công đi qua website đã bị hack của chi nhánh Caucasus thuộc tổ chức cứu trợ CARE International, rồi dùng VBS tải PowerShell và chạy file previewer.exe qua pcalua.exe.\nProtopterus viết bằng C++ có thể lập hồ sơ hệ thống, ghi phím, chụp màn hình, lấy clipboard, ghi âm và thực thi lệnh từ máy chủ điều khiển m.needtowatchthelist[.]com; nó duy trì bằng khóa RunOnce, quét các công cụ phân tích như IDA Pro và Wireshark, rồi tự xóa sau 2,5 giờ hoặc khi phát hiện công cụ phân tích. Mã độc có điểm chung với một mẫu đã lên VirusTotal từ cuối tháng 10/2024, cho thấy nó đã tránh bị phát hiện suốt thời gian qua.",
+    "url": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6Zb0DTLjMqP_w2mJaVQ732mWYaIZ0WN16FKqe7LoDMfD65s9NyErrDVSv_aY-Jo_r4S8hSc05MVWdGHFSrtBv4MtODuGS6NnxpYU7WE_3sFwg2yndMGC0PrnbpxaBX_BDDJI93bg5rW1yk2L24q_hg4pRlSthDJm1C3ci5DDN9gufsgJ81UhlDriz1KF3/s1600/spyware.jpg",
+    "source": "The Hacker News"
+  },
+  {
     "ts": "2026-12-01T21:23:57+07:00",
     "flow": "facebook",
     "category": "Bảng tin cư dân",
@@ -3276,27 +3298,5 @@
     "url": "https://aiworldtoday.com/news/sakana-namazu-small-nemotron-30b",
     "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:630/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Faiworldtoday.com%2Fimages%2F2026-11%2Fsakana-namazu-small-workstation-6b0b77f60598a.png",
     "source": "AI World Today"
-  },
-  {
-    "ts": "2026-11-29T15:14:30+07:00",
-    "flow": "internet",
-    "category": "Bảo mật",
-    "title": "Lỗ hổng Drupal CVE-2026-136716 (CVSS 9.8) đang bị khai thác ngoài thực địa",
-    "summary": "CISA đưa CVE-2026-136716 vào danh mục KEV ngày 27/11, hạn vá 30/11; lỗ hổng thứ hai trong trình cài đặt Drupal chỉ trong một tuần — site để install.php truy cập từ xa có thể bị chiếm toàn quyền.",
-    "content": "CISA đã đưa CVE-2026-136716 vào danh mục lỗ hổng đã biết bị khai thác (Known Exploited Vulnerabilities) ngày 27/11, yêu cầu các cơ quan liên bang Mỹ khắc phục trước 30/11.\nĐây là lỗ hổng truy cập trái phép (improper check for unusual conditions) trong trình cài đặt của Drupal core, được đánh giá \"Highly critical\" 21/25. Nó xuất hiện chỉ một tuần sau CVE-2026-132165 (CVSS 9.8, cũng đang bị khai thác): bản vá trước chưa xử lý hết các site ở trạng thái cài đặt dở dang, và Drupal Security Team cảnh báo \"đang bị khai thác ngoài thực địa — site nào để trình cài đặt truy cập được từ xa sau SA-CORE-2026-017 vẫn có thể đã bị xâm nhập\".\nQuản trị viên cần cập nhật lên Drupal 10.6.23, 11.3.23 hoặc 11.4.14, chạy update.php và khóa install.php. Khai thác trên các site thực đã được ghi nhận từ 19/11.",
-    "url": "https://securityonline.info/cve-2026-136716-drupal-installer-vulnerabilities/",
-    "image": "https://securityonline.info/wp-content/uploads/2026/11/drupal-installer-vulnerabilities-cve-2026-136716-exploited.webp",
-    "source": "SecurityOnline.info"
-  },
-  {
-    "ts": "2026-11-29T16:00:00+07:00",
-    "flow": "internet",
-    "category": "Bảo mật",
-    "title": "Hai lỗ hổng GeoServer đang bị khai thác, nối chuỗi thành RCE không cần xác thực",
-    "summary": "CISA đưa CVE-2026-120705 (8.6) và CVE-2026-129243 (8.8) vào KEV ngày 27/11; watchTowr ghi nhận khai thác thực tế từ 25/11 — cần cập nhật lên GeoServer 3.0.2, 2.28.6 hoặc 2.27.7.",
-    "content": "CISA đã đưa hai lỗ hổng GeoServer vào danh mục KEV ngày 27/11: CVE-2026-120705 (CVSS 8.6, XML injection trong thao tác WFS GetFeatureById, cho phép đọc file cục bộ hoặc gây SSRF) và CVE-2026-129243 (CVSS 8.8, lỗi phân quyền — chỉ cần thêm tiền tố như \"x/WFS\" vào tên service là qua mặt được kiểm tra bảo mật).\nTheo watchTowr, kẻ tấn công đã khai thác thực tế từ rạng sáng 25/11. Hai lỗi này nằm trong chuỗi 5 lỗ hổng có thể nối thành thực thi mã từ xa không cần xác thực trên bản cài mặc định, theo nghiên cứu của Rapid7 (Jonah Burgess, bí danh CryptoCat).\nCác bản vá đã có trong GeoServer 3.0.2, 2.28.6 và 2.27.7; các phiên bản cũ hơn 2.27 không còn được vá. Hạn khắc phục cho cơ quan liên bang Mỹ là 30/11.",
-    "url": "https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html",
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhi8jBS9UW1bUouUo2cLun5A5rtqPOFJoVQctV4ZsoX9uuMottAxM0HLjLZrvTVGU1GtrewszjOwVMBkvHgyFIBsOndc049nwMidNiVnnoKCOePOhy-XDsjiVjxFvubbxn-Z6ca8VJAxxgLmyQ9KGYBRMWV5GP2et02dmXzcG3jKJw1p_njPdaPuJAaxAz1/s1600/geoserver.png",
-    "source": "The Hacker News"
   }
 ]
