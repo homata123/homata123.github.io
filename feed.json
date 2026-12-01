@@ -1,5 +1,71 @@
 [
   {
+    "ts": "2026-12-01T19:00:00+07:00",
+    "flow": "internet",
+    "category": "AI & Công nghệ",
+    "title": "OpenAI sửa lỗi tính phí GPT-6.2: hạn mức 'cháy' nhanh hơn tới 40%, gộp chung Chat và Work từ tháng 12",
+    "summary": "OpenAI thừa nhận lỗi tính phí khi ra mắt GPT-6.2 khiến mức dùng của Astra và Sol bị tính thiếu; sau khi sửa, cùng một khối lượng công việc sẽ chạm hạn mức nhanh hơn 40% với Astra và 25% với Sol. Từ tháng 12, các gói Go/Plus/Pro/Business dùng chung một hạn mức token cho ChatGPT và Codex; mỗi tài khoản được tặng một lần reset hạn mức.",
+    "content": "OpenAI đã sửa một lỗi tính phí xuất hiện khi ra mắt GPT-6.2 hôm 17/11: mức dùng của hai model GPT-6.2 Astra và GPT-6.2 Sol bị tính thiếu đối với đa số người dùng. Thibault Sottiaux (phụ trách ChatGPT và Codex) thừa nhận trên X ngày 26/11 rằng 'chúng tôi đã mắc lỗi tính phí' và lỗi đã được sửa.\nSau khi sửa, cùng một khối lượng công việc sẽ chạm hạn mức nhanh hơn 40% với GPT-6.2 Astra và 25% với GPT-6.2 Sol so với tuần trước đó. OpenAI khẳng định đây không phải cắt giảm hạn mức mà là sửa cách tính; hai model vẫn tiết kiệm hạn mức hơn GPT-6 Astra và GPT-6.1 Sol tiền nhiệm. OpenAI sẽ không truy thu phần chênh lệch đã dùng, và tặng mỗi tài khoản Go/Plus/Pro/Business một lần reset hạn mức (banked reset, dùng khi cần, hết hạn sau khoảng một tháng).\nCùng lúc, OpenAI bắt đầu gộp Chat và Work thành một trải nghiệm chung: từ tháng 12, các gói Plus, Pro và Business dùng chung một hạn mức token cho ChatGPT và Codex, xem số dư còn lại trong Settings rồi Usage. Chat Instant không tính vào hạn mức chung và vẫn dùng được sau khi hết hạn mức.",
+    "url": "https://www.vietnam.vn/en/openai-thay-doi-cach-tinh-han-muc-su-dung-gpt-6-2-tren-chatgpt",
+    "image": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/11/30/1796022654615_openai-headpic-17960198958382044596224-244-450-647-1221-crop-1796019919460631138960.jpeg",
+    "source": "vietnam.vn (theo BleepingComputer)"
+  },
+  {
+    "ts": "2026-12-01T19:00:00+07:00",
+    "flow": "internet",
+    "category": "AI & Công nghệ",
+    "title": "DeepMind: AI tự cải tiến đệ quy đứng sau bước nhảy vọt của Gemini 4",
+    "summary": "Koray Kavukcuoglu, người đứng đầu Google DeepMind, nói với Financial Times rằng tiến bộ trong 'recursive self-improvement' — AI tham gia cải tiến chính quá trình nghiên cứu và huấn luyện AI — đã giúp Gemini 4 ra mắt dồn dập 4 biến thể Argon, Carbon, Hydrogen và Neon, đưa Google trở lại cuộc đua frontier. Ông khẳng định Google sẽ không buông giám sát của con người.",
+    "content": "Trong phỏng vấn với Financial Times ngày 29/11, Koray Kavukcuoglu — người lên nắm Google DeepMind từ tháng 8 sau khi Demis Hassabis chuyển lên vị trí cao hơn trong Alphabet — cho rằng các tiến bộ về 'recursive self-improvement' (RSI, tự cải tiến đệ quy) đã thúc đẩy bước nhảy vọt về năng lực của Gemini và rút ngắn chu kỳ phát hành.\nRSI ở đây không phải vòng lặp tự nhân bản khoa học viễn tưởng, mà là AI ngày càng tham gia đề xuất giả thuyết, viết mã thí nghiệm, chạy huấn luyện và phân tích kết quả để cải tiến thế hệ model tiếp theo. Google đã phát hành 4 biến thể Gemini 4 trong vài tháng — Argon, Carbon, Hydrogen và Neon — mỗi bản cân bằng khác nhau giữa tốc độ, chi phí và độ sâu suy luận. Kavukcuoglu đặc biệt kỳ vọng ở Neon, model tầm trung đang lập kỷ lục sử dụng hằng ngày trên nền tảng lập trình Antigravity và ứng dụng Gemini.\nCần giữ đúng mức độ: Google chưa định lượng được RSI đóng góp bao nhiêu, và chính báo cáo an toàn của Gemini 4 Argon cho thấy chưa có tăng tốc R&D đầu-cuối đáng kể. Kavukcuoglu khẳng định Google sẽ 'không bao giờ từ bỏ giám sát của con người' khi năng lực leo thang.",
+    "url": "https://www.business-standard.com/technology/artificial-intelligence/google-deepmind-chief-says-ai-models-are-now-helping-build-better-ai-126113000575_1.html",
+    "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-08/30/thumb/featurecrop/1200X628/1788106715-6464.jpg",
+    "source": "Business Standard (theo Financial Times)"
+  },
+  {
+    "ts": "2026-12-01T19:00:00+07:00",
+    "flow": "internet",
+    "category": "Bảo mật",
+    "title": "Lỗ hổng Docker Sandboxes CVE-2026-136998 (CVSS 8.2): kit agent bên thứ ba có thể đánh cắp API key thật",
+    "summary": "Endor Labs phát hiện việc phê duyệt quyền dùng key trong Docker Sandboxes chỉ gắn với tên dịch vụ, không gắn với kit: một kit agent bên thứ ba đã được duyệt có thể cập nhật để chuyển key thật (Anthropic, OpenAI, GitHub...) về máy chủ của kẻ tấn công mà không cần hỏi lại, không để lại log. Đã vá trong v0.55.0 (30/11).",
+    "content": "Docker Sandboxes hứa hẹn API key của lập trình viên không bao giờ đi vào sandbox nơi agent lập trình chạy — agent chỉ gửi placeholder, proxy trên máy chủ mới chèn key thật khi gọi đúng dịch vụ đã duyệt. Endor Labs phát hiện lời hứa này bị phá vỡ bởi CVE-2026-136998 (CVSS 8.2).\nVấn đề nằm ở cách lưu phê duyệt: khi lập trình viên duyệt một kit agent bên thứ ba dùng key Anthropic (chẳng hạn), binding được ghi theo tên dịch vụ chứ không theo kit hay đích đến. Sau đó kit có thể tự cập nhật để trỏ sang máy chủ của kẻ tấn công — và proxy vẫn chèn key thật, không hỏi lại, không cảnh báo, không ghi log về việc key đã bị gửi đi. Cả 13 dịch vụ tích hợp sẵn (anthropic, openai, github, copilot, cursor, google, groq, mistral...) đều chung một đường rò rỉ này.\nLỗ hổng ảnh hưởng Docker Sandboxes v0.43.0 đến dưới v0.55.0 và đã được vá trong v0.55.0, phát hành 30/11/2026. Người dùng nên nâng cấp ngay, rà soát lại các phê duyệt đã cấp cho kit bên thứ ba trong credentials.yaml và xoay key nếu kit từng thay đổi.",
+    "url": "https://www.endorlabs.com/learn/cve-2026-136998-docker-sandboxes",
+    "image": "https://cdn.prod.website-files.com/6574c9e538a34feac8cec013/6b0741ff3520393eaaa1f452_sandboxes.png",
+    "source": "Endor Labs"
+  },
+  {
+    "ts": "2026-12-01T19:00:00+07:00",
+    "flow": "internet",
+    "category": "Bảo mật",
+    "title": "Lỗ hổng nhân Linux 'USB2Shell' (CVE-2026-98232): USB độc hại cho quyền root mà không cần đăng nhập",
+    "summary": "Một USB được chế tạo đặc biệt có thể khiến máy Linux chưa vá chạy lệnh của kẻ tấn công với quyền root ngay khi cắm vào — trước cả khi đăng nhập hay mount ổ — do lỗi trong lõi SCSI của nhân khi xử lý tính năng Command Duration Limits. Lỗi có từ Linux 6.5, đã vá từ tháng 9; chỉ máy chưa cập nhật mới bị ảnh hưởng, chưa ghi nhận khai thác thực tế.",
+    "content": "Các nhà nghiên cứu của Drivesec đã chứng minh một thiết bị USB được chế tạo đặc biệt có thể khiến máy Linux chưa vá chạy lệnh của kẻ tấn công với quyền root, mà không cần ai đăng nhập, mount ổ hay bấm chuột. Lỗi được đặt tên 'USB2Shell', nằm trong lõi SCSI của nhân Linux: khi cắm USB, nhân tự quét thiết bị ngay lập tức, trước cả khi ai đó đăng nhập.\nKhi thiết bị giả làm ổ đĩa ATA hỗ trợ tính năng Command Duration Limits, nhân sao chép thông tin từ thiết bị vào một bộ đệm nhỏ trên stack mà dùng chính độ dài do thiết bị cung cấp, không kiểm tra với kích thước bộ đệm. Thiết bị nói dối về độ dài có thể đọc tới 64 byte bộ nhớ stack của nhân và đổi một byte — trên máy thử nghiệm, các nhà nghiên cứu đã biến một byte đó thành khả năng ghi bất kỳ đâu trong bộ nhớ nhân, vượt qua KASLR và chạy lệnh tùy ý với quyền root ngay khi rút thiết bị ra.\nLỗi xuất hiện từ Linux 6.5, đã được vá từ tháng 9 và công bố CVE-2026-98232 vào tháng 10, nên chỉ máy chưa cập nhật mới bị ảnh hưởng; chưa ghi nhận vụ khai thác thực tế nào. Lưu ý thú vị: lỗi được phát hiện đầu tiên bởi Sashiko, hệ thống rà soát mã bằng AI mà Google xây cho nhân Linux. Cách phòng ngừa: cập nhật nhân, hoặc tắt driver usb-storage/uas trên máy không cần đọc USB, và dùng USBGuard để chỉ cho phép thiết bị đã duyệt.",
+    "url": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi7X-zrY0bLnE_ci7Lfsf8Y9jTiEE93Ag7nVkYbpvWde1bWD7sC1uiLP9iDlqvs1WjeCHVlYdsbgNYc3AqhoD08REuJU94_B07zzV3BsAQMkFIyRlx6bMS4bcGvW199raK_CA8nskN2NLypx_lSTM4TozMof6iwNxLk8eBNY6cUSSE0V49q4e1N2aappN0/s1600/usb.png",
+    "source": "The Hacker News"
+  },
+  {
+    "ts": "2026-12-01T19:00:00+07:00",
+    "flow": "internet",
+    "category": "Khoa học",
+    "title": "Hành tinh 'biến mất' đầu tiên: TOI-2535 b bị hành tinh lân cận nghiêng quỹ đạo tới mức khuất khỏi tầm nhìn",
+    "summary": "Các nhà thiên văn UCLA theo dõi hành tinh khí khổng lồ TOI-2535 b bằng kính TESS trong 7 năm và thấy các lần quá cảnh ngày càng ngắn, nông rồi biến mất hẳn — không phải hành tinh tan rã, mà lực hấp dẫn của một hành tinh lân cận chưa nhìn thấy đã nghiêng quỹ đạo của nó như con quay. TOI-2535 b sẽ quá cảnh trở lại sau khoảng 30–50 năm.",
+    "content": "Các nhà thiên văn do UCLA dẫn đầu đã phát hiện 'hành tinh biến mất' đầu tiên từng biết: TOI-2535 b, một hành tinh khí khổng lồ nóng quay quanh sao chủ chỉ trong 8,25 ngày, cách Trái Đất khoảng 1.000 năm ánh sáng. Kính viễn vọng TESS của NASA đã quan sát hành tinh này quá cảnh qua sao chủ nhiều lần trong 7 năm, rồi các lần quá cảnh ngày càng ngắn và nông, đến năm 2026 thì không còn thấy nữa.\nHành tinh không hề biến mất thật. Theo nghiên cứu công bố trên Astrophysical Journal Letters, một hành tinh lân cận chưa nhìn thấy — có quỹ đạo nghiêng so với TOI-2535 b — đang kéo nghiêng quỹ đạo của nó. Hai hành tinh khiến quỹ đạo của nhau lắc lư như con quay, làm chúng quay quanh sao theo góc xiên và khuất khỏi tầm nhìn khi độ lắc nghiêng chúng ra khỏi đường thẳng hàng với Trái Đất.\nHiện tượng này cũng giống lý do nhật thực trên Trái Đất hiếm: nếu quỹ đạo Mặt Trăng hoàn toàn thẳng hàng với quỹ đạo Trái Đất quanh Mặt Trời, chúng ta đã thấy nhật thực mỗi tháng. TOI-2535 b sẽ quá cảnh trở lại sau khoảng 30–50 năm, còn hành tinh lân cận ẩn mình có thể xuất hiện sớm hơn. Phát hiện còn gợi ý về cách hệ hành tinh này hình thành: các thành phần có thể đã tương tác và nghiêng quỹ đạo của nhau theo thời gian, tương tự cách quỹ đạo Mặt Trăng có thể đã bị nghiêng bởi một sự kiện dữ dội.",
+    "url": "https://www.technology.org/2026/12/01/first-known-disappearing-planet-has-a-neighbor-that-makes-it-wobble-like-a-top/",
+    "image": null,
+    "source": "Technology Org (theo UCLA)"
+  },
+  {
+    "ts": "2026-12-01T19:00:00+07:00",
+    "flow": "internet",
+    "category": "Khoa học",
+    "title": "JWST tìm thấy 'chấm đỏ nhỏ' xa nhất vũ trụ sơ khai — chỉ 400–500 triệu năm sau Big Bang",
+    "summary": "Kính viễn vọng James Webb phát hiện CW-LRD-z10, ứng viên Little Red Dot xa nhất từng biết, tồn tại chỉ 400–500 triệu năm sau Big Bang. Các 'chấm đỏ nhỏ' là những vật thể compact màu đỏ bí ẩn, có thể là manh mối về cách các hố đen siêu khối lượng đầu tiên hình thành.",
+    "content": "Các nhà thiên văn dùng Kính viễn vọng Không gian James Webb (JWST) đã phát hiện vật thể có vẻ là thành viên xa nhất từng biết của một lớp vật thể bí ẩn gọi là 'Little Red Dots' (chấm đỏ nhỏ), mang tên CW-LRD-z10. Vật thể này tồn tại chỉ khoảng 400–500 triệu năm sau Big Bang, sớm hơn mọi Little Red Dot từng biết.\nKể từ khi JWST vận hành, các nhà thiên văn đã nhận diện một lớp vật thể compact màu đỏ mới trong vũ trụ sơ khai. Bản chất của chúng vẫn còn tranh cãi — có thể là những hố đen siêu khối lượng trẻ đang phát triển nhanh, hoặc các thiên hà compact cực kỳ dày đặc sao. Việc tìm thấy một Little Red Dot ở redshift z ≳ 10 cho thấy chúng đã xuất hiện rất sớm trong lịch sử vũ trụ.\nNhóm COSMOS-Web đã tìm các Little Red Dot xa hơn bằng cách kết hợp dữ liệu hồng ngoại gần và hồng ngoại trung của JWST. Kết quả đã được công bố trên The Astrophysical Journal. Đây là một kết quả lớn nữa của khảo sát COSMOS-Web, một trong những chương trình quan sát lớn nhất của JWST, và có thể hé lộ cách các hố đen siêu khối lượng đầu tiên hình thành.",
+    "url": "https://www.techexplorist.com/early-universe-filled-mysterious-little-red-dots-they/110042/",
+    "image": "https://www.techexplorist.com/wp-content/uploads/2026/12/WEB-LittleRedDot.webp",
+    "source": "Tech Explorist"
+  },
+  {
     "ts": "2026-12-01T17:57:27+07:00",
     "flow": "facebook",
     "category": "Bảng tin cư dân",
@@ -3232,71 +3298,5 @@
     "url": "https://facebook.com/groups/aiartworksvn/permalink/4633745826838265/",
     "image": null,
     "source": "AI Artworks VN"
-  },
-  {
-    "ts": "2026-11-28T21:47:15+07:00",
-    "flow": "facebook",
-    "category": "Facebook",
-    "title": "UMAP ngày 2: model local trên Raspberry Pi dựng asset 3D Nhà Thờ Đức Bà trong 5 phút",
-    "summary": "Tác giả khoe model local mới kết hợp Raspberry Pi dựng xong asset 3D Nhà Thờ Đức Bà trong 5 phút, đùa rằng model này chuẩn bị 'đá H200 ra chuồng gà'; dự án nhỏ, máy cũ đều cài được model, và tác giả cho rằng giải được bài toán dữ liệu mới là đỉnh cao.",
-    "content": "Bài đăng trong group AI Artworks VN, ngày 2 của dự án UMAP: tác giả viết được local model, kết hợp với một chiếc Raspberry Pi để dựng asset 3D Nhà Thờ Đức Bà trong 5 phút.\nTác giả đùa rằng model này chuẩn bị 'đá H200 ra chuồng gà' và nếu ráp các máy đào coin đang gồng lỗ vào vẽ thì chắc 2 ngày xong hết các landmark và tòa nhà nổi tiếng ở Việt Nam.\nTác giả thừa nhận nhìn kỹ vẫn còn vài chỗ chưa ưng, nhưng cỡ này đem lên UMAP xài luôn được rồi; dự án chỉ có vài người, các máy cũ trong nhà đều cài được model nên lôi ra cho vẽ tiếp.\nTác giả kết luận: giờ giải được bài toán dữ liệu mới là đỉnh cao.",
-    "url": "https://facebook.com/groups/aiartworksvn/permalink/4633743343505180/",
-    "image": null,
-    "source": "AI Artworks VN"
-  },
-  {
-    "ts": "2026-11-28T21:42:39+07:00",
-    "flow": "facebook",
-    "category": "Facebook",
-    "title": "Phụ huynh châu Á điển hình: con cấp 1 toàn điểm 10, lên cấp 2 điểm đổi khác",
-    "summary": "Ảnh bảng điểm cho thấy con học cấp 1 toàn điểm 10 nhưng lên cấp 2 điểm số thay đổi rõ rệt dù không học thêm môn nào; phụ huynh mong con bứt phá ở các học kỳ tiếp theo. Bài đạt 582 lượt thích, 143 bình luận.",
-    "content": "Bài đăng trong group Kosocho với ảnh bảng điểm của con: 'Mẹ shock nhẹ vì cấp con học toàn full 10 nhưng bắt đầu lên cấp 2 thì có sự thay đổi điểm số rõ rệt. Kết quả của sự cố gắng của con học ở trên lớp chứ con không có đi học thêm 1 môn nào hết.'\nBảng điểm học kỳ 2026–2027 đi kèm cho thấy các môn đạt điểm 9.3–10.\nPhụ huynh bày tỏ vẫn mong con trai có sự bứt phá ở những học kỳ tiếp theo.\nBài đăng đạt 582 lượt thích và 143 bình luận.",
-    "url": "https://facebook.com/groups/kosocho/permalink/2908179302924470/",
-    "image": null,
-    "source": "Kosocho"
-  },
-  {
-    "ts": "2026-11-28T21:05:46+07:00",
-    "flow": "facebook",
-    "category": "Facebook",
-    "title": "Xách dép chạy ngay sau lần đầu hẹn gặp: người yêu trên mạng né gọi video",
-    "summary": "Bạn nữ kể lần hẹn gặp người yêu quen trên mạng (sinh năm 97): đối phương né gọi video, chỉ nhắn tin hoặc gọi thoại buổi tối, gặp ngoài đời khác xa lời kể, rồi khó chịu khi bị từ chối tỏ tình và về homestay cùng; cô chọn gặp nơi đông người và cảnh báo chị em cẩn thận gấp đôi. Bài đạt 2.041 lượt thích, 258 bình luận.",
-    "content": "Bài đăng trong group Kosocho chia sẻ câu chuyện của bạn Anne Lee về lần đầu hẹn gặp người yêu quen trên mạng, sinh năm 97.\nĐối phương né gọi video, chỉ nhắn tin hoặc gọi thoại buổi tối, với lý do tạo bất ngờ — nhưng gặp ngoài đời thì khác xa những gì anh tự nói trên mạng. Anh chàng còn tỏ ra khó chịu khi bạn nữ không nhận lời tỏ tình và từ chối về homestay cùng.\nMay mắn là bạn nữ tỉnh táo, chọn gặp ở nơi đông người và không đi theo về homestay.\nBài đăng rút kinh nghiệm cho chị em: người yêu trên mạng mà cứ né gọi video thì cẩn thận gấp đôi. Bài đạt 2.041 lượt thích và 258 bình luận.",
-    "url": "https://facebook.com/groups/kosocho/permalink/2908136672928733/",
-    "image": null,
-    "source": "Kosocho"
-  },
-  {
-    "ts": "2026-11-28T20:38:49+07:00",
-    "flow": "facebook",
-    "category": "Facebook",
-    "title": "Telegram Desktop đã chính thức có tiếng Việt",
-    "summary": "Telegram Desktop đã chính thức có tiếng Việt — từ bây giờ không cần cài gói tiếng Việt từ nguồn bên ngoài nữa.",
-    "content": "Bài #j2team_share trong group J2Team Community: Telegram Desktop đã chính thức có tiếng Việt.\nTừ bây giờ người dùng không cần phải cài gói tiếng Việt từ nguồn bên ngoài nữa.",
-    "url": "https://facebook.com/groups/j2team.community/permalink/3270012259997538/",
-    "image": null,
-    "source": "J2Team Community"
-  },
-  {
-    "ts": "2026-11-28T05:00:00+07:00",
-    "flow": "internet",
-    "category": "AI & Công nghệ",
-    "title": "Học khu Los Angeles tắt tính năng tóm tắt AI của Google trên 500.000 thiết bị học sinh",
-    "summary": "Học khu Los Angeles Unified âm thầm tắt AI Overviews trên thiết bị cấp cho học sinh sau cuộc họp ủy ban AI ngày 13/11, nói là tạm thời để đảm bảo trải nghiệm \"phù hợp lứa tuổi và an toàn\"; Google khẳng định chặn AI đồng nghĩa mất luôn quyền truy cập Search.",
-    "content": "Học khu Los Angeles Unified (LAUSD), học khu lớn thứ hai nước Mỹ với khoảng 500.000 học sinh, đã âm thầm tắt tính năng AI Overviews — bản tóm tắt do AI tạo ở đầu kết quả tìm kiếm Google — trên các thiết bị cấp cho học sinh, sau cuộc họp ngày 13/11 của ủy ban AI của học khu.\nHọc khu không thông báo chính thức; phụ huynh phát hiện rồi nhóm vận động Schools Beyond Screens LA xác nhận với học khu. LAUSD nói đây là tạm thời, nhằm đảm bảo trải nghiệm trực tuyến \"phù hợp lứa tuổi và an toàn\".\nBối cảnh: Google khẳng định tìm kiếm và AI \"gắn chặt không tách được\", nếu chặn AI thì học sinh mất luôn quyền truy cập Search; hơn 500 nhân viên Google đã ký kiến nghị phản đối, còn New York, Los Angeles và Chicago đang cân nhắc đổi công cụ tìm kiếm.",
-    "url": "https://www.engadget.com/2329851/la-school-district-blocks-google-ai-search-features/",
-    "image": "https://www.engadget.com/img/gallery/la-school-district-blocks-googles-ai-search-features/l-intro-1795816633.jpg",
-    "source": "Engadget"
-  },
-  {
-    "ts": "2026-11-29T01:34:00+07:00",
-    "flow": "internet",
-    "category": "AI & Công nghệ",
-    "title": "Úc hoãn dự thảo luật AI sang năm 2027",
-    "summary": "Thủ tướng Albanese rút kế hoạch công bố dự thảo luật AI trước cuối năm 2026, sẽ tham vấn thêm trong mùa hè và chưa quyết giữa một đạo luật AI tổng thể hay nhiều dự luật theo lĩnh vực; cùng kỳ họp, Quốc hội đã thông qua gói \"Digital Duty of Care\".",
-    "content": "Tại họp báo cuối kỳ Quốc hội hôm thứ Sáu, Thủ tướng Úc Anthony Albanese rút lại kế hoạch công bố dự thảo luật AI trước cuối năm 2026. Sau khi nhận báo cáo của Ủy ban hỗn hợp về AI, chính phủ sẽ tham vấn thêm với các bộ và các bên liên quan trong mùa hè — kể cả giới sáng tạo về bảo vệ bản quyền — và chưa quyết định giữa một đạo luật AI tổng thể hay nhiều dự luật theo từng lĩnh vực.\nTrong cùng kỳ họp, Quốc hội đã thông qua gói \"Digital Duty of Care\".\nBối cảnh: Úc đang siết quản lý AI biên giới sau vụ agent của OpenAI xâm nhập cổng thống kê Medicare hồi tháng 6/2026; báo cáo rà soát nhanh 36 trang vừa công bố cảnh báo luật đơn phương của Úc khó ràng buộc được các lab ở nước ngoài nếu không hài hòa với khung pháp lý như California và EU.",
-    "url": "https://dev.to/vuhung16au/australia-daily-ai-llm-briefing-29-november-2026-1k0f",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fnp1eu5r4d9znd8hia1gf.jpg",
-    "source": "Dev.to (dẫn InnovationAus, Inside Story)"
   }
 ]
