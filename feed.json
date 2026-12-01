@@ -1,5 +1,60 @@
 [
   {
+    "ts": "2026-12-01T13:00:00+07:00",
+    "flow": "internet",
+    "category": "Khoa học",
+    "title": "Nguồn photon đơn siêu sáng từ sóng dẫn nano kim cương, hoạt động ở nhiệt độ phòng",
+    "summary": "Nhóm IIT Ropar chế tạo mảng sóng dẫn nano kim cương dẫn phát xạ của tâm NV vào mode sóng dẫn: 2 triệu photon/giây với vài mW công suất kích thích, độ tinh khiết 98% — bước tiến cho bộ lặp lượng tử, bộ xử lý photonic và cảm biến lượng tử thu nhỏ.",
+    "content": "Nguồn photon đơn vừa sáng, vừa tinh khiết, vừa hoạt động ở nhiệt độ phòng là thành phần then chốt cho công nghệ lượng tử thực tế như truyền thông lượng tử, tính toán và cảm biến. Tâm NV (nitrogen-vacancy) trong kim cương là nguồn phát đơn photon hấp dẫn nhờ phát xạ ổn định và spin có thể điều khiển, nhưng việc thu photon từ một tâm NV đơn lẻ rất khó do chiết suất cao của kim cương.\nAshish Redhu và Rajesh V. Nair (Viện Công nghệ Ấn Độ Ropar) đã chứng minh kiến trúc sóng dẫn nano kim cương dẫn hiệu quả phát xạ của một tâm NV đơn vào mode sóng dẫn. Bằng cách tối ưu hình học kích thích và thu thập, thiết bị đạt tốc độ đếm photon 2 triệu lần/giây với công suất kích thích chỉ vài mW; tương quan photon bậc hai xác nhận độ tinh khiết 98%, tức xác suất phát hai photon cực thấp. Hệ số Purcell băng rộng đo được khoảng 1,8.\nKhác với hốc cộng hưởng băng hẹp đòi hỏi căn chỉnh không gian và phổ rất chặt, hình học sóng dẫn nano cho khả năng điều khiển băng rộng và tương thích với chế tạo nano quy mô lớn. Tâm NV nằm rất sát bề mặt sóng dẫn còn mở đường cho cảm biến lượng tử: hệ lượng tử ở gần mẫu ngoài như vật liệu từ tính hay tế bào sinh học, vừa giảm phát xạ nền vừa tăng độ nhạy.\nNghiên cứu đăng trên Physical Review Applied 26, 014073 (2026); bài tóm tắt đăng trên Optics & Photonics News ngày 01/12/2026.",
+    "url": "https://www.optica-opn.org/home/articles/volume_37/december_2026/extras/diamond_nano-waveguides_for_bright_high-purity_single-photon_arrays/",
+    "image": "https://opnmedia.blob.core.windows.net/$web/opn/media/images/articles/2026/1226/features/202612-p37-summary-optimized.jpg",
+    "source": "Optics & Photonics News"
+  },
+  {
+    "ts": "2026-12-01T11:02:53+07:00",
+    "flow": "internet",
+    "category": "Khoa học",
+    "title": "Anthropic tìm ra thuật toán lý thuyết có thể phá chuẩn mã hóa hậu lượng tử ML-KEM và ML-DSA",
+    "summary": "Thuật toán mới — tìm ra nhờ các model Claude chưa phát hành, công bố trong 4 bài báo — làm giảm niềm tin dài hạn vào toán học lattice có cấu trúc, nền tảng của hai chuẩn NIST 2024; Anthropic và các chuyên gia độc lập đều khẳng định không có đe dọa thực tế.",
+    "content": "Anthropic ngày 01/12/2026 công bố đã phát hiện một thuật toán có khả năng trên lý thuyết phá vỡ hai chuẩn mã hóa hậu lượng tử ML-KEM và ML-DSA — các chuẩn được thiết kế để chống lại máy tính lượng tử tương lai và được Viện Tiêu chuẩn và Công nghệ Quốc gia Mỹ (NIST) chốt năm 2024.\nCông ty cho biết phát hiện này làm giảm 'niềm tin dài hạn' vào một dạng toán học nền tảng của mã hóa hậu lượng tử là lattice có cấu trúc (structured lattices). Thuật toán được tìm ra nhờ các model Claude chưa phát hành và công bố trong 4 bài báo nghiên cứu; Anthropic đã chia sẻ kết quả ở dạng bản thảo với một nhóm chuyên gia mật mã bên ngoài và chính phủ Mỹ. Một nhóm mới thành lập mang tên Cryptography Incident Review Group đã rà soát các phát hiện.\nĐiểm quan trọng: không có đe dọa thực tế. Anthropic khẳng định các chuẩn ML-KEM và ML-DSA vẫn nằm trong số những dạng mã hóa mạnh nhất hiện có, và đã kiểm tra xem kỹ thuật này có thể mở rộng thành tấn công thực tế lên các sơ đồ bảo mật đang triển khai rộng rãi hay không — kết quả là không thể. Chuyên gia mật mã Chris Peikert (Đại học Michigan) nhận xét muốn khai thác cần một máy tính 'cỡ thiên hà' và 'hiệu quả hoàn hảo'; Daniele Micciancio (Đại học California, San Diego) gọi đây là phát hiện khoa học đáng kể nhưng người dùng không cần lo sợ nguy cơ trước mắt.\nTin đồn về một bước tiến gây xáo trộn trong mật mã đã lan truyền nhiều ngày trước khi công bố, một phần do chính việc thành lập nhóm rà soát nói trên. Bài báo lưu ý: phát hiện được xem là 'tín hiệu hạn chế' rằng điểm yếu của một phương pháp mã hóa then chốt có thể được tìm ra trong tương lai — nhưng hiện tại nó còn rất xa mới có tác động thực tế.",
+    "url": "https://www.aljazeera.com/economy/2026/12/1/anthropic-unveils-algorithm-that-could-theoretically-break-post-quantum-enc",
+    "image": null,
+    "source": "Al Jazeera"
+  },
+  {
+    "ts": "2026-12-01T12:15:50+07:00",
+    "flow": "internet",
+    "category": "Game",
+    "title": "Phê Game: Huyền Thoại Về 14 Game Thủ Cuối Cùng Của Một Thế Giới Đã Chết | THE NOBLE 14",
+    "summary": "Video mới của Phê Game đăng trưa nay (12:15 giờ Việt Nam), phân tích câu chuyện 'THE NOBLE 14' — huyền thoại về 14 game thủ cuối cùng của một thế giới đã chết.",
+    "content": "Phê Game đăng video mới lúc 12:15 giờ Việt Nam ngày 01/12/2026: 'Huyền Thoại Về 14 Game Thủ Cuối Cùng Của Một Thế Giới Đã Chết | THE NOBLE 14'.\nVideo thuộc dòng phân tích cốt truyện/lore của kênh, kể về huyền thoại 14 game thủ cuối cùng còn sót lại của một thế giới đã chết — đúng thể loại story/lore mà kênh vẫn làm.",
+    "url": "https://www.youtube.com/watch?v=OEZpemNnAnU",
+    "image": "https://i.ytimg.com/vi/OEZpemNnAnU/hqdefault.jpg",
+    "source": "Phê Game"
+  },
+  {
+    "ts": "2026-12-01T13:00:00+07:00",
+    "flow": "internet",
+    "category": "Game",
+    "title": "Attack on Titan 3 tung story trailer, demo lên eShop hôm nay 1/12 — phát hành 10/12 trên Switch 2",
+    "summary": "Koei Tecmo và Omega Force tung trailer cốt truyện cho phần kết của series game hành động Attack on Titan; bản demo đã có trên eShop từ hôm nay, game phát hành ngày 10/12 trên Switch 2.",
+    "content": "Koei Tecmo America và Omega Force vừa tung story trailer cho Attack on Titan 3, phần mới nhất của series game hành động Attack on Titan, phát hành trên Switch 2 ngày 10/12/2026.\nTrước ngày phát hành, người chơi có thể thử trước: bản demo sẽ có mặt trên eShop từ ngày 1/12/2026. Trailer kể lại toàn bộ hành trình của series — từ những ngày đầu của Trinh Sát Đoàn đến cao trào kịch tính cuối cùng — đúng với vị thế phần kết của series game Omega Force.",
+    "url": "https://gonintendo.com/contents/67696-attack-on-titan-3-story-trailer",
+    "image": "https://gonintendo.com/attachments/image/89562/file/medium-6a1706dcceaa838ed57ca1580184025a.jpg",
+    "source": "GoNintendo"
+  },
+  {
+    "ts": "2026-12-01T13:00:00+07:00",
+    "flow": "internet",
+    "category": "Game",
+    "title": "Hela: Of Mice & Magic ra mắt hôm nay 1/12, có mặt trên Xbox Game Pass ngay ngày đầu",
+    "summary": "Game phiêu lưu kể chuyện của Windup Games (phát hành bởi Knights Peak) ra mắt hôm nay trên Switch 2, PC, PS5 và Xbox Series X|S, có mặt trên Game Pass từ ngày đầu; mở khóa trên Steam lúc 17:00 giờ Việt Nam.",
+    "content": "Hela: Of Mice & Magic — game phiêu lưu kể chuyện của Windup Games, phát hành bởi Knights Peak — ra mắt ngày 01/12/2026 trên Nintendo Switch 2, PC, PlayStation 5 và Xbox Series X|S, đồng thời có mặt trên Xbox Game Pass ngay trong ngày đầu tiên.\nGame lấy bối cảnh một vùng đất đang mất cân bằng khi mụ phù thủy ốm yếu không còn đủ sức chăm sóc rừng và các sinh vật; bà nhờ đến bầy chuột giúp đỡ. Người chơi điều khiển những chú chuột trong hành trình chữa lành khu rừng.\nTrên Steam, game mở khóa lúc 10:00 UTC (17:00 giờ Việt Nam) ngày 01/12/2026. Trước ngày ra mắt, nhà phát hành đã tung video deep-dive giới thiệu lối chơi.",
+    "url": "https://www.ofxgamers.com/games/hela-of-mice-magic",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3161310/868b1938e4540924707c8db978d494322757e28d/header.jpg?t=1789636056",
+    "source": "OFXGamers"
+  },
+  {
     "ts": "2026-12-01T08:42:38+07:00",
     "flow": "facebook",
     "category": "Facebook",
@@ -3241,61 +3296,6 @@
     "summary": "Một sạp trong chợ khu bán mực ống Cô Tô với giá 195.000 đồng một kg (2 khay), quảng cáo mực giòn, luộc hấp nở, không rụng đầu; một khay đủ một đĩa cho 3 người ăn.",
     "content": "Một sạp trong chợ khu bán mực ống Cô Tô với giá 195.000 đồng một kg, gồm 2 khay. Một khay được một đĩa đầy cho 3 người ăn.\n\nMón này hợp để luộc, hấp và cuốn lá lốt; mực được quảng cáo là giòn, luộc hấp nở, không rụng đầu và ngọt.\n\nThông tin liên hệ nằm trong bài gốc tại group.",
     "url": "https://facebook.com/groups/1770535389850168/permalink/4798599657043711/",
-    "image": null,
-    "source": "Chợ cư dân"
-  },
-  {
-    "ts": "2026-11-28T18:42:21+07:00",
-    "flow": "facebook",
-    "category": "Bảng tin cư dân",
-    "title": "Trứng gà quê 120.000 đồng/túi 30 quả, chỉ còn 3 túi",
-    "summary": "Một cư dân vừa ở quê xuống, còn dư ít trứng gà: 120.000 đồng một túi 30 quả, lẻ 45.000 đồng 10 quả, chỉ còn 3 túi.",
-    "content": "Một cư dân vừa ở quê xuống, mang theo ít trứng gà ngon và còn dư một ít sau khi chia đơn.\n\nGiá: 120.000 đồng một túi 30 quả, bán lẻ 45.000 đồng 10 quả. Chỉ còn 3 túi.\n\nThông tin liên hệ nằm trong bài gốc tại group.",
-    "url": "https://facebook.com/groups/1770535389850168/permalink/4798592880377722/",
-    "image": null,
-    "source": "Chợ cư dân"
-  },
-  {
-    "ts": "2026-11-28T17:58:24+07:00",
-    "flow": "facebook",
-    "category": "Bảng tin cư dân",
-    "title": "Hải sản nướng nóng hổi: hàu, tôm sú, ốc, ngao, mực",
-    "summary": "Một sạp hải sản trong chợ khu nhận nướng nóng theo giờ: hàu nướng mỡ hành 10k/con, tôm sú nướng 30k/con, ốc hương 170k/500g, ngao hai cùi 140k/500g, ngao hoa 120k/500g, mực lá câu nướng sa tế 200k/con. Miễn ship trong khu vực An Khánh.",
-    "content": "Một sạp hải sản trong chợ khu nhận nướng nóng hổi, khách ghi chú giờ để sạp chuẩn bị cho nóng.\n\n- Hàu nướng mỡ hành: 10k/con, ship từ 10 con\n- Tôm sú sống nướng mọi: 30k/con, ship từ 5 con (tôm sú to)\n- Ốc hương hấp/nướng mọi: 170k/500g\n- Ngao hai cùi hấp sả dứa: 140k/500g\n- Ngao hoa hấp sả dứa: 120k/500g\n- Mực lá câu nướng sa tế: 200k/con\n\nMiễn ship khu vực Gemek 1-2, Vinsmart, An Khánh và Tây Mỗ.\n\nThông tin liên hệ nằm trong bài gốc tại group.",
-    "url": "https://facebook.com/groups/1770535389850168/permalink/4798540357049641/",
-    "image": null,
-    "source": "Chợ cư dân"
-  },
-  {
-    "ts": "2026-11-28T17:55:34+07:00",
-    "flow": "facebook",
-    "category": "Bảng tin cư dân",
-    "title": "Rau củ, trứng gà ta và thịt các loại còn dư trong ngày",
-    "summary": "Một sạp trong chợ khu còn dư rau củ, trứng và thịt trong ngày: rau lang non 15k/mớ, trứng gà ta 42k/chục (ship từ 20 quả), bò vai hoa 320k/kg, má đào 230k/kg, nạc vai giòn 160k/kg, lưỡi 200k/kg, sụn non 200k/kg, sườn vai 160k/kg, ba chỉ rút sườn 165k/kg, thịt xay 150k/kg, xương cổ 95k/kg, mọc nấm 34k/cốc. Ship tận nơi trong khu.",
-    "content": "Một sạp trong chợ khu còn dư rau, trứng và thịt các loại trong ngày, ship tận nơi trong khu.\n\nRau củ tươi:\n- Rau lang non: 15k/mớ, ngọn non mềm, luộc hoặc xào tỏi đều ngon\n\nTrứng:\n- Trứng gà ta loại ngon: 42k/chục, ship từ 20 quả; quả nhỏ, thơm béo, nhiều lòng đỏ\n\nThịt các loại:\n- Bò vai hoa: 320k/kg\n- Má đào: 230k/kg, còn hơn 5 lạng, luộc mềm ngon\n- Nạc vai giòn: 160k/kg\n- Lưỡi: 200k/kg\n- Sụn non: 200k/kg\n- Sườn vai: 160k/kg\n- Ba chỉ rút sườn: 165k/kg\n- Thịt xay: 150k/kg\n- Xương cổ nhiều thịt: 95k/kg, ninh nước dùng, nấu canh đều ngọt\n\nĐồ tiện nấu:\n- Mọc nấm: 34k/cốc, nấu mì/miến/phở, nhúng lẩu, nấu canh đều tiện\n\nThông tin liên hệ nằm trong bài gốc tại group.",
-    "url": "https://facebook.com/groups/1770535389850168/permalink/4798537240383286/",
-    "image": null,
-    "source": "Chợ cư dân"
-  },
-  {
-    "ts": "2026-11-28T17:55:10+07:00",
-    "flow": "facebook",
-    "category": "Bảng tin cư dân",
-    "title": "Menu trái cây chua: xoài, cóc, nhót, táo, ổi, mắc kham, bưởi",
-    "summary": "Một sạp trong chợ khu bán trái cây chua kèm nước chấm: xoài bao tử 80k/kg, cóc bao tử 40k/kg, xoài tứ quý 195k/3kg, nhót bao tử 100k/3 lạng, táo chua 140k/2kg, ổi ruột đỏ 105k/2kg, mắc kham 75k/kg, bưởi da xanh bổ sẵn 80k/khay. Có mix, dầm theo yêu cầu và ship hỏa tốc quanh khu vực.",
-    "content": "Một sạp trong chợ khu bán trái cây chua, kèm nước chấm, có mix và dầm theo yêu cầu, ship hỏa tốc quanh khu vực.\n\n- Xoài bao tử: 80k/kg; set xoài 80k/set kèm nước chấm; xoài dầm 80k/hộp\n- Cóc bao tử: 40k/kg; set cóc 50k/set kèm nước chấm; cóc dầm 60k/hộp\n- Xoài tứ quý: 195k/3kg kèm muối chấm; bổ sẵn 80k/hộp; set dầm 80k/hộp\n- Nhót bao tử: 100k/3 lạng; set đầy đủ 125k/set (3 người ăn, rau, nhót, nước chấm chẩm chéo)\n- Táo chua: 140k/2kg, lẻ 75k/kg kèm chấm\n- Ổi ruột đỏ: 105k/2kg kèm muối, lẻ 55k/kg; bổ sẵn 65k/hộp\n- Mắc kham: 75k/kg kèm chấm; set dầm 80k/hộp\n- Bưởi da xanh bổ sẵn: 80k/khay\n\nGia vị kèm: nước chấm 50k/chai 500ml, cốc nhỏ 5k/cốc, muối sấy 10k/gói; lắc thêm bò khô +10k.\n\nThông tin liên hệ nằm trong bài gốc tại group.",
-    "url": "https://facebook.com/groups/1770535389850168/permalink/4798536680383342/",
-    "image": null,
-    "source": "Chợ cư dân"
-  },
-  {
-    "ts": "2026-11-28T17:52:13+07:00",
-    "flow": "facebook",
-    "category": "Bảng tin cư dân",
-    "title": "Gà nướng và ba chỉ nướng giòn bì ship nóng",
-    "summary": "Một sạp trong chợ khu ship gà nướng nóng hổi: gà nướng 210k/con, ba chỉ rút sườn nướng giòn bì 155k/hộp 5 lạng. Sạp cam kết thịt gà tươi, chất lượng đặt lên hàng đầu, nhận đặt tiệc, hiếu, hỷ, sinh nhật và nhận sỉ.",
-    "content": "Một sạp trong chợ khu ship gà nướng và ba chỉ nướng nóng hổi.\n\n- Gà nướng: 210k/con\n- Ba chỉ rút sườn nướng giòn bì: 155k/hộp 5 lạng\n\nSạp nhận đặt tiệc, hiếu, hỷ, sinh nhật và nhận sỉ, giao nóng hổi.\n\nThông tin liên hệ nằm trong bài gốc tại group.",
-    "url": "https://facebook.com/groups/1770535389850168/permalink/4798533470383663/",
     "image": null,
     "source": "Chợ cư dân"
   }
