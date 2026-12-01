@@ -1,5 +1,148 @@
 [
   {
+    "ts": "2026-12-01T15:40:28+07:00",
+    "flow": "facebook",
+    "category": "Facebook",
+    "title": "Laravel ra bản chính thức cho Rust: crate laravel-rust 0.1.0 lên crates.io",
+    "summary": "Taylor Otwell đăng crate laravel-rust 0.1.0 lên crates.io — framework web full-stack cho Rust, xây trên Axum, Tokio và SQLx, lấy cảm hứng từ Laravel PHP; bài đăng nhận 395 tương tác, 68 bình luận trong group.",
+    "content": "Taylor Otwell, tác giả Laravel, đã đăng crate laravel-rust phiên bản 0.1.0 lên crates.io ngày 30/11 (giờ New Zealand), gồm 26 crate con với crate tổng laravel-rust.\nĐây là framework web full-stack cho Rust, xây dựng trên Axum, Tokio và SQLx, được mô tả là lấy cảm hứng từ Laravel PHP: có routing, validation, session/cache, ORM với quan hệ và factory, migration, queue, workflow bền vững, scheduler, event broadcasting, mail/SMS/Slack, feature flag, tìm kiếm và bộ công cụ kiểm thử.\nOtwell cho biết đây không phải bản port Laravel PHP mà là framework 'có tinh thần tương tự Laravel', thiết kế xoay quanh các quy ước mà coding agent có thể tuân theo.\nCrate dùng Rust 1.99, giấy phép MIT; tài liệu có trên docs.rs, còn trang chủ và kho mã nguồn chính thức vẫn chưa công khai tại thời điểm bài đăng.\nBài đăng trong group nhận 395 tương tác và 68 bình luận.",
+    "url": "https://facebook.com/groups/j2team.community/permalink/3273593419639422/",
+    "image": null,
+    "source": "J2Team Community"
+  },
+  {
+    "ts": "2026-12-01T14:11:19+07:00",
+    "flow": "facebook",
+    "category": "Facebook",
+    "title": "Ascend: Trekking & SOS — app an toàn cho trekking và trail run trên iPhone + Apple Watch",
+    "summary": "Thành viên J2Team chia sẻ app tự làm cho người đi trekking/trail run: cảnh báo quay đầu trước khi trời tối, tự gửi SOS kèm tọa độ khi té/ngất, ghi lộ trình cả khi mất sóng; app không tài khoản, không máy chủ, mới có trên iOS.",
+    "content": "Một thành viên J2Team giới thiệu ứng dụng tự làm mang tên Ascend: Trekking & SOS, dành cho người đi trekking và chạy trail, dùng trên iPhone và Apple Watch.\nApp cảnh báo lúc cần quay đầu để về trước khi trời tối; khi người dùng té hoặc ngất, app tự soạn SOS kèm tọa độ gửi người thân; vẫn ghi lộ trình di chuyển khi mất sóng; các thành viên trong nhóm thấy nhau trên bản đồ mà không cần mạng; có thể đi theo lộ trình người đi trước, lệch đường là báo; thống kê các chỉ số cơ thể và thể lực; tương thích với gần hết các loại đồng hồ hiện tại.\nỨng dụng không cần tài khoản, không dùng máy chủ; hiện mới có bản iOS.\nLink App Store: https://apps.apple.com/vn/app/ascend-trekking-sos/id6832195187?l=vi",
+    "url": "https://facebook.com/groups/j2team.community/permalink/3273512822980815/",
+    "image": null,
+    "source": "J2Team Community"
+  },
+  {
+    "ts": "2026-12-01T10:53:45+07:00",
+    "flow": "facebook",
+    "category": "Facebook",
+    "title": "Dân ta phải biết sử ta — bộ ảnh AI về lịch sử Việt Nam qua hơn 4000 năm",
+    "summary": "Thành viên AI Artworks VN chia sẻ bộ ảnh AI tái hiện trang phục các triều đại, nhân vật, trận đánh và binh khí qua hơn 4000 năm lịch sử Việt, dùng miễn phí cho làm phim hoặc giảng dạy; bài đăng nhận 53 tương tác.",
+    "content": "Một thành viên AI Artworks VN chia sẻ bộ ảnh AI về lịch sử Việt Nam với chủ đề 'Dân ta phải biết sử ta'.\nBộ ảnh cập nhật thêm trang phục qua hơn 4000 năm lịch sử Việt, các triều đại chi tiết, tranh ảnh và lịch sử công trạng của từng nhân vật, các trận đánh kèm binh khí mỗi thời.\nTác giả cho biết cộng đồng yêu sử có thể bám sát dòng lịch sử để xây dựng phim hoặc dùng trong giảng dạy cho sinh động; bộ ảnh chia sẻ hoàn toàn miễn phí và tác giả mong nhận góp ý, tài liệu quý để cập nhật thêm.\nWebsite: luocsuviet.online\nBài đăng nhận 53 tương tác và 10 bình luận.",
+    "url": "https://facebook.com/groups/aiartworksvn/permalink/4637275663151948/",
+    "image": null,
+    "source": "AI Artworks VN"
+  },
+  {
+    "ts": "2026-12-01T14:48:19+07:00",
+    "flow": "facebook",
+    "category": "Facebook",
+    "title": "Vì sao sản xuất video AI hàng loạt có thể trở thành một cái bẫy?",
+    "summary": "Bài thảo luận trong group AI Artworks VN chỉ ra 3 vấn đề của việc dùng AI sản xuất hàng chục đến hàng trăm video mỗi ngày: nhân rộng nội dung rác, ảo tưởng năng suất và suy giảm năng lực sáng tạo; tác giả khuyên thử nghiệm và đo lường trước khi nhân rộng.",
+    "content": "Một thành viên AI Artworks VN, làm marketing và sản xuất nội dung, chia sẻ 3 vấn đề đáng suy nghĩ khi dùng AI để sản xuất hàng chục, thậm chí hàng trăm video mỗi ngày.\nThứ nhất, AI nhân rộng nội dung hay thì cũng nhân rộng nội dung kém chất lượng với tốc độ rất nhanh; khi người sản xuất chỉ quan tâm số lượng và lượt xem mà không đầu tư vào giá trị nội dung, sự nhàm chán là khó tránh — ví dụ nhiều phim ngắn AI Trung Quốc cùng mô típ, khuôn mặt na ná nhau. Đáng lo hơn, điều này có thể tạo định kiến khiến người xem cứ thấy video AI là lướt qua.\nThứ hai, ảo tưởng về năng suất: một nhân sự marketing trước đây làm 1–2 video/ngày, với AI có thể làm 10–20 video, nhưng nếu video không giữ chân người xem, không tạo tương tác hay thúc đẩy mua hàng thì số lượng tăng cũng không có nhiều ý nghĩa; doanh nghiệp vẫn phải bỏ thêm nguồn lực kiểm duyệt, quản lý và phân phối.\nThứ ba, làm suy giảm năng lực sáng tạo: quá phụ thuộc vào mẫu kịch bản, prompt và quy trình tự động có sẵn khiến người làm nội dung ngại suy nghĩ, ngại nghiên cứu ý tưởng mới.\nTác giả ủng hộ dùng AI để nâng cao năng suất, nhưng khuyên thử nghiệm, đo lường và tối ưu nội dung trước khi nhân rộng; khi công nghệ không còn là rào cản, ý tưởng, tư duy marketing và năng lực sáng tạo mới là lợi thế cạnh tranh.\nBài đăng nhận 14 tương tác và 10 bình luận.",
+    "url": "https://facebook.com/groups/aiartworksvn/permalink/4637495226463325/",
+    "image": null,
+    "source": "AI Artworks VN"
+  },
+  {
+    "ts": "2026-12-01T10:37:43+07:00",
+    "flow": "facebook",
+    "category": "Facebook",
+    "title": "So sánh Seedance 2.5 và MiniMax H3 khi làm MV ca nhạc",
+    "summary": "Bài đăng so sánh hai model tạo video khi làm MV ca nhạc: Seedance 2.5 mạnh ở cảnh cinematic, chuyển góc máy, motion blur và nhân vật nét; MiniMax H3 đôi lúc đọc prompt chưa chuẩn nhưng ánh sáng, bối cảnh và mood vẫn ổn, giá chỉ bằng khoảng 1/10; tác giả gợi ý kết hợp cả hai.",
+    "content": "Một thành viên AI Artworks VN lên kèo so sánh Seedance 2.5 và MiniMax H3 khi làm MV ca nhạc.\nSeedance 2.5 được đánh giá quá xịn ở các cảnh cinematic: chuyển góc máy, motion blur, nháy frame nhanh, bắt ý sát; nhân vật và biểu cảm nét.\nMiniMax H3 có điểm yếu là đọc prompt đôi lúc hơi ú ớ, thiếu cảnh, nhưng ánh sáng, bối cảnh và mood vẫn rất ổn; giá rẻ, chỉ bằng khoảng 1/10 Seedance.\nTác giả gợi ý: muốn video đẹp mà không muốn tốn kém thì kết hợp cả hai — đoạn nào có nhân vật thì dùng Seedance, đoạn bối cảnh thì dùng MiniMax.\nBài đăng nhận 7 tương tác và 8 bình luận.",
+    "url": "https://facebook.com/groups/aiartworksvn/permalink/4637260359820145/",
+    "image": null,
+    "source": "AI Artworks VN"
+  },
+  {
+    "ts": "2026-12-01T14:14:13+07:00",
+    "flow": "facebook",
+    "category": "Facebook",
+    "title": "An Gia — app sổ tay sức khỏe gia đình miễn phí: chụp đơn thuốc thành lịch nhắc tự động",
+    "summary": "Một FE developer chia sẻ ứng dụng miễn phí giúp gia đình quản lý đơn thuốc: chụp đơn giấy thành lịch nhắc theo buổi, giao diện chữ to cho người lớn tuổi, cả nhà cùng theo dõi, xuất PDF A4 mang đi tái khám; app tự tô đen tên, SĐT, CCCD trên máy trước khi tải ảnh lên.",
+    "content": "Một FE developer chia sẻ ứng dụng 'An Gia' — sổ tay sức khỏe gia đình, miễn phí 100%, không quảng cáo, không theo dõi hành vi.\nChỉ cần chụp tờ đơn thuốc giấy, hệ thống tự tách thành lịch nhắc theo buổi (sáng/trưa/chiều/tối) và đồng bộ cho cả nhà cùng theo dõi; hỗ trợ cả đơn khám tư và phiếu xét nghiệm, tự so sánh đơn mới với đơn cũ để thấy thuốc nào thêm/bỏ hay đổi liều.\nGiao diện chữ to cho người lớn tuổi: mở máy thấy ngay liều hôm nay, bấm một nút 'Đã dùng' là con cái đi làm xa biết ngay. Vợ chồng, anh chị em cùng quản lý hồ sơ; trẻ nhỏ hoặc người không dùng smartphone được gắn người giám hộ nhận nhắc thay.\nApp có sổ theo dõi (nhiệt độ, thuốc hạ sốt, huyết áp, sổ đau nhức) và xuất bản tóm tắt khổ A4 mang tới bác sĩ xem.\nVề riêng tư: app tự tô đen tên, SĐT, CCCD ngay trên điện thoại trước khi tải ảnh lên; thông báo màn hình khóa không lộ tên thuốc hay tên bệnh; cho phép tải toàn bộ dữ liệu về bất cứ lúc nào.",
+    "url": "https://facebook.com/groups/aiartworksvn/permalink/4637463549799826/",
+    "image": null,
+    "source": "AI Artworks VN"
+  },
+  {
+    "ts": "2026-12-01T12:00:02+07:00",
+    "flow": "facebook",
+    "category": "Facebook",
+    "title": "Bộ 52 mẫu sơ đồ chuẩn mực cho Claude Code và Copilot, 71.000 sao",
+    "summary": "Bài đăng chia sẻ bộ 52 pattern thiết kế sơ đồ dùng làm tư liệu minh họa cho video giải thích công nghệ, tương thích với Claude Code và Copilot; bộ sưu tập được ghi nhận 71.000 sao.",
+    "content": "Bài đăng chia sẻ bộ 52 mẫu sơ đồ chuẩn mực dành cho những ai làm video YouTube giải thích công nghệ, thay cho hình vẽ tay hay ảnh mạng mờ.\nToàn bộ pattern thiết kế sơ đồ được giới thiệu là dùng được cho Claude Code và Copilot, làm tư liệu minh họa cho video nhìn uy tín hơn.\nBộ sưu tập được ghi nhận 71.000 sao.",
+    "url": "https://facebook.com/groups/aiartworksvn/permalink/4637338636478984/",
+    "image": null,
+    "source": "AI Artworks VN"
+  },
+  {
+    "ts": "2026-12-01T17:29:23+07:00",
+    "flow": "facebook",
+    "category": "Bảng tin cư dân",
+    "title": "Hàu nướng mỡ hành 10.000đ/con, tôm sú nướng 30.000đ/con — hải sản nướng tối nay",
+    "summary": "Một sạp trong chợ khu bán hải sản nướng nóng: hàu nướng mỡ hành 10k/con (ship từ 10 con), tôm sú sống nướng mọi 30k/con (ship từ 5 con), ốc hương nướng/hấp 170k/500g, ngao hấp sả dứa 120–140k/500g, mực lá câu nướng sa tế 200k/con; miễn ship Gemek 1-2, Vinsmart, khu An Khánh và Tây Mỗ.",
+    "content": "Một sạp hải sản trong chợ khu nhận đơn nướng nóng buổi tối.\nHàu nướng mỡ hành: 10k/con, ship từ 10 con. Tôm sú sống nướng mọi: 30k/con, ship từ 5 con (tôm sú to). Ốc hương nướng/hấp: 170k/500g. Ngao hai cùi hấp sả dứa: 140k/500g. Ngao hoa hấp sả dứa: 120k/500g. Mực lá câu nướng sa tế: 200k/con.\nSạp miễn ship Gemek 1-2, Vinsmart, khu vực An Khánh và Tây Mỗ.\nThông tin liên hệ nằm trong bài gốc tại group.",
+    "url": "https://facebook.com/groups/1770535389850168/permalink/4803030699933940/",
+    "image": null,
+    "source": "Chợ cư dân"
+  },
+  {
+    "ts": "2026-12-01T17:27:39+07:00",
+    "flow": "facebook",
+    "category": "Bảng tin cư dân",
+    "title": "Set lẩu lòng bò 265.000đ cho 2–3 người ăn tối",
+    "summary": "Một quán lẩu lòng bò nhận đơn tối nay: set 265k cho 2–3 người, đủ gân, tim, đuôi, cuống tim, lưỡi, cuống họng, tiết, làm mới mỗi ngày; ngồi tại quán hoặc giao về nhà đều được.",
+    "content": "Một quán lẩu lòng bò (Huynh Đệ Quán, 143 La Dương, Dương Nội, Hà Đông) nhận đơn tối nay.\nSet lẩu lòng bò 265k cho 2–3 người ăn no nê: đủ gân, tim, đuôi, cuống tim, lưỡi, cuống họng, tiết — toàn đồ tươi làm mới mỗi ngày.\nNgồi tại quán hoặc gọi giao về nhà đều tiện; quán nhắn nên đặt giữ phần sớm để tối khỏi chờ.\nThông tin liên hệ nằm trong bài gốc tại group.",
+    "url": "https://facebook.com/groups/1770535389850168/permalink/4803028626600814/",
+    "image": null,
+    "source": "Chợ cư dân"
+  },
+  {
+    "ts": "2026-12-01T17:26:24+07:00",
+    "flow": "facebook",
+    "category": "Bảng tin cư dân",
+    "title": "Gà nướng muối ớt 220.000đ/set, tặng xôi, bánh bao và dưa chuột",
+    "summary": "Một sạp trong chợ khu bán gà nướng muối ớt ăn tối, sẵn ship: 220k/set đầy đủ (tặng xôi, bánh bao, dưa chuột), nửa con 110k/set; sạp nhận đơn từ bây giờ, ưu tiên ship đơn đặt trước.",
+    "content": "Một sạp trong chợ khu bán gà nướng muối ớt ăn tối, sẵn ship.\nGiá: 220k/1 set đầy đủ; nửa con 110k/1 set. Mua gà được tặng xôi, bánh bao và dưa chuột.\nSạp bắt đầu nhận đơn từ bây giờ, đơn đặt trước được ưu tiên ship trước để tránh quá tải; đang trong thời gian ưu đãi khai trương, có thời hạn.\nSạp nhận đặt tiệc, liên hoan, sinh nhật, gia đình; địa chỉ gần khu vui chơi Thiên Đường Bảo Sơn (tra bản đồ: MASSA GIA BẢO, Lê Trọng Tấn).\nThông tin liên hệ nằm trong bài gốc tại group.",
+    "url": "https://facebook.com/groups/1770535389850168/permalink/4803027053267638/",
+    "image": null,
+    "source": "Chợ cư dân"
+  },
+  {
+    "ts": "2026-12-01T17:24:46+07:00",
+    "flow": "facebook",
+    "category": "Bảng tin cư dân",
+    "title": "Trà sữa 25.000đ/cốc size L, đồng giá toàn menu, gom chuyến 19h30",
+    "summary": "Một quán trà sữa nhận order buổi tối: 25k/cốc size L, đồng giá toàn menu, lên size XL 35k/cốc; ship từ 2 cốc, gom chuyến 19h30 giao.",
+    "content": "Một quán trà sữa (TocoToco, khu đô thị Đô Nghĩa, Yên Nghĩa) nhận order buổi tối.\nGiá 25k/cốc size L, đồng giá toàn menu; lên size XL 35k/cốc. Ship từ 2 cốc; gom nhanh chuyến 19h30 giao.\nQuán vẫn nhận đơn liên hoan số lượng lớn với giá ưu đãi.\nThông tin liên hệ nằm trong bài gốc tại group.",
+    "url": "https://facebook.com/groups/1770535389850168/permalink/4803025153267828/",
+    "image": null,
+    "source": "Chợ cư dân"
+  },
+  {
+    "ts": "2026-12-01T17:23:46+07:00",
+    "flow": "facebook",
+    "category": "Bảng tin cư dân",
+    "title": "Mực ống Quảng Ninh tươi mới về: mực trứng 450.000đ/kg, mực ống 290.000đ/kg",
+    "summary": "Một sạp trong chợ khu bán mực ống Quảng Ninh tươi mới về: mực trứng size to 450k/kg, mực lá size to 450k/kg, mực câu 300–420k/kg tùy size, mực ống 290k/kg, mực tép 200k/kg.",
+    "content": "Một sạp trong chợ khu bán mực ống Quảng Ninh tươi mới về, mực ống trắng nguyên nháy, mình dày, thịt giòn ngọt.\nMực trứng size to: 450k/1kg. Mực lá size to: 450k/1kg; size bé: 420k/1kg. Mực câu size 1: 420k/1kg; size 2: 400k/1kg; size 3: 390k/1kg; size 4: 300k/1kg. Mực ống: 290k/1kg. Mực tép: 200k/1kg.\nThông tin liên hệ nằm trong bài gốc tại group.",
+    "url": "https://facebook.com/groups/1770535389850168/permalink/4803023943267949/",
+    "image": null,
+    "source": "Chợ cư dân"
+  },
+  {
+    "ts": "2026-12-01T17:23:13+07:00",
+    "flow": "facebook",
+    "category": "Bảng tin cư dân",
+    "title": "Hoa quả ngày thứ Ba: nho đỏ Ruby 90.000đ/kg, na Đồng Bành 90.000đ/2kg",
+    "summary": "Một sạp trong chợ khu về nhiều hoa quả ngày thứ Ba: nho đỏ Ruby 90k/kg, na Đồng Bành VIP 90k/2kg, thanh long đỏ Ba Vì VIP 60k/2kg, táo đá VIP 75k/2kg, quýt hương VIP 70k/2kg, cam Cao Phong 60k/2kg, dưa hấu Sài Gòn 28k.",
+    "content": "Một sạp trong chợ khu về nhiều hoa quả ngày thứ Ba.\nNho đỏ Ruby 90k/kg. Na Đồng Bành VIP 90k/2kg (size 5). Thanh long đỏ Ba Vì VIP 60k/2kg. Táo đá VIP 75k/2kg. Quýt hương VIP 70k/2kg. Cam Cao Phong Hòa Bình 60k/2kg. Dưa hấu Sài Gòn 28k.\nThông tin liên hệ nằm trong bài gốc tại group.",
+    "url": "https://facebook.com/groups/1770535389850168/permalink/4803023356601341/",
+    "image": null,
+    "source": "Chợ cư dân"
+  },
+  {
     "ts": "2026-12-01T16:00:00+07:00",
     "flow": "internet",
     "category": "AI & Công nghệ",
@@ -3155,148 +3298,5 @@
     "url": "https://aiweekly.co/alerts/claude-code-fuels-40-unofficial-gta-6-pc-ports-in-four-days",
     "image": null,
     "source": "AI Weekly (nguồn gốc The Decoder)"
-  },
-  {
-    "ts": "2026-11-28T21:25:41+07:00",
-    "flow": "facebook",
-    "category": "Bảng tin cư dân",
-    "title": "Ngan dé quê làm sạch, 189k một con",
-    "summary": "Một sạp trong chợ khu có ngan dé ta nuôi thả vườn, làm sạch 2–2,1kg một con, giá 189.000đ một con, hỗ trợ làm sạch và xát muối, đủ tim gan lòng mề; hôm nay đã hết sớm, mai có hàng.",
-    "content": "Một sạp trong chợ khu có ngan dé ta nuôi thả vườn, ăn rau khoai cây chuối, nuôi tự nhiên bằng ngô và thóc, không cám công nghiệp. Thịt nạc, không mỡ, xương nhỏ, ngọt, da mỏng, không hôi.\n\nNgan làm sạch 2–2,1kg một con, giá 189.000đ một con. Hỗ trợ làm sạch, xát muối, đủ tim gan lòng mề.\n\nHôm nay sạp đã hết ngan sớm, ngày mai có hàng.\n\nThông tin liên hệ nằm trong bài gốc tại group.",
-    "url": "https://facebook.com/groups/1770535389850168/permalink/4798792337024443/",
-    "image": null,
-    "source": "Chợ cư dân"
-  },
-  {
-    "ts": "2026-11-28T21:25:05+07:00",
-    "flow": "facebook",
-    "category": "Bảng tin cư dân",
-    "title": "Gỏi nhệch Nga Sơn, đặt trước khoảng một tiếng",
-    "summary": "Một sạp trong chợ khu có gỏi nhệch Nga Sơn, món trong Top 100 món ngon Việt Nam; cá tươi thái ngay khi có đơn, kèm chẻo và rau gia vị đầy đủ, khách đặt trước khoảng một tiếng để sạp chuẩn bị.",
-    "content": "Một sạp trong chợ khu có gỏi nhệch Nga Sơn, món trong Top 100 món ngon Việt Nam.\n\nCá tươi thái ngay khi có đơn, kèm chẻo và rau gia vị đầy đủ.\n\nKhách ăn đặt trước khoảng một tiếng để sạp chuẩn bị và thái cá cho tươi. Bài đăng không ghi giá.\n\nThông tin liên hệ nằm trong bài gốc tại group.",
-    "url": "https://facebook.com/groups/1770535389850168/permalink/4798791470357863/",
-    "image": null,
-    "source": "Chợ cư dân"
-  },
-  {
-    "ts": "2026-11-28T21:24:50+07:00",
-    "flow": "facebook",
-    "category": "Bảng tin cư dân",
-    "title": "Lá é Phú Yên và nấm tươi cuối tuần, 80k một cân",
-    "summary": "Một sạp trong chợ khu có lá é Phú Yên và nấm tươi cho cuối tuần, giá 80.000đ một cân; ớt xiêm xanh 15.000đ một lạng, ship cùng lá é hoặc nấm; các loại nấm sò, nấm hương, nấm đùi gà, kim châm, măng tây.",
-    "content": "Một sạp trong chợ khu có lá é Phú Yên và nấm tươi cho cuối tuần.\n\nGiá lá é và nấm: 80.000đ một cân. Ớt xiêm xanh 15.000đ một lạng, ship cùng lá é hoặc nấm.\n\nCác loại nấm: nấm sò, nấm hương, nấm đùi gà, kim châm, măng tây.\n\nThông tin liên hệ nằm trong bài gốc tại group.",
-    "url": "https://facebook.com/groups/1770535389850168/permalink/4798791107024566/",
-    "image": null,
-    "source": "Chợ cư dân"
-  },
-  {
-    "ts": "2026-11-28T21:22:30+07:00",
-    "flow": "facebook",
-    "category": "Bảng tin cư dân",
-    "title": "Lẩu ếch làm mới trong ngày, từ 250k một set",
-    "summary": "Một sạp trong chợ khu có lẩu ếch làm mới trong ngày, các set 250.000đ, 350.000đ, 420.000đ và 500.000đ, kèm đĩa ếch xào măng, ếch chua ngọt hoặc ếch chiên lá lốt; mua lẻ đĩa ếch 170.000đ; ếch tươi, thường hết lẩu lúc 8h.",
-    "content": "Một sạp trong chợ khu có lẩu ếch làm mới trong ngày, ăn mới làm. Nước lẩu thanh, vị từ hạt quả gia vị tự nhiên, hợp đồ thả lẩu bò, gà, hải sản, liên hoan gọi đặt được.\n\nCác set lẩu ếch: 250.000đ, 350.000đ, 420.000đ, 500.000đ, kèm đĩa ếch xào măng, ếch chua ngọt hoặc ếch chiên lá lốt. Mua lẻ đĩa ếch giá 170.000đ.\n\nẾch làm trong ngày, ếch tươi, khác ếch đông lạnh; bình thường 8h là hết lẩu.\n\nThông tin liên hệ nằm trong bài gốc tại group.",
-    "url": "https://facebook.com/groups/1770535389850168/permalink/4798787880358222/",
-    "image": null,
-    "source": "Chợ cư dân"
-  },
-  {
-    "ts": "2026-11-28T21:22:18+07:00",
-    "flow": "facebook",
-    "category": "Bảng tin cư dân",
-    "title": "Mắm tép chưng thịt Hạ Long, 180k một hộp 500g",
-    "summary": "Một sạp trong chợ khu có mắm tép chưng thịt đặc sản Hạ Long, giá 180.000đ một hộp 500g, thịt nạc vai kết hợp tôm biển bóc nõn, tép biển tươi, hành phi và mắm tép; freeship tất cả sảnh, ăn không ngon hoàn tiền.",
-    "content": "Một sạp trong chợ khu có mắm tép chưng thịt đặc sản Hạ Long. Thịt nạc vai kết hợp tôm biển bóc nõn, tép biển tươi, hành phi và mắm tép đậm đà; mềm thơm, vừa vị, không khô, không tanh.\n\nGiá 180.000đ một hộp 500g. Chỉ cần hấp nồi cơm hoặc đảo qua dầu là dùng được ngay, trộn cơm nóng ăn kèm.\n\nFreeship tất cả sảnh, ăn không ngon hoàn tiền.\n\nThông tin liên hệ nằm trong bài gốc tại group.",
-    "url": "https://facebook.com/groups/1770535389850168/permalink/4798787540358256/",
-    "image": null,
-    "source": "Chợ cư dân"
-  },
-  {
-    "ts": "2026-11-28T21:22:02+07:00",
-    "flow": "facebook",
-    "category": "Bảng tin cư dân",
-    "title": "Bánh sáng mai: bánh khúc, bánh giò, xôi, bánh cuốn",
-    "summary": "Một sạp trong chợ khu có bánh cho sáng mai: sắn hấp cốt dừa 20.000đ một hộp, bánh khúc và bánh donut 25.000đ một hộp 2 cái, bánh giò nóng 15.000đ một cái, bánh trôi 13.000đ một hộp, xôi gấc, xôi xéo, xôi chè và cơm lứt 15.000đ một suất, bánh bao thịt trứng 50.000đ một hộp 4 cái, bánh cuốn Phủ Lý 25.000đ nửa cân.",
-    "content": "Một sạp trong chợ khu có bánh cho sáng mai:\n\nSắn hấp cốt dừa 20.000đ một hộp; bánh khúc và bánh donut 25.000đ một hộp 2 cái (bánh khúc lẻ 15.000đ một cái); bánh giò nóng 15.000đ một cái; bánh rán vừng 25.000đ 6 cái; bánh trôi 13.000đ một hộp; xôi gấc, xôi xéo, xôi chè và cơm lứt 15.000đ một suất; bánh bao thịt trứng 50.000đ một hộp 4 cái, lẻ 15.000đ một cái; bánh dày quán gánh 20.000đ một hộp 10 cái; bánh dày giò hoặc kẹp chả 15.000đ một cặp; bánh mỳ chuột 20.000đ 5 cái; bánh mỳ thành cổ 30.000đ 2 cái; bánh mỳ gối 20.000đ một túi; trôi tàu 15.000đ một cốc; bánh mỳ sốt bơ mật ong 39.000đ một set 10 cái kèm một sốt chấm; bánh da lợn 25.000đ một hộp 5 cái; bánh cuốn Phủ Lý 25.000đ nửa cân, chả 20.000đ một lạng; bánh cuốn thịt 30.000đ nửa cân.\n\nThông tin liên hệ nằm trong bài gốc tại group.",
-    "url": "https://facebook.com/groups/1770535389850168/permalink/4798787037024973/",
-    "image": null,
-    "source": "Chợ cư dân"
-  },
-  {
-    "ts": "2026-11-28T20:54:21+07:00",
-    "flow": "facebook",
-    "category": "Bảng tin cư dân",
-    "title": "Bánh cuốn Bắc Giang sáng mai, 95k một set",
-    "summary": "Một sạp trong chợ khu có bánh cuốn Bắc Giang vào sáng mai lúc 7h15, giá 95.000đ một set và 50.000đ nửa cân, kèm chả mỡ 35.000đ hai lạng.",
-    "content": "Một sạp trong chợ khu nhận bánh cuốn Bắc Giang vào sáng mai lúc 7h15.\n\nBánh cuốn nhân thịt, dẻo và có vị đặc biệt hơn bánh cuốn thường. Một set giá 95.000đ, nửa cân giá 50.000đ, đầy đủ kèm một túi hành khô giòn và một túi nước chấm ớt tỏi.\n\nChả mỡ giá 35.000đ hai lạng.\n\nThông tin liên hệ nằm trong bài gốc tại group.",
-    "url": "https://facebook.com/groups/1770535389850168/permalink/4798753997028277/",
-    "image": null,
-    "source": "Chợ cư dân"
-  },
-  {
-    "ts": "2026-11-28T20:51:17+07:00",
-    "flow": "facebook",
-    "category": "Bảng tin cư dân",
-    "title": "Set quà hạt dinh dưỡng đặt trước Tết Dương 2027",
-    "summary": "Một sạp trong chợ khu nhận đặt trước set quà hạt dinh dưỡng cho Tết Dương 2027, mẫu set 4 hũ nhỏ từ 300.000đ, khách đặt mới đóng, freeship sảnh.",
-    "content": "Một sạp trong chợ khu nhận đơn đặt trước set quà hạt dinh dưỡng cho Tết Dương 2027.\n\nSet quà hạt thuần thực vật, khách đặt mới đóng nên hạt luôn mới, giòn và thơm. Mẫu set 4 hũ nhỏ, đầy đặn, giá chỉ từ 300.000đ cho phân khúc vừa.\n\nFreeship sảnh.\n\nThông tin liên hệ nằm trong bài gốc tại group.",
-    "url": "https://facebook.com/groups/1770535389850168/permalink/4798750330361977/",
-    "image": null,
-    "source": "Chợ cư dân"
-  },
-  {
-    "ts": "2026-11-28T20:49:16+07:00",
-    "flow": "facebook",
-    "category": "Bảng tin cư dân",
-    "title": "Tinh bột nghệ Nghĩa Đàn, 350k một cân",
-    "summary": "Một sạp trong chợ khu bán tinh bột nghệ Nghĩa Đàn làm thủ công, giá 350.000đ một cân, 180.000đ nửa cân, tách lẻ từ 2 lạng giá 80.000đ.",
-    "content": "Một sạp trong chợ khu bán tinh bột nghệ Nghĩa Đàn, làm hoàn toàn thủ công, dùng để pha uống hoặc đắp mặt.\n\nGiá: 350.000đ một cân; 180.000đ nửa cân; tách lẻ từ 2 lạng giá 80.000đ cho ai dùng ít hoặc muốn thử trước.\n\nNhận đơn và ship tận nơi.\n\nThông tin liên hệ nằm trong bài gốc tại group.",
-    "url": "https://facebook.com/groups/1770535389850168/permalink/4798748147028862/",
-    "image": null,
-    "source": "Chợ cư dân"
-  },
-  {
-    "ts": "2026-11-28T20:48:30+07:00",
-    "flow": "facebook",
-    "category": "Bảng tin cư dân",
-    "title": "Thịt nai tươi ngày mai, ba chỉ 255k một cân",
-    "summary": "Một sạp trong chợ khu lấy thịt nai tươi cho ngày mai, còn dư gần chục cân ba chỉ và thịt vai, giá ba chỉ 255.000đ một cân, thịt vai 240.000đ một cân.",
-    "content": "Một sạp trong chợ khu lấy thịt nai cho ngày mai, còn dư gần chục cân ba chỉ và thịt vai, thịt tươi.\n\nGiá: ba chỉ 255.000đ một cân; thịt vai 240.000đ một cân.\n\nThịt nai xào lăn hay nướng đều hợp.\n\nThông tin liên hệ nằm trong bài gốc tại group.",
-    "url": "https://facebook.com/groups/1770535389850168/permalink/4798746927028984/",
-    "image": null,
-    "source": "Chợ cư dân"
-  },
-  {
-    "ts": "2026-11-28T20:48:23+07:00",
-    "flow": "facebook",
-    "category": "Bảng tin cư dân",
-    "title": "Cá chép câu tự nhiên, 45k một cân",
-    "summary": "Một sạp trong chợ khu có cá chép câu tự nhiên, đợt này 7 con, mỗi con tầm 3–4,5kg, giá 45.000đ một cân, hỗ trợ làm sạch và ship ngày mai.",
-    "content": "Một sạp trong chợ khu có cá chép câu tự nhiên, đợt này mang về 7 con, mỗi con tầm 3–4,5kg, cá tươi.\n\nGiá 45.000đ một cân, ăn ngon mới thanh toán. Hỗ trợ làm sạch, ngày mai ship.\n\nThông tin liên hệ nằm trong bài gốc tại group.",
-    "url": "https://facebook.com/groups/1770535389850168/permalink/4798746637029013/",
-    "image": null,
-    "source": "Chợ cư dân"
-  },
-  {
-    "ts": "2026-11-28T20:47:08+07:00",
-    "flow": "facebook",
-    "category": "Bảng tin cư dân",
-    "title": "Cá trích tươi 85k một cân, ship trưa mai",
-    "summary": "Một sạp trong chợ khu có cá trích tươi đánh bắt bằng thuyền mủng nhỏ gần bờ, về trong ngày, giá 85.000đ một cân đã làm sạch và cấp đông, ship trưa mai.",
-    "content": "Một sạp trong chợ khu có cá trích tươi, đánh bắt bằng thuyền mủng nhỏ gần bờ, về trong ngày nên cá tươi, mắt trong.\n\nCá lành tính, thịt ngọt, giàu Omega-3. Giá 85.000đ một cân, đã hỗ trợ làm sạch, bỏ cân đủ và cấp đông.\n\nTrưa mai hàng lên và ship.\n\nThông tin liên hệ nằm trong bài gốc tại group.",
-    "url": "https://facebook.com/groups/1770535389850168/permalink/4798744757029201/",
-    "image": null,
-    "source": "Chợ cư dân"
-  },
-  {
-    "ts": "2026-11-28T20:29:53+07:00",
-    "flow": "facebook",
-    "category": "Bảng tin cư dân",
-    "title": "Bánh sinh nhật theo yêu cầu, set 4 vị ~130k",
-    "summary": "Một sạp trong chợ khu nhận làm bánh sinh nhật theo yêu cầu: sukem, bông lan trứng muối, tiramisu, red velvet, mousse; set 4 vị khoảng 130k, bánh lạnh ship từ 2 hộp.",
-    "content": "Một sạp trong chợ khu nhận làm bánh sinh nhật thiết kế theo yêu cầu, bánh cắt miếng tiện lợi.\nCác loại: bánh sukem sinh nhật, bánh bông lan trứng muối, bánh tiramisu, bánh red velvet, bánh mousse.\nSet bánh 4 vị khoảng 130k. Bánh lạnh ship từ 2 hộp, nhận ship bánh tận nơi.\nThông tin liên hệ nằm trong bài gốc tại group.",
-    "url": "https://facebook.com/groups/1770535389850168/permalink/4798723583697985/",
-    "image": null,
-    "source": "Chợ cư dân"
   }
 ]
