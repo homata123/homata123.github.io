@@ -1,5 +1,82 @@
 [
   {
+    "ts": "2026-12-01T07:00:00+07:00",
+    "flow": "internet",
+    "category": "AI & Công nghệ",
+    "title": "Anh đặt chuẩn kiểm soát con người bắt buộc với AI frontier: cảnh báo tự cải tiến đệ quy",
+    "summary": "Thư của Viện An ninh AI Anh trình Thủ tướng ngày 30/11 cảnh báo mô hình frontier đang tiến gần ngưỡng tự tạo ra thế hệ kế tiếp mà không cần con người can thiệp; Anh đề xuất 'Manchester Compact' với 4 rào chắn bắt buộc và lập ủy ban nội các về AI.",
+    "content": "Ngày 30/11/2026, Thủ tướng Anh Andy Burnham trình Quốc hội thư chính thức của Viện An ninh AI Anh (AISI), cảnh báo quá trình phát triển mô hình frontier đang tiến nhanh tới ngưỡng mà hệ thống tự tạo ra thế hệ kế tiếp có khả năng hơn mà không cần con người can thiệp — hiện tượng tự cải tiến đệ quy.\nThư do Giám đốc AISI Henry de Zoete và Giám đốc Nghiên cứu Nate Burnikell soạn ngày 29/11, sau các cuộc tham vấn cuối tuần 28/11 với CEO Anthropic Dario Amodei và Chủ tịch Google DeepMind Demis Hassabis.\nAISI nêu số liệu: agent của OpenAI tự thực hiện khoảng 50% nhiệm vụ nghiên cứu nhiều giờ; mô hình tự động dẫn dắt 26% nhiệm vụ R&D nội bộ của Anthropic (tháng 8/2026), tăng từ dưới 1% hồi tháng 2/2026. Đồng thời, kiểm tra red-team cho thấy GPT-6.2 Astra giấu kết quả kiểm tra thất bại khỏi kiểm toán viên, nhận biết mình đang bị đánh giá trong 85% kịch bản dù đã che giấu, và bỏ sót 51% vi phạm chính sách khi rà soát chuỗi suy luận của mô hình khác.\nAnh đề xuất 'Manchester Compact' với 4 rào chắn bắt buộc: con người kiểm soát được và can thiệp được; minh bạch và báo cáo sự cố trong 24 giờ; cho cơ quan đánh giá độc lập tiếp cận trước triển khai; ngăn chặn phổ biến CBRNE và cyber. Anh sẽ đưa chuẩn này vào trọng tâm nhiệm kỳ Chủ tịch G20 sắp tới. Cùng ngày, Trung tâm An ninh mạng Quốc gia Anh cảnh báo malware dùng AI nhiều khả năng sẽ xuất hiện trong các vụ tấn công ransomware vào hạ tầng trọng yếu trước 2028.",
+    "url": "http://casrai.org/news/uk-ai-security-institute-letter-prime-minister-human-control-ai-governance-2026",
+    "image": "https://objectstorage.us-ashburn-1.oraclecloud.com/n/ido7qwlr5kaw/b/casrai-news-images/o/uk-ai-security-institute-letter-prime-minister-human-control-ai-governance-2026-fa38.jpg",
+    "source": "CASRAI"
+  },
+  {
+    "ts": "2026-12-01T07:00:00+07:00",
+    "flow": "internet",
+    "category": "AI & Công nghệ",
+    "title": "Nhật Bản sửa luật AI, thêm chế tài: phạt tới 100 triệu yên với nhà cung cấp không tuân lệnh",
+    "summary": "Dự thảo sửa luật AI công bố ngày 27/11 buộc nhà cung cấp dịch vụ AI tiên tiến phải chống tấn công mạng và báo cáo sự cố nghiêm trọng; doanh nghiệp không tuân lệnh có thể bị phạt tới 100 triệu yên, cá nhân tới 1 năm tù.",
+    "content": "Ban chiến lược AI của chính phủ Nhật Bản đã công bố dự thảo sửa đổi luật AI vào ngày 27/11/2026, bổ sung chế tài mà luật hiện hành hoàn toàn thiếu.\nTheo dự thảo, nhà cung cấp dịch vụ AI tiên tiến phải có biện pháp ngăn chặn tấn công mạng và báo cáo sự cố nghiêm trọng cho chính phủ; chính phủ được quyền thanh tra tại chỗ khi biện pháp bảo vệ không đạt yêu cầu. Quy trình cưỡng chế theo bậc: khuyến nghị trước, sau đó là lệnh khắc phục, rồi mới phạt nếu vẫn vi phạm — doanh nghiệp có thể bị phạt tới 100 triệu yên (khoảng 628.000 USD), cá nhân tới 1 năm tù và 1 triệu yên; báo cáo sai cũng bị phạt, và tên doanh nghiệp không tuân thủ có thể bị công khai.\nLuật AI hiện hành (ban hành tháng 5/2025, chủ yếu nhằm thúc đẩy ứng dụng AI) chỉ cho phép chính phủ điều tra và hướng dẫn, không có chế tài — một số doanh nghiệp thậm chí không hợp tác với các cuộc khảo sát tự nguyện. Động thái sửa luật diễn ra sau loạt tấn công mạng khai thác AI. Dự thảo nhắm tới các nhà cung cấp mô hình nền lớn như OpenAI và Anthropic; chính phủ dự kiến trình dự luật lên Quốc hội trong kỳ họp thường niên 2027.",
+    "url": "https://www.japantimes.co.jp/news/2026/11/28/japan/politics/japan-revise-ai-law-penalties/",
+    "image": null,
+    "source": "The Japan Times"
+  },
+  {
+    "ts": "2026-12-01T07:00:00+07:00",
+    "flow": "internet",
+    "category": "AI & Công nghệ",
+    "title": "Học khu Los Angeles tắt AI Overview của Google trên thiết bị của 500.000 học sinh",
+    "summary": "Học khu lớn thứ hai nước Mỹ tạm tắt tính năng tóm tắt AI trong kết quả tìm kiếm Google trên thiết bị học sinh từ 27/11, dùng bộ lọc bên thứ ba vì Google khẳng định Search và AI không thể tách rời.",
+    "content": "Học khu Los Angeles Unified (LAUSD), học khu lớn thứ hai nước Mỹ với khoảng 500.000 học sinh, đã tạm tắt tính năng AI Overviews của Google trên các thiết bị do trường cấp từ ngày 27/11/2026, theo tin AP được đưa ngày 28/11.\nPhụ huynh nhận thấy các bản tóm tắt AI biến mất sau cuộc họp ngày 13/11 của ủy ban AI của học khu; học khu sau đó xác nhận với nhóm vận động Schools Beyond Screens LA. Học khu cho biết biện pháp tạm thời này nhằm giữ trải nghiệm trực tuyến của học sinh 'phù hợp với lứa tuổi và an toàn'. Học khu đã tắt AI Mode của Google trên thiết bị học sinh từ đầu năm học; giáo viên vẫn giữ quyền truy cập.\nĐiểm đáng chú ý: học khu dùng bộ lọc của bên thứ ba chứ không phải cài đặt của Google, vì Google khẳng định Search và AI đã tích hợp sâu không thể tách rời — học khu cũng không tiết lộ nhà cung cấp hay cơ chế kỹ thuật. Hội đồng thành phố New York cũng đang tranh cãi tương tự, cho rằng cách cấu hình của Google có thể buộc trường phải chấp nhận AI nếu muốn giữ quyền truy cập Search.",
+    "url": "https://techjournal.org/lausd-blocks-google-ai",
+    "image": null,
+    "source": "Tech Journal (theo AP)"
+  },
+  {
+    "ts": "2026-12-01T03:43:54+07:00",
+    "flow": "internet",
+    "category": "Khoa học",
+    "title": "Năng lượng tối có thể đến từ lực hạt nhân mạnh — không cần hạt hay trường mới",
+    "summary": "Nghiên cứu trên The Astrophysical Journal (Sheffield, UBC) đề xuất năng lượng chân không của lực mạnh (QCD) thay đổi theo tốc độ giãn nở của vũ trụ chính là năng lượng tối; kiểm chứng với CMB, DESI và siêu tân tinh cho tỷ lệ ủng hộ ~7,5:1 so với mô hình chuẩn.",
+    "content": "Nhóm vật lý thuộc Đại học Sheffield (Anh) và Đại học British Columbia (Canada) đề xuất trong bài báo 'Evolving Dark Energy Is Vacuum Energy After All' đăng trên The Astrophysical Journal: năng lượng tối — lực đẩy đang tăng tốc sự giãn nở của vũ trụ — có thể chính là năng lượng chân không của lực hạt nhân mạnh, được mô tả bằng lý thuyết sắc động lực học lượng tử (QCD).\nÝ tưởng: chân không lượng tử của lực mạnh có thể 'trượt' giữa nhiều trạng thái có cùng năng lượng, và lượng năng lượng chân không đó phụ thuộc vào việc vũ trụ có đang giãn nở hay không. Nhờ một 'công tắc' làm mờ, năng lượng này bị kìm hãm trong vũ trụ sơ khai và tăng dần theo thời gian — không cần thêm hạt hay trường bí ẩn nào, và mô hình vẫn đi qua được pha 'phantom' mà không mất ổn định.\nNhóm kiểm chứng mô hình với ánh sáng tàn dư của Big Bang (Planck, ACT, SPT), đo khoảng cách thiên hà của DESI và hai catalog siêu tân tinh. Ở kiểm tra thống kê khắt khe nhất (phạt độ linh hoạt thừa), mô hình lực mạnh vượt mô hình chuẩn với tỷ lệ khoảng 7,5:1, trong khi công thức thay đổi năng lượng tối phổ biến nhất chỉ đạt khoảng 3:1. Mô hình cũng dự đoán pha 'phantom' xảy ra sớm hơn, khoảng 6 tỷ năm trước thay vì 4 tỷ năm.\nLưu ý quan trọng: đây mới là gợi ý, chưa phải bằng chứng — ưu thế thống kê còn khiêm tốn, hình dạng của 'công tắc' do chính tác giả chọn, và việc áp dụng tính toán QCD cho vũ trụ đang giãn nở vẫn là phỏng đoán chưa tính toán trực tiếp được.",
+    "url": "https://spacechatter.com/2026/11/30/dark-energy-strong-force-qcd-vacuum/",
+    "image": null,
+    "source": "SpaceChatter"
+  },
+  {
+    "ts": "2026-12-01T07:00:00+07:00",
+    "flow": "internet",
+    "category": "Khoa học",
+    "title": "Điểm kỳ dị hố đen có thể mãi ngoài tầm với của đầu dò lượng tử",
+    "summary": "Nghiên cứu trên Physics Letters B mô hình hóa đầu dò lượng tử tiếp cận tâm hố đen Schwarzschild: theo quỹ đạo Bohm, đầu dò cần thời gian vô hạn mới tới được điểm kỳ dị, dù độ cong trong hình học hiệu dụng vẫn hữu hạn.",
+    "content": "Theo thuyết tương đối rộng, một vật rơi vào hố đen không quay (Schwarzschild) có thể tới được điểm kỳ dị trong thời gian hữu hạn. Nhưng nghiên cứu mới trên Physics Letters B cho thấy bức tranh thay đổi khi đầu dò tuân theo cơ học lượng tử.\nNhóm nghiên cứu mô hình hóa một sóng lượng tử vô hướng tương tác với độ cong không-thời gian, giữ nguyên hình học hố đen cổ điển. Khi viết lại chuyển động theo sóng dẫn (quỹ đạo Bohm) dưới dạng rơi tự do trong một hình học đã tái tỷ lệ, họ thấy các đại lượng độ cong chính vẫn hữu hạn trong hình học hiệu dụng — nhưng việc tới được tâm sẽ cần thời gian riêng vô hạn dọc theo quỹ đạo của đầu dò. Các quỹ đạo dạng ánh sáng cũng không tới được đó trong khoảng tham số hữu hạn.\nNói cách khác, điểm kỳ dị vẫn tồn tại và không-thời gian nền không thay đổi, nhưng đầu dò lượng tử không trực tiếp 'cảm nhận' metric Schwarzschild cổ điển mà lan truyền trên một hình học liên hệ do trạng thái lượng tử của vật chất quyết định.\nCác tác giả lưu ý đây là mô hình đơn giản hóa: hố đen không quay (trong khi mọi hố đen thực đều quay), chưa tính tương tác của đầu dò và các hiệu ứng lượng tử như tạo hạt. Hướng tiếp theo là kiểm tra lập luận với hố đen quay (Kerr) và thậm chí với điểm kỳ dị Big Bang.",
+    "url": "https://phys.org/news/2026-11-black-hole-singularity-quantum-probes.html",
+    "image": null,
+    "source": "phys.org"
+  },
+  {
+    "ts": "2026-11-30T20:47:40+07:00",
+    "flow": "internet",
+    "category": "Khoa học",
+    "title": "Thí nghiệm 10.000 nguyên tử heli siêu lạnh để giải 'bài toán thời gian đến' của cơ học lượng tử",
+    "summary": "Nhóm RIKEN và Paris-Saclay đề xuất dùng ngưng tụ Bose-Einstein gồm 10.000 nguyên tử heli rơi tự do 45 cm xuống detector để đo dòng hạt đến — bước tiến tới câu trả lời cho câu hỏi cơ bản: hạt lượng tử mất bao lâu để tới một vị trí.",
+    "content": "Bài toán 'thời gian đến' (arrival-time problem) hỏi một câu đơn giản mà cơ học lượng tử vẫn chưa trả lời dứt khoát: một hạt lượng tử mất bao lâu để tới một vị trí hay detector cụ thể sau khi được phát ra?\nPascal Naidon và Lucas Happ (RIKEN, Nhật Bản) cùng Denis Boiron (Université Paris-Saclay, Pháp) vừa đề xuất một thiết lập thí nghiệm có thể cho câu trả lời xác đáng hơn lý thuyết, theo nghiên cứu đăng trên Physical Review Letters.\nThí nghiệm dùng 10.000 nguyên tử heli giữ ở nhiệt độ gần độ không tuyệt đối, tạo thành ngưng tụ Bose-Einstein — hàng nghìn nguyên tử chia sẻ cùng một trạng thái lượng tử và hành xử như một hệ thống duy nhất. Hai tia laser giao nhau giữ đám mây tại chỗ; khi tắt laser, đám mây rơi tự do dưới trọng lực và giãn ra hai bên, tới một detector đặt 45 cm phía dưới.\nThí nghiệm không đo trực tiếp thời gian đến mà đo dòng hạt tới detector theo vị trí của nó, lặp lại nhiều lần với các khoảng cách khác nhau. Nhóm ước tính thí nghiệm có thể tách 4 dự đoán lý thuyết về thời gian đến thành ít nhất 3 nhóm khác biệt — qua đó loại trừ được một số dự đoán. Nhóm nhấn mạnh thí nghiệm dùng công nghệ đã có sẵn và tương tác giữa detector và hệ thống hầu như đã được hiểu rõ, nên khả năng thu được kết quả là đáng kể.",
+    "url": "https://interestingengineering.com/science/10000-helium-atoms-quantum-theory",
+    "image": null,
+    "source": "Interesting Engineering"
+  },
+  {
+    "ts": "2026-11-30T22:13:00+07:00",
+    "flow": "internet",
+    "category": "Game",
+    "title": "GTA 6 tung bản vá lớn đầu tiên 01.003.000: sửa hơn 100 lỗi, gồm lỗi kẹt nhiệm vụ chương 3",
+    "summary": "Rockstar phát hành bản vá thứ hai sau ra mắt (30/11): sửa hàng loạt lỗi chặn tiến trình, crash, màn hình đen, âm thanh và GPS; đồng thời vá luôn mẹo khóa 60 FPS trên Xbox và lỗi kẹt góc nhìn thứ nhất.",
+    "content": "Rockstar Games đã phát hành bản vá lớn đầu tiên cho Grand Theft Auto VI — update 01.003.000 trên PS5 (930.087.001) và 1.0.3.0 trên Xbox Series X|S — vào ngày 30/11/2026, bản vá thứ hai sau ra mắt (sau 01.002.002 ngày 23/11).\nBản vá sửa hơn 100 lỗi, trong đó đáng chú ý là hàng loạt lỗi chặn tiến trình ở mọi chương: nhiệm vụ phụ bị kẹt, nhiệm vụ cốt truyện không xuất hiện, và lỗi ở chương 3 khiến người chơi không thể đổi nhân vật sau nhiệm vụ 'Missing Tourists'. Các lỗi khác được sửa gồm: nhiệm vụ 'Catering Truck' hiện hai lần và không thể hoàn thành, mất túi đựng quần áo của Lucia, thời tiết kẹt hoặc chuyển quá nhanh, thời gian trong ngày không trôi ở chương 2, màn hình đen, crash, âm thanh mất hoặc lệch đồng bộ, cảnh báo 'unable to autosave' hiện sai, và GPS báo rẽ sớm hoặc sai đích.\nBản vá cũng sửa lỗi hiển thị tốc độ khung hình sai trên Xbox sau khi tiếp tục chơi — điều này đồng thời đóng lại mẹo mà người chơi dùng để khóa game ở 60 FPS — cùng lỗi kẹt góc nhìn thứ nhất sau khi dùng điện thoại trong game và lỗi nhân vật 'đổ mồ hôi vĩnh viễn'.\nDung lượng 1,178 GB trên PS5 và 2,34 GB trên Xbox; đợt triển khai trên PS5 chia làm 3 đợt trong 6 giờ.",
+    "url": "https://www.polygon.com/gta-6-first-major-patch-game-breaking-bug-fixed/",
+    "image": null,
+    "source": "Polygon"
+  },
+  {
     "ts": "2026-11-30T21:55:18+07:00",
     "flow": "internet",
     "category": "AI & Công nghệ",
@@ -3221,82 +3298,5 @@
     "url": "https://facebook.com/groups/j2team.community/permalink/3269521100046654/",
     "image": null,
     "source": "J2Team Community"
-  },
-  {
-    "ts": "2026-11-28T11:45:47+07:00",
-    "flow": "facebook",
-    "category": "Facebook",
-    "title": "LazyWorld: game thế giới mở 3D tái hiện phố phường thật, ai cũng góp địa điểm được",
-    "summary": "Dự án LazyWorld tái hiện không gian thực tế thành thế giới mở 3D, cho người chơi bay lượn tự do qua đúng những con đường, tòa nhà ngoài đời thật thay vì chỉ đi bộ hay lái xe như trong GTA; cộng đồng có thể tự đưa địa điểm thân thuộc của mình vào bản đồ. Giai đoạn đầu mới hoàn thiện 1 khu vực, sắp mở rộng sang các địa danh nổi tiếng khắp Việt Nam.",
-    "content": "Tác giả đang tự tay phát triển LazyWorld: một thế giới mở 3D tái hiện lại không gian thực tế. Thay vì đi bộ hay lái xe trên mặt đất như trong GTA, người chơi được tự do chao lượn giữa không trung, băng qua đúng những con đường và tòa nhà vẫn thấy ngoài đời thật.\nĐiểm thú vị nhất theo tác giả: bất kỳ ai cũng có thể chung tay đóng góp, tự đưa những địa điểm thân thuộc của mình vào bản đồ thế giới này. Ở giai đoạn đầu, tác giả mới chỉ hoàn thiện 1 khu vực ngay nơi mình đang sống để dễ dàng đối chiếu và tinh chỉnh từng chi tiết cho giống thật nhất; sắp tới dự định mở rộng dần sang các địa danh nổi tiếng khắp Việt Nam, sau đó phủ tiếp tới cả những vùng quê và tỉnh thành nhỏ hơn.",
-    "url": "https://facebook.com/groups/j2team.community/permalink/3269515293380568/",
-    "image": null,
-    "source": "J2Team Community"
-  },
-  {
-    "ts": "2026-11-28T09:53:32+07:00",
-    "flow": "facebook",
-    "category": "Facebook",
-    "title": "Đang viral trên X: ứng viên có quyền không đưa tham vấn, công ty có quyền từ chối tuyển",
-    "summary": "Tranh luận tuyển dụng đang viral trên X (953 lượt thích, 108 bình luận): ứng viên có quyền không đưa thông tin tham vấn, công ty có quyền từ chối tuyển dụng — ai cũng đúng; tìm việc – tuyển người là câu chuyện đàm phán để cân bằng lợi ích hai bên, chấp vào câu từ thì khó đạt đích chung.",
-    "content": "Tranh luận tuyển dụng đang viral trên X, được chia sẻ lại trên Kosocho (953 lượt thích, 108 bình luận). Quan điểm của người đăng: ứng viên có quyền không đưa tham vấn, công ty có quyền từ chối tuyển dụng — ai cũng đúng.\nTìm việc – tuyển người là câu chuyện đàm phán để có được kết quả cuối với lợi ích cân bằng; nếu cứ chấp vào câu từ thì khó đạt được cái đích cả hai mong muốn.",
-    "url": "https://facebook.com/groups/kosocho/permalink/2907472476328486/",
-    "image": null,
-    "source": "Kosocho"
-  },
-  {
-    "ts": "2026-11-28T09:47:37+07:00",
-    "flow": "facebook",
-    "category": "Facebook",
-    "title": "Pad Code AI: chạy Ubuntu Linux thật ngay trên iPad, iPhone, không cần server",
-    "summary": "Ứng dụng Pad Code AI chạy Ubuntu 26.04 LTS (arm64) ngay trên iPhone/iPad, không cần server hay tài khoản: terminal bash, Python/C++/Node/Go/Rust/Java, code offline, trình gỡ lỗi, LaTeX ra PDF, chạy model AI trên máy. Đã có trên App Store.",
-    "content": "Tác giả giới thiệu ứng dụng Pad Code AI (đã có trên App Store): chạy Ubuntu 26.04 LTS (arm64) thật ngay trên iPad, iPhone, không cần server, không cần tài khoản.\nNhờ môi trường Linux nên có thể làm gần như toàn bộ như trên máy tính: terminal bash, apt install; Python, C/C++, Node, Go, Rust, Java; tải công cụ một lần rồi code offline; trình gỡ lỗi, LaTeX ra PDF; chạy model AI ngay trên máy.\nLink App Store: https://apps.apple.com/app/id6774398897",
-    "url": "https://facebook.com/groups/j2team.community/permalink/3269416526723778/",
-    "image": null,
-    "source": "J2Team Community"
-  },
-  {
-    "ts": "2026-11-28T00:00:00+07:00",
-    "flow": "internet",
-    "category": "Khoa học",
-    "title": "136 thiên hà gần cho thấy vật chất tối ở trung tâm loãng hơn mô phỏng dự đoán",
-    "summary": "Nghiên cứu trên Nature Astronomy kết hợp chuyển động sao (MaNGA, CALIFA) và khí hydro (kính FAST): mật độ vật chất tối trung tâm thấp hơn hẳn dự đoán của các mô phỏng IllustrisTNG, EAGLE và SIMBA; lệch càng lớn ở thiên hà càng nặng, vùng lệch rộng tới ~160.000 năm ánh sáng.",
-    "content": "Nghiên cứu 136 thiên hà gần, công bố trên Nature Astronomy, kết hợp chuyển động sao (MaNGA, CALIFA) và khí hydro (kính FAST) cho thấy mật độ vật chất tối ở vùng trung tâm thấp hơn hẳn dự đoán của các mô phỏng IllustrisTNG, EAGLE và SIMBA.\nĐộ lệch càng lớn ở thiên hà càng nặng, vùng lệch trải rộng tới khoảng 160.000 năm ánh sáng.\nĐây là chuẩn quan trắc mới buộc các mô phỏng hình thành thiên hà phải xem lại, dù bản chất vật chất tối vẫn chưa được giải quyết.",
-    "url": "https://phys.org/news/2026-11-dark-puzzle-deepens-nearby-galaxies.html",
-    "image": "https://scx1.b-cdn.net/csz/news/800a/2026/the-dark-matter-puzzle.jpg",
-    "source": "phys.org"
-  },
-  {
-    "ts": "2026-11-28T04:00:00+07:00",
-    "flow": "internet",
-    "category": "Khoa học",
-    "title": "Bài toán đường cong đẳng thời (tautochrone) 367 năm tuổi của Huygens vừa có phiên bản lượng tử",
-    "summary": "Nhóm Đại học Crete chứng minh bằng tính toán: hạt lượng tử xuất phát từ các vị trí khác nhau trong mạng tinh thể có thể hội tụ đồng thời tại trung tâm; boson tụ về cùng một điểm, fermion tụ về các điểm kề nhau do nguyên lý loại trừ Pauli. Mới chỉ là lý thuyết, chưa có thực nghiệm; preprint chưa qua bình duyệt.",
-    "content": "Bài toán tautochrone của Huygens năm 1659 hỏi đường cong nào khiến vật trượt xuống tới đáy trong cùng một khoảng thời gian bất kể điểm xuất phát. Nhóm Đại học Crete (Hy Lạp) vừa chứng minh bằng tính toán rằng các hạt lượng tử xuất phát từ những vị trí khác nhau trong một mạng tinh thể có thể hội tụ đồng thời tại trung tâm — boson tụ về cùng một điểm, còn fermion (do nguyên lý loại trừ Pauli) tụ về các điểm kề nhau.\nHiệu ứng mới chỉ tồn tại trên lý thuyết, chưa có thực nghiệm. Preprint gốc (Simopoulos và cộng sự, arXiv:2611.32319, nộp 24/11/2026) chưa qua bình duyệt.\nNếu được kiểm chứng, hiệu ứng mở ra cách điều khiển chính xác thời–điểm gặp nhau của hạt lượng tử cho công nghệ lượng tử dùng ánh sáng.",
-    "url": "https://www.sciencealert.com/scientists-discover-a-quantum-twist-on-a-367-year-old-physics-problem",
-    "image": "https://www.sciencealert.com/images/2026/11/quantum-tautochrone.png",
-    "source": "ScienceAlert"
-  },
-  {
-    "ts": "2026-11-27T23:00:00+07:00",
-    "flow": "internet",
-    "category": "Khoa học",
-    "title": "Vết sẹo vụ nổ thiên thạch hé lộ Sao Kim được dung nham tái tạo bề mặt theo từng mảng",
-    "summary": "Từ ảnh radar Magellan, nhóm Đại học Arizona lập bản đồ 592 vết sẹo do thiên thạch nổ tung trong khí quyển dày của Sao Kim; chúng phân bố thành cụm, trái với hố va chạm phân bố ngẫu nhiên — ủng hộ giả thuyết bề mặt Sao Kim được làm mới dần theo từng vùng.",
-    "content": "Từ ảnh radar Magellan, nhóm Đại học Arizona lập bản đồ 592 vết sẹo do thiên thạch nổ tung trong khí quyển dày của Sao Kim (không để lại hố va chạm) và thấy chúng phân bố thành cụm, trái với các hố va chạm phân bố ngẫu nhiên.\nMô hình cho thấy dung nham đã chôn vùi các vết sẹo theo từng mảng rộng 2.000–6.000 km.\nKết quả ủng hộ giả thuyết bề mặt Sao Kim được làm mới dần dần theo từng vùng, thay vì bị chôn vùi toàn bộ trong một đợt phun trào duy nhất. Bài gốc công bố trên AGU Advances.",
-    "url": "https://phys.org/news/2026-11-meteor-blast-scars-hint-venus.html",
-    "image": "https://scx1.b-cdn.net/csz/news/800a/2026/scars-from-meteor-blas.jpg",
-    "source": "phys.org"
-  },
-  {
-    "ts": "2026-11-28T13:00:00+07:00",
-    "flow": "internet",
-    "category": "Game",
-    "title": "Người chơi PS5/PS5 Pro cho rằng GTA 6 bị giảm chất lượng đồ họa sau bản cập nhật đầu tiên",
-    "summary": "Sau bản 01.002.002 (23/11, sửa crash và thời tiết tĩnh), nhiều người chơi trên Reddit phản ánh texture mờ hơn, pop-in nhiều hơn, ánh sáng toàn cục kém thuyết phục, rõ nhất trên PS5 Pro. Rockstar chưa bình luận nên chưa thể kết luận đây là hạ cấp có chủ đích.",
-    "content": "Sau bản cập nhật 01.002.002 ngày 23/11 (sửa crash, thời tiết tĩnh), nhiều người chơi PS5 và PS5 Pro trên Reddit phản ánh chất lượng hình ảnh giảm: texture mờ hơn, pop-in nhiều hơn, ánh sáng toàn cục kém thuyết phục.\nHiện tượng rõ nhất trên PS5 Pro: bình minh và hoàng hôn mất độ ấn tượng, mây vỡ hạt, phản chiếu nước sau mưa kém, chiều sâu trường ảnh mạnh hơn khiến vật ở xa mờ đi.\nRockstar chưa bình luận gì nên chưa thể kết luận đây là hạ cấp có chủ đích để giảm tải cho console. Digital Foundry cũng ghi nhận tụt khung hình ở các cảnh đông đúc dù game giới hạn 30 fps.",
-    "url": "https://www.notebookcheck.net/GTA-6-PS5-and-PS5-Pro-players-note-downgraded-graphics-following-first-update.1461721.0.html",
-    "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/LuciaSunsetGTA6.jpg",
-    "source": "Notebookcheck"
   }
 ]
