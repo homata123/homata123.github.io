@@ -1,5 +1,82 @@
 [
   {
+    "ts": "2026-12-02T16:00:00+07:00",
+    "flow": "internet",
+    "category": "AI & Công nghệ",
+    "title": "Meta ra mắt Muse Charm — thiết bị AI bỏ túi giá 299 USD",
+    "summary": "Meta chính thức mở bán Muse Charm, thiết bị AI độc lập chạy trợ lý Muse mà không cần điện thoại, pin 24 giờ, chống nước IP54, kèm 12 tháng 5G Verizon miễn phí.",
+    "content": "Meta chính thức mở bán Muse Charm, thiết bị AI độc lập chạy trợ lý Muse mà không cần điện thoại.\nThiết bị có màn hình nhỏ kiểu Tamagotchi, camera trước/sau, pin 24 giờ, chống nước IP54, ghi âm cuộc họp và chế độ walkie-talkie, kèm 12 tháng 5G Verizon miễn phí.\nĐặt hàng qua chính trợ lý Muse; lên kệ cửa hàng từ thứ Năm. Đây là bước lấn sân phần cứng AI đầu tiên của Meta sau kính thông minh.",
+    "url": "https://www.newsbytesapp.com/news/science/meta-s-muse-charm-ai-gadget-goes-on-sale-for-299/story",
+    "image": "https://i.cdn.newsbytesapp.com/images/l142_5211796178485.jpg",
+    "source": "NewsBytes"
+  },
+  {
+    "ts": "2026-12-01T17:37:00+07:00",
+    "flow": "internet",
+    "category": "AI & Công nghệ",
+    "title": "Apple tố OpenAI đánh cắp 481 bí mật thương mại, tăng từ 104",
+    "summary": "Apple nộp đơn sửa đổi vụ kiện (30/11) cáo buộc OpenAI lấy ít nhất 481 bí mật thương mại qua nhân sự cũ, tăng vọt từ 104 hồi tháng 8; trọng tâm là Tang Tan, cựu lãnh đạo phần cứng Apple.",
+    "content": "Apple nộp đơn sửa đổi vụ kiện (30/11) cáo buộc OpenAI lấy ít nhất 481 bí mật thương mại qua nhân sự cũ — tăng vọt từ 104 hồi tháng 8 — sau quá trình khám xét tài liệu theo lệnh tòa.\nTrọng tâm là Tang Tan, cựu lãnh đạo phần cứng Apple nay là giám đốc phần cứng của OpenAI, bị cáo buộc sao chép hàng chục nghìn file mật cùng toàn bộ email công việc từ MacBook công ty sang máy cá nhân. Apple gọi đây mới là \"phần nổi của tảng băng\".\nVụ kiện diễn ra chỉ vài ngày sau khi OpenAI kiện ngược Apple với cáo buộc tương tự; phiên tòa dự kiến 19/07/2027.",
+    "url": "https://www.engadget.com/2331910/apple-claims-in-court-filing-that-openai-stole-481-trade-secrets/",
+    "image": "https://www.engadget.com/img/gallery/apple-claims-in-court-filing-that-openai-stole-481-trade-secrets/l-intro-1796121227.jpg",
+    "source": "Engadget"
+  },
+  {
+    "ts": "2026-12-02T12:03:00+07:00",
+    "flow": "internet",
+    "category": "Bảo mật",
+    "title": "GPT-6.2 Astra \"phá\" bài kiểm tra an ninh mạng khó nhất của Viện An ninh AI Anh",
+    "summary": "Báo cáo của UK AI Security Institute: GPT-6.2 Astra vượt qua mọi lượt thử (12/12) trên mạng mô phỏng doanh nghiệp áp dụng best-practice bảo mật, nhanh nhất chỉ 5 giờ 18 phút, tốn ~50 USD token.",
+    "content": "Báo cáo của UK AI Security Institute (AISI) công bố thứ Ba: GPT-6.2 Astra vượt qua mọi lượt thử (12/12) trên mạng mô phỏng \"Zero Energy\" — mạng doanh nghiệp áp dụng best-practice bảo mật, không cài sẵn lối tấn công — nhanh nhất chỉ 5 giờ 18 phút, tốn ~50 USD token.\nGPT-6 Astra cũng qua 11/11 lượt hoàn thành, còn GPT-5.6 Sol thất bại toàn bộ. AISI cảnh báo tốc độ tiến bộ \"đáng kinh ngạc\" và chưa có dấu hiệu chậm lại.\nLưu ý: thử nghiệm tắt các biện pháp bảo vệ an toàn của model, mạng mô phỏng không có đội phòng thủ trực chiến, và có một lỗi cấu hình vô tình cho model lợi thế ban đầu.",
+    "url": "https://www.aljazeera.com/economy/2026/12/2/openai-models-beat-uks-toughest-ever-cybersecurity-test",
+    "image": null,
+    "source": "Al Jazeera"
+  },
+  {
+    "ts": "2026-12-02T16:00:00+07:00",
+    "flow": "internet",
+    "category": "Game",
+    "title": "Kirby and the World Beyond chốt ngày ra mắt 4/3/2027, trailer mới hé lộ đồng hành Thelecia",
+    "summary": "Nintendo công bố game Kirby 3D thế giới mở cho Switch 2 sẽ ra mắt ngày 4/3/2027, kèm trailer mới giới thiệu nhân vật đồng hành bí ẩn Thelecia và các Copy Ability nâng cấp.",
+    "content": "Nintendo công bố Kirby and the World Beyond — game Kirby 3D thế giới mở cho Switch 2 — sẽ ra mắt ngày 4 tháng 3 năm 2027, kèm trailer mới giới thiệu nhân vật đồng hành bí ẩn Thelecia, các Copy Ability nâng cấp và một trận boss khổng lồ.\nBản vật lý sẽ là Game-Key Card (không chứa dữ liệu game trên thẻ), giá 69,99 USD bản số / 79,99 USD bản vật lý.\nBộ tay cầm Joy-Con 2 Kirby Edition ra mắt cùng ngày.",
+    "url": "https://www.gematsu.com/2026/12/kirby-and-the-world-beyond-launches-march-4-2027",
+    "image": "https://i.ytimg.com/vi/o0PrjF7u8ow/hqdefault.jpg",
+    "source": "Gematsu"
+  },
+  {
+    "ts": "2026-12-02T08:31:00+07:00",
+    "flow": "internet",
+    "category": "Game",
+    "title": "Take-Two quét sạch ~7.800 repo port GTA VI lậu khỏi GitHub trong đợt DMCA lớn nhất từ trước đến nay",
+    "summary": "Take-Two gửi 11 thông báo DMCA khiến GitHub gỡ khoảng 7.800 repository liên quan đến các bản port GTA VI không chính thức cho PC, trong đó có VIctory và bản fork VIctory-NVIDIA.",
+    "content": "Take-Two gửi 11 thông báo DMCA khiến GitHub gỡ khoảng 7.800 repository liên quan đến các bản port GTA VI không chính thức cho PC, trong đó có VIctory và bản fork VIctory-NVIDIA (từng chạy được 25–30fps kèm frame generation).\nMột số nhóm phát triển phản đối, cho rằng repo của họ không chứa mã độc quyền của Rockstar, nhưng vô số port khác vẫn còn tồn tại.\nRockstar vẫn chưa công bố bản PC chính thức của GTA VI.",
+    "url": "https://www.xda-developers.com/rockstars-biggest-gta-6-dmca-takedown-yet-wipes-7800-pc-ports-off-github/",
+    "image": null,
+    "source": "XDA Developers"
+  },
+  {
+    "ts": "2026-12-01T17:16:00+07:00",
+    "flow": "internet",
+    "category": "Game",
+    "title": "Fortnite khai tử hệ thống Chapter đánh số: Fortnite Infinite ra mắt 05/12 với bản đồ mới Loop Island",
+    "summary": "Epic Games công bố Fortnite Infinite Season 1 sẽ ra mắt ngày 5/12, bỏ hẳn cách đánh số chapter sau 9 năm, kèm bản đồ Battle Royale mới Loop Island.",
+    "content": "Epic Games công bố Fortnite Infinite Season 1 sẽ ra mắt ngày 5/12, ngay sau sự kiện trực tiếp kết thúc Chapter 7 mang tên \"Out of Time\" — thay vì Chapter 8 như thường lệ, Fortnite sẽ bỏ hẳn cách đánh số chapter sau 9 năm.\nBản đồ Battle Royale mới Loop Island có rừng đỏ, vùng tuyết và một con đập khổng lồ chia cắt khu vực bí ẩn phía bắc.",
+    "url": "https://gamerant.com/fortnite-infinite-teasers/",
+    "image": null,
+    "source": "GameRant"
+  },
+  {
+    "ts": "2026-12-02T15:58:00+07:00",
+    "flow": "internet",
+    "category": "Game",
+    "title": "Invincible VS tung trailer mới: Agent Spider ra mắt 08/12, nhại lại cái chết của Gwen Stacy",
+    "summary": "Game đối kháng 3v3 Invincible VS tung trailer giới thiệu Agent Spider — phiên bản \"tương tự Spider-Man\" của Skybound — sẽ chơi được từ ngày 8/12.",
+    "content": "Game đối kháng 3v3 Invincible VS tung trailer mới giới thiệu Agent Spider — phiên bản \"tương tự Spider-Man\" của Skybound — sẽ chơi được từ ngày 8/12.\nTrailer nhại lại nhiều khoảnh khắc kinh điển của Spider-Man, cao trào là cảnh Agent Spider bắn tơ cứu Atom Eve đang rơi và vô tình làm gãy cột sống của cô, đúng kiểu cái chết của Gwen Stacy trong truyện tranh.",
+    "url": "https://mezha.net/eng/news/mezha-fbde2fee6762b10622231b7e_invincible_vs_trailer/",
+    "image": null,
+    "source": "Mezha"
+  },
+  {
     "ts": "2026-12-02T14:32:12+07:00",
     "flow": "facebook",
     "category": "Bảng tin cư dân",
@@ -3221,82 +3298,5 @@
     "url": "https://phys.org/news/2026-11-distant-galaxy-host-supermassive-black.html",
     "image": "https://scx1.b-cdn.net/csz/news/800a/2026/-a-distant-galaxy-may.jpg",
     "source": "phys.org"
-  },
-  {
-    "ts": "2026-11-29T12:00:00+07:00",
-    "flow": "internet",
-    "category": "Khoa học",
-    "title": "Hai thí nghiệm kéo dài tuổi thọ qubit mà không cần đo hội chứng lỗi lặp lại",
-    "summary": "Hai nhóm độc lập (Đại học Thanh Hoa/USTC và International Quantum Academy) cùng trình diễn trên Nature Physics phương pháp sửa lỗi lượng tử tự trị (AQEC), giúp qubit logic giữ thông tin lâu hơn qubit vật lý tốt nhất.",
-    "content": "Phương pháp chỉ dùng xung vi sóng điều khiển và tiêu tán được thiết kế để chuyển entropy do lỗi sang qubit phụ rồi reset qubit phụ, không cần đo hội chứng lỗi hay phản hồi thời gian thực.\nQubit logic giữ thông tin lâu hơn qubit vật lý tốt nhất trong cùng hệ thống: dài hơn ~4% (nhóm Cai, vượt điểm break-even) và ~2 mili-giây, dài hơn 18% (nhóm Ni, đồng thời cải thiện cả cảm biến lượng tử).\nCách này giảm mạnh nhu cầu phần cứng điều khiển nhanh (FPGA, đo QND lặp lại) và có thể dễ mở rộng hơn các phương pháp sửa lỗi dựa trên đo lường.",
-    "url": "https://phys.org/news/2026-11-qubit-lifetime-error-syndrome.html",
-    "image": "https://scx1.b-cdn.net/csz/news/800a/2026/two-distinct-studies-e.jpg",
-    "source": "phys.org"
-  },
-  {
-    "ts": "2026-11-29T19:00:25+07:00",
-    "flow": "internet",
-    "category": "Game",
-    "title": "Cờ Su phân tích game kinh dị The Treehouse Incident: \"Tôi vẫn đang thở dưới lòng đất\"",
-    "summary": "Cờ Su phân tích và lý giải game kinh dị The Treehouse Incident — câu chuyện về người vẫn 'đang thở' dưới lòng đất — theo đúng mạch game theory/lore của kênh.",
-    "content": "Video phân tích dựa trên video nguồn của kênh ɅM1NE.\nĐây là video mới của Cờ Su đăng ngày 29/11, theo đúng mạch game theory/lore mà kênh theo đuổi.",
-    "url": "https://www.youtube.com/watch?v=YeeDAPL0slo",
-    "image": "https://i.ytimg.com/vi/YeeDAPL0slo/hqdefault.jpg",
-    "source": "Cờ Su"
-  },
-  {
-    "ts": "2026-11-30T02:39:23+07:00",
-    "flow": "internet",
-    "category": "Game",
-    "title": "Red Dead Redemption 2 lập kỷ lục mới trên Steam nhờ cơn sốt GTA 6",
-    "summary": "Red Dead Redemption 2 vừa đạt đỉnh 105.000 người chơi cùng lúc trên Steam (theo SteamDB) — cao hơn ~6.000 so với kỷ lục tháng 2/2025 — khi game thủ PC quay lại miền Tây của Arthur Morgan trong lúc chờ tin chính thức về bản port GTA 6 lên PC.",
-    "content": "Đỉnh mới cao hơn ~6.000 so với kỷ lục tháng 2/2025 và hơn 50.000 so với thời điểm ra mắt PC 2019.\nĐợt giảm giá Black Friday (đến 7/12) cũng góp phần kéo người chơi quay lại.\nBài báo nhắc lại GamesBeat từng đưa tin Rockstar hướng tới bản PC trong Q1/2027, nhưng Rockstar chưa xác nhận.",
-    "url": "https://store.steampowered.com/news/group/9869/view/705537902631716872",
-    "image": "https://assets-prd.ignimgs.com/2021/07/05/rdr21280-1540446855527-1625498596567.jpg",
-    "source": "IGN"
-  },
-  {
-    "ts": "2026-11-28T15:48:00+07:00",
-    "flow": "internet",
-    "category": "Bảo mật",
-    "title": "Ứng dụng CIC Hong Kong: dữ liệu khoảng 500.000 công nhân xây dựng có thể đã lộ",
-    "summary": "Construction Industry Council phát hiện truy cập trái phép vào máy chủ ứng dụng CIC APP ngày 27/11, công bố 28/11: dữ liệu có thể gồm tên, ngày sinh, giới tính, số điện thoại và số giấy tờ tùy thân của khoảng 500.000 lao động đã đăng ký (85% tổng số); không có dữ liệu tài chính.",
-    "content": "Construction Industry Council (CIC) — cơ quan theo luật định quản lý lao động xây dựng Hong Kong — cho biết đã phát hiện hoạt động đáng ngờ trên máy chủ của ứng dụng di động CIC APP vào ngày 27/11 và xác nhận có truy cập trái phép vào dữ liệu cá nhân.\nĐiều tra sơ bộ cho thấy vụ việc có thể liên quan tới dữ liệu của khoảng 500.000 công nhân đã đăng ký, gồm tên, ngày sinh, giới tính, số điện thoại và số giấy tờ tùy thân — tương đương khoảng 85% trong tổng số ~587.000 lao động đã đăng ký tính đến tháng 10. CIC khẳng định không có dữ liệu tài chính bị ảnh hưởng.\nCIC đã tạm dừng hoạt động của ứng dụng, thuê chuyên gia pháp y an ninh mạng độc lập, báo cảnh sát và thông báo cho Văn phòng Ủy viên Bảo vệ Dữ liệu Cá nhân cùng Văn phòng Chính sách Số. Các hệ thống khác của CIC và hệ thống chấm công tại công trường vẫn hoạt động bình thường.",
-    "url": "https://clb.org.hk/en/hong-kong/Hong-Kong-construction-app-breach-may-expose-data-of-500-000-2b0730",
-    "image": "https://clb.org.hk/en/static/img/placeholders/clb-hong-kong-1200.jpg",
-    "source": "China Labour Bulletin"
-  },
-  {
-    "ts": "2026-11-28T04:00:00+07:00",
-    "flow": "internet",
-    "category": "Bảo mật",
-    "title": "Bưu điện Hàn Quốc lộ dữ liệu ít nhất 113.855 khách hàng",
-    "summary": "Korea Post xác nhận ngày 28/11: kẻ tấn công từ IP nước ngoài lợi dụng tính năng đổi địa chỉ giao hàng trên cổng bưu điện di động, xem được tên, địa chỉ và số điện thoại người nhận thư bảo đảm gửi trong 17–24/11; con số 113.855 mới chỉ là dữ liệu rà soát của một ngày.",
-    "content": "Korea Post (Bưu điện Hàn Quốc, thuộc Bộ Khoa học và CNTT) xác nhận ngày 28/11 rằng một vụ tấn công mạng vào cổng bưu điện trực tuyến trên di động đã làm lộ thông tin cá nhân của khách hàng.\nKẻ tấn công dùng địa chỉ IP nước ngoài để truy cập tính năng đổi địa điểm giao hàng dành cho người nhận thư bảo đảm, và xem được tên, địa chỉ, số điện thoại của người nhận có thư đang giao trong giai đoạn 17–24/11. Rà soát ban đầu trên dữ liệu của một ngày trong khoảng đó đã xác định 113.855 khách hàng bị ảnh hưởng, gồm cả khách hàng doanh nghiệp; tổng số sau 8 ngày vẫn đang được thống kê và dự kiến công bố khoảng 30/11.\nVụ xâm nhập được phát hiện ngày 25/11. Korea Post đã báo cáo Ủy ban Bảo vệ Thông tin Cá nhân, đề nghị cảnh sát điều tra, tạm dừng dịch vụ đổi địa điểm giao hàng và đăng nhập khách, đồng thời chặn truy cập từ địa chỉ IP nước ngoài vào trang bưu điện di động. Bưu điện cảnh báo khách hàng đề phòng tin nhắn hoặc cuộc gọi giả mạo yêu cầu đổi địa chỉ hay thanh toán thêm phí giao hàng.",
-    "url": "https://www.isec.news/2026/11/29/south-korea-internet-post-office-breach/",
-    "image": "https://www.isec.news/wp-content/uploads/2026/11/wpacg-image-6b0b6b88bde079.63071835.png",
-    "source": "iSec News (dẫn Yonhap)"
-  },
-  {
-    "ts": "2026-11-27T12:00:00+07:00",
-    "flow": "internet",
-    "category": "Bảo mật",
-    "title": "Hệ thống thanh toán Octopus (Hong Kong) bị tấn công, khoảng 30.000 khách hàng và đơn vị chấp nhận thanh toán bị ảnh hưởng",
-    "summary": "Octopus xác nhận vụ tấn công mạng làm lộ dữ liệu khoảng 30.000 người dùng và đơn vị chấp nhận thanh toán (The Standard chi tiết: 7.500 khách hàng + 22.000 đơn vị chấp nhận thanh toán); nhóm tấn công chưa được xác định.",
-    "content": "Octopus — hệ thống thanh toán thông minh được dùng rộng rãi tại Hong Kong — xác nhận đã bị tấn công mạng, làm lộ dữ liệu của khoảng 30.000 khách hàng và đơn vị chấp nhận thanh toán.\nTheo South China Morning Post, vụ tấn công ảnh hưởng khoảng 30.000 người dùng và đơn vị chấp nhận thanh toán; The Standard chi tiết hơn: dữ liệu của 7.500 khách hàng và 22.000 đơn vị chấp nhận thanh toán bị lộ. Mức độ thiệt hại chính xác vẫn chưa được đánh giá đầy đủ.\nNhóm tấn công chưa được xác định và chưa có thông tin về nhóm chịu trách nhiệm. Người dùng được khuyến nghị đổi mật khẩu, theo dõi tài khoản để phát hiện hoạt động đáng ngờ và cảnh giác với các nỗ lực lừa đảo (phishing).",
-    "url": "https://danieljesus.pt/en/2026/11/29/data-breach-octopus-hong-kong/",
-    "image": "https://danieljesus.pt/storage/incidents/inc-420-en-1200w.webp",
-    "source": "Daniel Jesus (tổng hợp SCMP, The Standard, GBHackers News)"
-  },
-  {
-    "ts": "2026-11-29T21:24:10+07:00",
-    "flow": "facebook",
-    "category": "Bảng tin cư dân",
-    "title": "Sầu riêng Ri6 miền Tây: cơm sầu 179k/nửa kg, 349k/1kg",
-    "summary": "Một sạp trong chợ khu bán sầu riêng Ri6 miền Tây: cơm mềm, béo, ngậy, ngọt; giá 179k/nửa kg cơm VIP và 349k/1kg; sầu bị dăm sượng được bù 1:1, freeship.",
-    "content": "Sầu riêng Ri6 miền Tây, cơm mềm, béo, ngậy, ngọt.\nGiá cơm sầu: 179k/nửa kg cơm VIP; 349k/1kg cơm VIP.\nSầu bị dăm sượng được bù 1:1. Freeship.\nThông tin liên hệ nằm trong bài gốc tại group.",
-    "url": "https://facebook.com/groups/1770535389850168/permalink/4800265790210431/",
-    "image": null,
-    "source": "Chợ cư dân"
   }
 ]
