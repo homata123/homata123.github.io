@@ -1,5 +1,82 @@
 [
   {
+    "ts": "2026-12-02T13:50:00+07:00",
+    "flow": "internet",
+    "category": "AI & Công nghệ",
+    "title": "NVIDIA ra mắt dòng mô hình mở Nemotron 4, dẫn đầu là Nemotron 4 Super",
+    "summary": "Nemotron 4 cho agent lập trình và công việc tri thức doanh nghiệp; bản Super cho thông lượng cao gấp 5 lần ở benchmark coding, toán và đa ngôn ngữ, dự kiến phát hành đầu 2027.",
+    "content": "NVIDIA công bố tại GTC Washington dòng mô hình mở Nemotron 4 cho agent lập trình và công việc tri thức doanh nghiệp.\nNemotron 4 Super cho thông lượng cao gấp 5 lần ở các benchmark coding, toán và đa ngôn ngữ, dự kiến phát hành đầu 2027.\nCùng đợt còn có Nemotron 3.5 Decision (mô hình ra quyết định 8B), CodonFM 5B cho y sinh, Kumo cho dữ liệu bảng, GR00T 2 cho robot và Alpamayo 2 Edge cho xe tự hành công nghiệp, cùng bộ khung đánh giá rủi ro Model Risk Bench.",
+    "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+    "image": null,
+    "source": "NVIDIA Newsroom"
+  },
+  {
+    "ts": "2026-12-02T06:25:00+07:00",
+    "flow": "internet",
+    "category": "AI & Công nghệ",
+    "title": "Anthropic ra mắt ứng dụng Claude chính thức cho Apple Watch",
+    "summary": "Dùng giọng nói là chính: mở hoặc tiếp tục chat ngay trên cổ tay; có mặt trên mọi gói kể cả Free, yêu cầu watchOS 26 trở lên.",
+    "content": "Anthropic phát hành ứng dụng Claude native cho Apple Watch, dùng giọng nói là chính: mở phiên trò chuyện mới hoặc tiếp tục đoạn chat cũ ngay trên cổ tay, đổi model, giọng nói, ngôn ngữ và tốc độ nói, phê duyệt thao tác của Claude khi dùng connector.\nCó mặt trên mọi gói kể cả Free, yêu cầu watchOS 26 trở lên và iPhone đã cài Claude mới nhất.\nSau khi đăng nhập, đồng hồ dùng được qua Wi-Fi hoặc cellular mà không cần iPhone bên cạnh.",
+    "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2295579000.jpg?w=1024",
+    "source": "TechCrunch"
+  },
+  {
+    "ts": "2026-12-01T18:22:00+07:00",
+    "flow": "internet",
+    "category": "Bảo mật",
+    "title": "Chiến dịch \"React2Keys\": hơn 50.000 credential bị đánh cắp từ 19.000 máy chủ Next.js qua lỗ hổng React2Shell",
+    "summary": "Khai thác RCE React2Shell (CVE-2025-55182, CVSS 10.0) để đánh cắp hơn 50.000 credential từ hơn 19.000 host thuộc 400+ tổ chức; chỉ vá thôi chưa đủ vì key cấy vẫn còn.",
+    "content": "CloudSEK công bố chiến dịch tự động hoá \"React2Keys\" khai thác lỗ hổng RCE React2Shell (CVE-2025-55182, CVSS 10.0) trên các máy chủ Node.js chưa vá.\nTừ 09–19/11, chiến dịch đã đánh cắp hơn 50.000 credential — gồm AWS, Azure, Google Cloud, API key của Anthropic, OpenAI, Gemini, token GitHub, SSH key — từ hơn 19.000 host thuộc 400+ tổ chức, dùng AI để kiểm tra và xếp hạng giá trị từng credential, đồng thời cấy SSH key để duy trì truy cập.\nKhuyến nghị: vá React/Next.js lên bản sửa, xoay toàn bộ credential trên host bị ảnh hưởng và rà soát SSH authorized_keys — chỉ vá thôi chưa đủ vì key cấy vẫn còn.",
+    "url": "https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation/",
+    "image": null,
+    "source": "SecurityWeek"
+  },
+  {
+    "ts": "2026-12-02T19:00:00+07:00",
+    "flow": "internet",
+    "category": "Bảo mật",
+    "title": "CMS NukeViet (phổ biến tại Việt Nam) vá 3 lỗ hổng nghiêm trọng, trong đó có XSS qua SVG đạt CVSS 9.3",
+    "summary": "Bản 4.6.02 (và 4.5.12) vá XSS qua thực thể DTD trong SVG tải lên (CVE-2026-94567), RCE qua ảnh polyglot và lỗi deserialization ở extension store.",
+    "content": "NukeViet phát hành bản 4.6.02 (và 4.5.12) vá 3 lỗ hổng: CVE-2026-94567 — XSS nghiêm trọng (CVSS 9.3) qua thực thể DTD trong file SVG tải lên; CVE-2026-94597 — RCE qua ảnh polyglot (CVSS 7.5); CVE-2026-61832 — lỗi deserialization ở extension store do tắt kiểm tra TLS (CVSS 7.5).\nCác site còn ở nhánh 4.5.x vẫn dính CVE-2026-61832, vì lỗi này chỉ được sửa từ 4.6.00 trở lên.\nKhuyến nghị nâng cấp lên 4.6.02; trong lúc chờ, tắt guest attachments trên comments và tắt short_open_tag.",
+    "url": "https://rescuephp.com/news/nukeviet-4-6-02-image-upload-rce-svg-dtd-xss-extension-store-unserialize-cves",
+    "image": null,
+    "source": "RescuePHP"
+  },
+  {
+    "ts": "2026-12-02T16:00:00+07:00",
+    "flow": "internet",
+    "category": "Khoa học",
+    "title": "Gaia công bố bản đồ 3D chi tiết nhất về Dải Ngân Hà: gần 2 tỉ ngôi sao, 23 hố đen \"ngủ đông\" mới",
+    "summary": "Gaia Data Release 4 tổng hợp 66 tháng quan sát với hơn 1,5 nghìn tỉ phép đo của 2,8 tỉ thiên thể; phát hiện 23 hố đen ngủ đông mới và vài nghìn ứng viên ngoại hành tinh.",
+    "content": "ESA vừa phát hành Gaia Data Release 4 — đợt dữ liệu chính đầu tiên của sứ mệnh Gaia, tổng hợp 66 tháng quan sát với hơn 1,5 nghìn tỉ phép đo của 2,8 tỉ thiên thể (hơn 400 TB dữ liệu).\nNổi bật nhất: 23 hố đen khối lượng sao đang \"ngủ đông\" mới (trước đây chỉ biết 3), trong đó có hố đen ngủ đông nặng nhất từng biết (37 lần khối lượng Mặt Trời) và hố đen gần Trái Đất nhất (khoảng 650 năm ánh sáng).\nĐợt dữ liệu còn gồm danh sách sơ bộ vài nghìn ứng viên ngoại hành tinh khổng lồ ôn hòa, hàng trăm trong số đó gần như đã chắc chắn — mở ra kỷ nguyên mới cho việc nghiên cứu cấu trúc và lịch sử Dải Ngân Hà.",
+    "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+    "image": "https://media.esa.int/global/public/common/image/2026/11/402784/image-thumb__402784__social_share/gaia-dr4-rgb-cartesian-2000x1000.5eca8c7c.jpg",
+    "source": "ESA"
+  },
+  {
+    "ts": "2026-12-01T20:03:00+07:00",
+    "flow": "internet",
+    "category": "Khoa học",
+    "title": "MIT cải tiến sửa lỗi lượng tử: tỉ lệ lỗi không sửa được giảm hơn 100 lần trong mô phỏng",
+    "summary": "Chuyển thể kỹ thuật giải mã SOGRAND sang sửa lỗi máy tính lượng tử; mới chỉ là kết quả mô phỏng, chưa kiểm chứng trên phần cứng thật.",
+    "content": "Nhóm MIT và Northeastern University đã chuyển thể kỹ thuật giải mã SOGRAND từ truyền thông không dây sang sửa lỗi máy tính lượng tử: thay vì chốt cứng từng qubit đúng/sai, thuật toán xếp hạng các mẫu lỗi theo xác suất và trao đổi thông tin xác suất giữa các khối mã, nhờ đó giải mã các khối qubit lớn hơn cùng lúc, nhanh hơn và tránh được bẫy \"trapping set\" của phương pháp truyền thống.\nTrong mô phỏng với mã Tanner lượng tử, số lỗi không sửa được giảm hơn hai bậc độ lớn so với phương pháp chuẩn; kết hợp thêm bước hậu xử lý thì giảm thêm một bậc nữa.\nHạn chế cần nói rõ: mới chỉ là kết quả mô phỏng, chưa kiểm chứng trên phần cứng lượng tử thật; nhóm dự định chế tạo chip SOGRAND chuyên dụng.",
+    "url": "https://www.eecs.mit.edu/new-study-improves-error-correction-in-quantum-systems/",
+    "image": "https://www.eecs.mit.edu/wp-content/uploads/2026/12/MIT-QuantumCodes-01-press_0.jpg",
+    "source": "MIT News"
+  },
+  {
+    "ts": "2026-12-02T18:00:17+07:00",
+    "flow": "internet",
+    "category": "Video",
+    "title": "XCreepy — ANALOG HORROR: The Cat in the Hat | Đêm Giáng Sinh Kinh Hoàng",
+    "summary": "Video analog horror độc lập mới của XCreepy, đăng lúc 18:00 hôm nay.",
+    "content": "Video analog horror độc lập mới của kênh XCreepy, đăng lúc 18:00 hôm nay 02/12/2026.\nCác kênh haitenpasta, Da Football và Thư Viện Thiên Văn không có video mới trong cửa sổ 48 giờ.",
+    "url": "https://www.youtube.com/watch?v=VQ1GP4mwpI0",
+    "image": "https://i.ytimg.com/vi/VQ1GP4mwpI0/hqdefault.jpg",
+    "source": "XCreepy"
+  },
+  {
     "ts": "2026-12-02T18:58:01+07:00",
     "flow": "facebook",
     "category": "Bảng tin cư dân",
@@ -3221,82 +3298,5 @@
     "url": "https://facebook.com/groups/kosocho/permalink/2910279299381137/",
     "image": null,
     "source": "Kosocho"
-  },
-  {
-    "ts": "2026-11-30T12:12:00+07:00",
-    "flow": "facebook",
-    "category": "Facebook",
-    "title": "Ba học sinh lớp 8 nhặt được ví LV chứa hơn 60 triệu đồng và trả lại người đánh mất",
-    "summary": "Ba học sinh lớp 8 Trường THCS Chương Dương 1 (phân hiệu Lê Lợi) nhặt được một chiếc ví LV trên đường, bên trong có nhiều giấy tờ tùy thân và hơn 60 triệu đồng tiền mặt, rồi nhanh chóng mang đến nhờ cán bộ địa phương xác minh, tìm người đánh mất; chủ ví được xác định ngay trong tối hôm đó. Bài thu hút 611 lượt tương tác, 85 bình luận.",
-    "content": "Ba học sinh lớp 8 Trường THCS Chương Dương 1 (phân hiệu Lê Lợi) tình cờ nhặt được một chiếc ví LV trên đường vào một buổi tối. Bên trong chiếc ví, ngoài nhiều giấy tờ tùy thân quan trọng, còn có số tiền mặt lên tới hơn 60 triệu đồng.\nCả ba em — Nguyễn Quốc Việt, Hà Gia Phong và Lê Văn Tây — đã nhanh chóng mang toàn bộ tài sản đến nhờ cán bộ địa phương xác minh, tìm người đánh mất. Ngay trong tối hôm đó, chủ nhân chiếc ví đã được xác định.\nBài đăng thu hút 611 lượt tương tác và 85 bình luận.",
-    "url": "https://facebook.com/groups/kosocho/permalink/2910246706051063/",
-    "image": null,
-    "source": "Kosocho"
-  },
-  {
-    "ts": "2026-11-30T11:16:27+07:00",
-    "flow": "facebook",
-    "category": "Facebook",
-    "title": "Thyca — app open-source chạy cả một nhóm bot AI ngay trên máy cá nhân",
-    "summary": "Một thành viên J2Team giới thiệu Thyca, app open-source chạy một nhóm bot AI ngay trên máy: bot searcher tự tìm tin, tóm tắt rồi chuyển cho bot khác đăng lên Discord, có avatar 2.5D cho từng bot, chọn model riêng và theo dõi token, chi phí từng lượt. Repo: github.com/Flowerf19/thyca-ai.",
-    "content": "Một thành viên J2Team giới thiệu Thyca, một app open-source chạy cả một nhóm bot AI ngay trên máy cá nhân.\nTrong video demo, tác giả dạy bot searcher một quy trình làm bản tin AI, bot tự lưu vào bộ nhớ. Sau đó chỉ cần nhắn một câu trong nhóm, searcher tự đi tìm tin, tóm tắt rồi chuyển cho bot march7th đăng lên Discord.\nNgoài ra app có avatar 2.5D cho từng bot, cho phép chọn model riêng và xem token, chi phí của từng lượt.\nRepo: https://github.com/Flowerf19/thyca-ai",
-    "url": "https://facebook.com/groups/j2team.community/permalink/3272064763125621/",
-    "image": null,
-    "source": "J2Team Community"
-  },
-  {
-    "ts": "2026-11-30T10:43:52+07:00",
-    "flow": "facebook",
-    "category": "Facebook",
-    "title": "Owlet Lens — công cụ review code bằng AI mã nguồn mở, thay thế GitHub code review",
-    "summary": "Một thành viên J2Team chia sẻ Owlet Lens, công cụ tự làm và mở mã nguồn: bot chạy trên CI runner của repo, đọc diff rồi comment thẳng vào dòng code có vấn đề; hỗ trợ GitHub, GitLab, Bitbucket và Azure DevOps, dùng API key của Claude, OpenAI, Gemini, OpenRouter, DeepSeek, ModelStack. Repo: github.com/openwt-vn/owlet-lens.",
-    "content": "Một thành viên J2Team chia sẻ Owlet Lens, một công cụ review code bằng AI do nhóm tác giả tự làm và mở mã nguồn.\nLý do ra đời: lúc đầu công ty dùng code review của GitHub nhưng chi phí khá cao, nên nhóm tự viết một bản riêng dùng nội bộ rồi quyết định mở mã nguồn.\nCách hoạt động: dev mở PR, bot tự chạy trên CI runner của repo (GitHub Actions hoặc self-hosted), đọc diff rồi comment thẳng vào dòng code có vấn đề. Công cụ chạy được với GitHub, GitLab, Bitbucket và Azure DevOps. Để hoạt động, người dùng cần gắn API key của AI; công cụ hỗ trợ sẵn API key của Claude, OpenAI, Gemini, OpenRouter, DeepSeek, ModelStack.\nRepo: https://github.com/openwt-vn/owlet-lens",
-    "url": "https://facebook.com/groups/j2team.community/permalink/3272039683128129/",
-    "image": null,
-    "source": "J2Team Community"
-  },
-  {
-    "ts": "2026-11-30T12:07:00+07:00",
-    "flow": "internet",
-    "category": "Game",
-    "title": "Phê Game: Đâu là loại zombie đáng sợ & nguy hiểm nhất làng game?",
-    "summary": "Video mới lúc 12:07 hôm nay: Phê Game xếp hạng và phân tích các loại zombie đáng sợ, nguy hiểm nhất trong thế giới game — từ zombie chậm chạp cổ điển đến các biến thể nhanh, mạnh và khó đối phó.",
-    "content": "Phê Game vừa đăng video phân tích 'Đâu Là Loại Zombie ĐÁNG SỢ & NGUY HIỂM Nhất Làng Game?'.\nVideo xếp hạng và phân tích các loại zombie đáng sợ và nguy hiểm nhất trong thế giới game — từ zombie chậm chạp cổ điển đến các biến thể nhanh, mạnh và khó đối phó.\nVới mỗi loại, video lý giải vì sao nó trở thành nỗi ám ảnh của người chơi, theo đúng mạch phân tích/lore quen thuộc của kênh.",
-    "url": "https://www.youtube.com/watch?v=QZyR0KrwIXM",
-    "image": "https://i.ytimg.com/vi/QZyR0KrwIXM/hqdefault.jpg",
-    "source": "Phê Game"
-  },
-  {
-    "ts": "2026-11-30T11:42:00+07:00",
-    "flow": "internet",
-    "category": "Game",
-    "title": "GTA 6 chạy gần 120 FPS ở 4K trên PS5 Pro nhờ mod phá giới hạn 30 FPS",
-    "summary": "Lập trình viên Sword đã cho GTA 6 chạy gần 120 FPS ở 4K trên PS5 Pro đã bẻ khóa, bằng mod gỡ giới hạn 30 FPS kết hợp PSSR 2 và Lossless Scaling — nhưng phải đánh đổi độ trễ điều khiển và chất lượng hình ảnh.",
-    "content": "Lập trình viên Sword đã cho GTA 6 chạy ở gần 120 FPS, độ phân giải 4K trên một máy PS5 Pro đã bẻ khóa, bằng cách kết hợp mod gỡ giới hạn 30 FPS của Rockstar, công nghệ nâng cấp PSSR 2 và tạo khung hình Lossless Scaling (theo GizmoChina, qua vietnam.vn).\nĐánh đổi rõ rệt: độ trễ điều khiển tăng khiến lái xe khó chính xác hơn, chất lượng hình ảnh và một số hiệu ứng bị giảm so với bản gốc — và cách làm này chỉ áp dụng được trên máy đã can thiệp phần mềm.\nRockstar vẫn giữ quan điểm khóa 30 FPS là phù hợp với tầm nhìn của vùng Leonida và không có chế độ hiệu năng cao hơn ở thời điểm ra mắt.",
-    "url": "https://www.vietnam.vn/en/pha-vo-gioi-han-cua-rockstar-gta-6-chay-gan-120-fps-tren-ps5-pro",
-    "image": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/11/30/1796014132146_gta-6-1796010131963994679815.jpeg",
-    "source": "vietnam.vn (dẫn GizmoChina)"
-  },
-  {
-    "ts": "2026-11-30T06:53:00+07:00",
-    "flow": "internet",
-    "category": "Game",
-    "title": "Rò rỉ footage game Star Wars thế giới mở đã bị hủy của EA, mật danh \"Orca\"",
-    "summary": "Đoạn clip khoảng 3 phút được cho là của Project Orca — game Star Wars thế giới mở của EA Vancouver — xuất hiện trên subreddit Gaming Leaks and Rumours. Lưu ý: EA chưa bình luận, tính xác thực của clip chưa được xác nhận.",
-    "content": "Đoạn clip khoảng 3 phút được cho là của Project Orca — game Star Wars thế giới mở của EA Vancouver, xây dựng từ tài sản của dự án Ragtag đã bị hủy (Visceral Games, đạo diễn Amy Hennig) — đã xuất hiện trên subreddit Gaming Leaks and Rumours cuối tuần qua.\nClip cho thấy gameplay hành động góc nhìn thứ ba phong cách Uncharted: nhân vật chính kiểu Han Solo lén lút, đấu súng sau vật che chắn, cận chiến, hất cát làm mù địch và dùng mảnh vỡ làm khiên tạm.\nOrca được cho là đã bị hủy năm 2019 để EA dồn sang dự án nhỏ hơn kịp ra mắt PS5/Xbox Series X|S. Lưu ý: đây là tin rò rỉ được nhiều báo lớn (Polygon, Eurogamer, Kotaku, PC Gamer) đưa tin, không phải thông báo chính thức — EA chưa bình luận và tính xác thực của clip chưa được xác nhận.",
-    "url": "https://www.polygon.com/star-wars-orca-game-canceled-leaked-footage/",
-    "image": null,
-    "source": "Polygon"
-  },
-  {
-    "ts": "2026-11-30T11:29:03+07:00",
-    "flow": "facebook",
-    "category": "Bảng tin cư dân",
-    "title": "Bánh mì pate, chả mỡ chiều nay: chả mỡ 120k/0,5kg, combo 10 bánh mì + pate 105k",
-    "summary": "Một sạp trong chợ khu bán chiều nay, trả hàng từ 16h: chả mỡ 120k/0,5kg, giò Nam Định 85k/0,5kg, combo 10 bánh mì + 1 hộp pate 250g giá 105k, pate 250g 70k, nem chua 85k/hộp, thịt quay 135k/3 lạng, bánh dầy phố cổ 35k/5 cặp.",
-    "content": "Một sạp trong chợ khu bán bánh mì pate và chả mỡ chiều nay, trả hàng từ 16h:\nChả mỡ 120k/0,5kg; giò Nam Định 85k/0,5kg. Combo 10 bánh mì + 1 hộp pate 250g giá 105k; riêng pate 250g 70k, 10 bánh mì chuột 40k.\nNem chua 85k/hộp 20 cái; thịt quay 135k/3 lạng; bánh dầy phố cổ 35k/5 cặp (bánh không).\nThông tin liên hệ nằm trong bài gốc tại group.",
-    "url": "https://facebook.com/groups/1770535389850168/permalink/4801114610125549/",
-    "image": null,
-    "source": "Chợ cư dân"
   }
 ]
