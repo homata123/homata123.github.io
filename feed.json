@@ -1,5 +1,82 @@
 [
   {
+    "ts": "2026-12-03T07:00:00+07:00",
+    "flow": "internet",
+    "category": "AI & Công nghệ",
+    "title": "FrontierCS 2: AI agent viết lại nghiên cứu khoa học giỏi hơn cả tác giả gốc",
+    "summary": "Benchmark mới của Berkeley (BAIR): xóa đóng góp chính khỏi repo của 48 bài báo CS rồi cho agent 5 giờ viết lại, phải tốt hơn code gốc trên mọi chỉ số. Claude Opus 5.5 dẫn đầu với 28/48 bài (58%).",
+    "content": "Nhóm Berkeley (BAIR) ra mắt FrontierCS 2, benchmark 48 nhiệm vụ R&D mở trên 13 lĩnh vực khoa học máy tính — từ ML systems, HPC, cơ sở dữ liệu đến mật mã, bảo mật và robotics. Mỗi nhiệm vụ lấy một bài báo đã công bố cùng code tác giả phát hành, xóa phần code thực hiện đóng góp chính của bài báo, rồi giao cho agent 5 giờ để viết lại — và chỉ tính là đậu khi bản vá cuối vượt code gốc trên mọi metric và mọi workload ẩn.\nClaude Opus 5.5 chạy trong Claude Code dẫn đầu với 28/48 bài (58%), tiếp theo là Gemini 4 Carbon và Gemini 4 Argon (26 bài mỗi model), Claude Sonnet 5.5 (24) và GPT-6 Astra (22). 16/48 bài chưa model nào làm được. Tiêu chuẩn đậu rất gắt: ví dụ một nhiệm vụ nén KV, Claude Opus 5.5 có điểm tổng cao nhất nhưng vẫn trượt vì thua code gốc về độ chính xác ở 2/24 bài báo.\nBài báo là preprint arXiv:2610.29932, chưa qua bình duyệt (peer review).",
+    "url": "https://bair.berkeley.edu/blog/2026/12/02/fcs2/",
+    "image": "https://bair.berkeley.edu/static/blog/fcs2/fcs2-card.png",
+    "source": "Berkeley BAIR"
+  },
+  {
+    "ts": "2026-12-02T23:16:00+07:00",
+    "flow": "internet",
+    "category": "AI & Công nghệ",
+    "title": "OpenAI đưa trợ lý luôn-bật Dots xuống gói Plus 20 USD/tháng, mở toàn cầu",
+    "summary": "Dots — trợ lý AI chủ động làm việc nền giữa các cuộc trò chuyện — ra mắt tháng 9 chỉ cho gói Pro 100 USD/tháng, nay mở cho Plus toàn cầu, kể cả EEA, Anh và Thụy Sĩ.",
+    "content": "OpenAI mở rộng Dots, trợ lý AI luôn-bật ra mắt tháng 9, xuống gói ChatGPT Plus 20 USD/tháng trên toàn cầu — trước đây Dots chỉ có trên gói Pro 100 USD/tháng. Dots nay có trên Plus, Pro, Business Standard và Business Premium, kể cả khu vực Kinh tế châu Âu (EEA), Anh và Thụy Sĩ; Enterprise được bật mặc định, dùng thử miễn phí đến 13/1/2027, tính phí từ 14/1.\nDot hoạt động bằng máy tính đám mây riêng và các app đã kết nối: theo dõi hóa đơn định kỳ, báo giá giảm và xin hoàn tiền khi được duyệt, hay canh căn hộ đúng ngân sách. Người dùng tương tác với Dot qua ChatGPT, Slack, Apple CarPlay, hoặc nhắn tin qua iMessage/RCS (giới hạn Pro tại Mỹ, Canada, Mexico).\nSắp tới mỗi Dot sẽ có địa chỉ email riêng để nhận thư và tham gia họp; ChatGPT Wallet đã mở cho người dùng Plus/Pro tại Mỹ. Cùng đợt, app ChatGPT mobile thiết kế lại cũng đang triển khai rộng cho Plus, Pro và Business.",
+    "url": "https://www.neowin.net/news/openai-brings-its-always-on-dots-ai-agents-to-millions-of-chatgpt-plus-users/",
+    "image": null,
+    "source": "Neowin"
+  },
+  {
+    "ts": "2026-12-03T07:00:00+07:00",
+    "flow": "internet",
+    "category": "AI & Công nghệ",
+    "title": "AI dự đoán nguy cơ đau tim trước 10 năm được NHS Anh phê duyệt dùng rộng rãi",
+    "summary": "NICE khuyến nghị CaRi-Heart (Đại học Oxford) cho mọi bệnh nhân chụp CT tim sau đau ngực: soi viêm mạch vành ẩn trong mỡ quanh động mạch để chấm điểm nguy cơ 10 năm.",
+    "content": "Hướng dẫn của Viện Quốc gia về Sức khỏe và Chăm sóc Lâm sàng Anh (NICE), công bố ngày 2/12, khuyến nghị CaRi-Heart — công cụ AI của Đại học Oxford — cho mọi bệnh nhân chụp CT tim sau khi đau ngực. CaRi-Heart phân tích mỡ quanh động mạch vành trên ảnh CT thường để phát hiện viêm mạch vành ẩn, dấu hiệu cảnh báo sớm mà mắt thường không thấy, rồi chấm điểm nguy cơ cá nhân trong 10 năm (chỉ số FAI-Score).\nMô hình của Oxford ước tính cứ 5.000 lượt quét sẽ tránh được 129 ca tử vong tim mạch, 96 cơn đau tim, 22 ca đột quỵ và 68 ca suy tim. Trong thí điểm của NHS England với hơn 1.600 người, khoảng một nửa được kê statin lần đầu hoặc tăng liều sau khi CaRi-Heart phân loại lại nguy cơ.\nCông nghệ do Caristo Diagnostics — spin-out của Đại học Oxford — thương mại hóa, đã được FDA Mỹ cấp phép và có mặt thương mại tại Anh, châu Âu và Australia.",
+    "url": "https://oxfordbrc.nihr.ac.uk/groundbreaking-ai-technology-that-predicts-heart-attack-risk-approved-for-nhs-use/",
+    "image": "https://oxfordbrc.nihr.ac.uk/wp-content/uploads/2026/12/Charalambos-Antonaides-next-to-a-CT-scanner-credit-British-Heart-Foundation-scaled.jpg",
+    "source": "NIHR Oxford BRC"
+  },
+  {
+    "ts": "2026-12-03T07:00:00+07:00",
+    "flow": "internet",
+    "category": "AI & Công nghệ",
+    "title": "AI làm \"độc giả thứ hai\" phát hiện nốt phổi mà bác sĩ bỏ sót — thử nghiệm ngẫu nhiên gần 50.000 bệnh nhân",
+    "summary": "Kết quả giữa kỳ thử nghiệm ngẫu nhiên có đối chứng tại RSNA 2026: thuật toán AI qXR-LN tìm thêm 370 ca dương tính chưa được báo cáo, trong đó có 1 ung thư phổi giai đoạn I.",
+    "content": "Kết quả giữa kỳ của một thử nghiệm lâm sàng ngẫu nhiên có đối chứng (NCT06597968), trình bày tại hội nghị thường niên của Hội X-quang Bắc Mỹ (RSNA) ngày 1/12, cho thấy tích hợp thuật toán AI phát hiện nốt phổi qXR-LN vào quy trình chụp X-quang ngực thường quy đã tìm thêm các nốt phổi mà bác sĩ chẩn đoán hình ảnh ban đầu bỏ sót.\nThử nghiệm random hóa 49.521 bệnh nhân (24.751 nhóm có AI hỗ trợ, 24.770 nhóm đọc chuẩn) tại hệ thống y tế đa trung tâm ở Ohio, Mỹ. Ở nhóm có AI, thuật toán phát hiện 370 ca có dấu hiệu dương tính chưa được bác sĩ báo cáo; 354 ca đủ tiêu chí, chuyên gia xác nhận có nốt phổi thật ở 121 ca (34%), trong đó 41 ca cần can thiệp lâm sàng thêm — gồm 1 ca ung thư phổi giai đoạn I trước đó không được phát hiện.\nNhóm nghiên cứu cho biết việc dùng AI như độc giả thứ hai giúp phát hiện sớm ung thư phổi mà không làm gián đoạn quy trình làm việc.",
+    "url": "https://firstwordpharma.com/story/8510954",
+    "image": null,
+    "source": "FirstWord Pharma"
+  },
+  {
+    "ts": "2026-12-03T02:28:00+07:00",
+    "flow": "internet",
+    "category": "Bảo mật",
+    "title": "Foxconn xác nhận bị xâm nhập, nhóm WhiteArmor đòi 15 triệu USD tiền chuộc",
+    "summary": "Foxconn xác nhận máy chủ bị xâm nhập sau khi nhóm tống tiền WhiteArmor tuyên bố lấy 55 GB dữ liệu và đòi 15 triệu USD bằng Bitcoin, dọa công khai ngày 19/12.",
+    "content": "Foxconn (Hon Hai Precision Industry) — nhà sản xuất hợp đồng lớn nhất thế giới, lắp ráp thiết bị cho Apple và sản xuất máy chủ AI — xác nhận máy chủ đã bị xâm nhập, sau khi nhóm tống tiền WhiteArmor đăng tải thông tin trên trang rò rỉ của chúng. Foxconn cho biết không phát hiện mã hóa độc hại trên hệ thống, dịch vụ IT vẫn hoạt động bình thường, máy chủ bị xâm nhập đã được khóa và các lỗ hổng liên quan đã được vá; hãng không ghi nhận tác động đáng kể về tài chính hay hoạt động.\nWhiteArmor tuyên bố đã lấy 55 GB dữ liệu gồm 30.120 file — hồ sơ tuyển dụng và nhân sự chứa số CMND Trung Quốc, số điện thoại, địa chỉ nhà; thông tin nhà cung cấp, hồ sơ ra vào nhà máy và dữ liệu đấu thầu — và đòi 15 triệu USD bằng Bitcoin, dọa công khai dữ liệu ngày 19/12. Lưu ý: khối lượng và loại dữ liệu bị lấy là tuyên bố của nhóm tấn công, chưa được Foxconn xác thực; một số nguồn khác dẫn con số 12 GB.\nĐây là vụ tống tiền dữ liệu (data extortion) chứ không phải mã hóa ransomware truyền thống — kẻ tấn công không khóa hệ thống mà đe dọa công khai dữ liệu đã lấy.",
+    "url": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
+    "image": "https://www.bleepstatic.com/content/hl-images/2026/05/13/Foxconn-headpic.jpg",
+    "source": "BleepingComputer"
+  },
+  {
+    "ts": "2026-12-03T07:00:00+07:00",
+    "flow": "internet",
+    "category": "Game",
+    "title": "Marvel's Iron Man của EA Motive tung trailer hé lộ đầy đủ tối nay",
+    "summary": "Game Iron Man của EA Motive cuối cùng cũng có trailer chính thức đầu tiên: phát sóng hôm nay 3/12 lúc 23h giờ Việt Nam; game xác nhận trên PS5, Xbox Series X|S và PC.",
+    "content": "Sau khi công bố từ tháng 9/2022 và rò rỉ gameplay mùa hè 2026, game Iron Man của EA Motive cuối cùng cũng có trailer chính thức đầu tiên. Trailer đầy đủ phát sóng hôm nay 3/12 lúc 8h sáng giờ PT (23h tối nay giờ Việt Nam); tài khoản chính thức của game đăng teaser ngắn cho thấy Tony Stark mặc giáp.\nGame xác nhận phát hành trên PlayStation 5, Xbox Series X|S và PC, chạy Unreal Engine 5, thể loại chơi đơn do EA Motive phát triển (studio từng làm Dead Space remake và Star Wars: Squadrons) phối hợp Marvel Games. Chưa có ngày ra mắt.\nTeaser cũng hé lộ nhân vật Pepper Potts và James Rhodes sẽ xuất hiện, theo các hình ảnh rò rỉ trước đó.",
+    "url": "https://gameinformer.com/2026/12/02/reveal-trailer-for-motives-iron-man-game-debuts-tomorrow",
+    "image": "https://static.gameinformer.com/sites/default/files/styles/og_image/public/2026/12/02/b4d04cd6/marvels-iron-man-motive-screenshot.jpg.webp",
+    "source": "Game Informer"
+  },
+  {
+    "ts": "2026-12-02T18:33:00+07:00",
+    "flow": "internet",
+    "category": "Game",
+    "title": "Video mới — Game Cực Hay: \"Bạn PHẢI CHƠI Tựa Game Này (Nếu Thích Paper, Please)\"",
+    "summary": "Video mới đăng tối 2/12 của Game Cực Hay giới thiệu một tựa game theo phong cách Paper, Please — dòng game mô phỏng giấy tờ, quyết định đạo đức từng ca.",
+    "content": "Game Cực Hay đăng video mới tối 2/12 giới thiệu một tựa game mà kênh cho rằng người chơi nhất định phải thử nếu yêu thích Paper, Please — dòng game mô phỏng công việc giấy tờ với những quyết định đạo đức nặng nề trong từng ca xử lý.\nVideo thuộc mạch nội dung giới thiệu game đáng chơi của kênh, không phải bản tin tổng hợp.",
+    "url": "https://www.youtube.com/watch?v=poMpxcAMUGE",
+    "image": "https://i.ytimg.com/vi/poMpxcAMUGE/hqdefault.jpg",
+    "source": "Game Cực Hay"
+  },
+  {
     "ts": "2026-12-02T21:57:45+07:00",
     "flow": "facebook",
     "category": "Bảng tin cư dân",
@@ -3221,82 +3298,5 @@
     "url": "https://facebook.com/groups/1770535389850168/permalink/4801646766739000/",
     "image": null,
     "source": "Chợ cư dân"
-  },
-  {
-    "ts": "2026-11-30T19:54:21+07:00",
-    "flow": "facebook",
-    "category": "Bảng tin cư dân",
-    "title": "Khoai mật gom đơn: 85.000đ/3kg",
-    "summary": "Một sạp trong chợ khu gom đơn khoai mật: 85.000đ/3kg, giảm 5.000đ khi mua từ 6kg và giảm 10.000đ khi mua từ 10kg. Khoai tuyển củ vừa vặn, nướng nồi chiên không dầu, nướng than hay hấp đều ngon, ngọt mật tự nhiên. Thông tin liên hệ nằm trong bài gốc tại group.",
-    "content": "Một sạp trong chợ khu gom đơn khoai mật, hàng mới về.\n\nGiá bán: 85.000đ/3kg; ưu đãi giảm 5.000đ khi mua từ 6kg, giảm 10.000đ khi mua từ 10kg.\n\nKhoai mật tuyển củ vừa vặn, dáng dài đẹp. Nướng nồi chiên không dầu, nướng than hay hấp đều ngon, ngọt mật tự nhiên không gắt.\n\nThông tin liên hệ nằm trong bài gốc tại group.",
-    "url": "https://facebook.com/groups/1770535389850168/permalink/4801641913406152/",
-    "image": null,
-    "source": "Chợ cư dân"
-  },
-  {
-    "ts": "2026-11-30T19:48:15+07:00",
-    "flow": "facebook",
-    "category": "Bảng tin cư dân",
-    "title": "Ruốc heo, giò xào mẹ làm: giò xào 120.000đ/0,5kg",
-    "summary": "Một sạp trong chợ khu bán đồ quê mẹ làm thủ công từng mẻ: giò xào 120.000đ/0,5kg (230.000đ/1kg), ruốc heo 140.000đ/3 lạng (235.000đ/5 lạng). Ăn muộn trong tối nay hoặc ăn mai đều đặt được. Thông tin liên hệ nằm trong bài gốc tại group.",
-    "content": "Một sạp trong chợ khu bán đồ quê mẹ làm thủ công từng mẻ, nguyên liệu ngon, sạch, nêm nếm vừa phải.\n\n- Giò xào: giòn giòn, thơm béo, đậm đà vị tiêu và mộc nhĩ — 120.000đ/0,5kg, 230.000đ/1kg\n- Ruốc heo: rang kỹ thơm bùi, sợi ruốc tơi mềm, ăn cùng cơm nóng, xôi hay cháo đều ngon — 140.000đ/3 lạng, 235.000đ/5 lạng\n\nSạp lên hơi muộn nên ai ăn muộn trong tối nay hoặc ăn mai đều đặt được.\n\nThông tin liên hệ nằm trong bài gốc tại group.",
-    "url": "https://facebook.com/groups/1770535389850168/permalink/4801636410073369/",
-    "image": null,
-    "source": "Chợ cư dân"
-  },
-  {
-    "ts": "2026-11-30T19:46:33+07:00",
-    "flow": "facebook",
-    "category": "Bảng tin cư dân",
-    "title": "Dừa xiêm Bến Tre mua 10 tặng 1: từ 110.000đ/10 quả",
-    "summary": "Một sạp trong chợ khu bán dừa xiêm Bến Tre, mua 10 quả tặng thêm 1 quả: dừa nhỡ 110.000đ/10 quả, dừa to 140.000đ/10 quả, dừa đại 170.000đ/10 quả; sọ dừa 140.000–170.000đ/10 sọ. Ngoài ra có nước dừa đóng chai 55.000đ/chai 1 lít, cùi dừa non 30.000đ/kg. Miễn ship. Thông tin liên hệ nằm trong bài gốc tại group.",
-    "content": "Một sạp trong chợ khu bán dừa xiêm Bến Tre, mua 10 quả tặng thêm 1 quả (10 quả = 11 quả).\n\n- Dừa nhỡ: 110.000đ/10 quả\n- Dừa to: 140.000đ/10 quả\n- Dừa đại: 170.000đ/10 quả\n- Sọ dừa: 140.000đ/10 sọ (size 350–450g), 170.000đ/10 sọ (size 450–600g); sọ bóc từ dừa xiêm xanh, khách đặt mới bóc, bảo quản tủ mát được 10–15 ngày, không chất bảo quản\n\nNgoài ra: nước dừa đóng chai 55.000đ/chai 1 lít, cùi dừa non 30.000đ/1kg. Có hỗ trợ chặt đầu đuôi. Miễn ship.\n\nThông tin liên hệ nằm trong bài gốc tại group.",
-    "url": "https://facebook.com/groups/1770535389850168/permalink/4801634516740225/",
-    "image": null,
-    "source": "Chợ cư dân"
-  },
-  {
-    "ts": "2026-11-30T19:45:30+07:00",
-    "flow": "facebook",
-    "category": "Bảng tin cư dân",
-    "title": "Thực đơn sáng mai: bánh mỳ, xôi, bánh cuốn, bánh chưng",
-    "summary": "Một sạp trong chợ khu đăng thực đơn sáng mai (thứ Ba), ship sớm trước 6h, ship từ 2 cái hoặc kèm đồ khác: bánh mỳ bơ sốt mật ong mini 37.000đ/10 cái kèm sốt chấm, xôi cốm dừa 30.000đ/đĩa, xôi Phú Thượng 25.000đ/2 gói, bánh cuốn nóng 58.000đ/kg, bánh chưng dẻo 40.000đ/cái, bánh giò nóng 13.000đ/cái và nhiều món khác. Thông tin liên hệ nằm trong bài gốc tại group.",
-    "content": "Một sạp trong chợ khu đăng thực đơn sáng mai (thứ Ba), ship sớm trước 6h, ship từ 2 cái hoặc kèm đồ khác.\n\n- Set bánh mỳ bơ sốt mật ong mini kèm 1 hộp sốt chấm: 37.000đ/10 cái (sốt chấm thêm 7.000đ/hộp); bánh mỳ sốt bơ mật ong mini 5 cái kèm hộp sốt: 25.000đ\n- Bánh mỳ kẹp hamburger (thịt nướng, nước sốt thịt, xúc xích, rau): 35.000đ/2 cái; bánh mỳ bơ, bánh mỳ sốt ruốc, bánh mỳ donut socola: 25.000–30.000đ/2 cái; bánh mỳ chuột đặc ruột: 18.000đ/5 cái\n- Xôi cốm dừa: 30.000đ/đĩa; xôi Phú Thượng gói lá chuối (xôi xéo, xôi lạc, xôi ngô): 25.000đ/2 gói; xôi gấc, xôi cốm dừa: 30.000đ/2 gói; xôi chè kèm xôi vò, xôi nếp cẩm: 14.000đ/hộp\n- Bánh cuốn nóng nhân thịt mộc nhĩ kèm nước chấm hành phi: 58.000đ/1kg, 30.000đ/0,5kg; bánh cuốn trắng, bánh cuốn lá: 43.000đ/1kg, 22.000đ/0,5kg\n- Bánh chưng nhỏ: 30.000đ/2 cái; bánh chưng dẻo (1kg): 40.000đ/cái; bánh giò nóng: 13.000đ/cái; bánh giầy kẹp giò: 25.000đ/2 cặp; bánh rán đường, bánh rán vừng: 24.000đ/hộp 6 cái; bánh da lợn: 17.000đ/hộp; bánh trôi: 22.000đ/2 hộp\n- Giò lụa: 35.000đ/2 lạng; chả thịt: 15.000đ/1 lạng; chả quế: 17.000đ/1 lạng; sữa đặc: 6.000đ/hộp; bánh đúc lạc: 35.000đ/1kg; ngô bung cùng đỗ đen: 25.000đ/2 hộp\n\nThông tin liên hệ nằm trong bài gốc tại group.",
-    "url": "https://facebook.com/groups/1770535389850168/permalink/4801633256740351/",
-    "image": null,
-    "source": "Chợ cư dân"
-  },
-  {
-    "ts": "2026-11-30T08:37:00+07:00",
-    "flow": "internet",
-    "category": "AI & Công nghệ",
-    "title": "KT ra mắt mô hình AI Mi:dm K 3.0 Pro 120 tỷ tham số, chạy trên một GPU Nvidia B200",
-    "summary": "Nhà mạng Hàn Quốc KT công bố mô hình suy luận Mi:dm K 3.0 Pro: 120 tỷ tham số nhưng chỉ kích hoạt ~12 tỷ khi suy luận, tiết kiệm tới 80% tài nguyên tính toán theo KT. Điểm số do KT tự công bố, chưa có kiểm chứng độc lập.",
-    "content": "Nhà mạng Hàn Quốc KT công bố mô hình Mi:dm K 3.0 Pro (còn viết M:um K 3.0 Pro) với 120 tỷ tham số nhưng chỉ kích hoạt khoảng 12 tỷ tham số khi suy luận, nhờ đó chạy được trên một GPU Nvidia B200 duy nhất và KT khẳng định tiết kiệm tới 80% tài nguyên tính toán.\nMô hình tập trung vào suy luận nâng cao, dùng công cụ và tự động hóa tác vụ nhiều bước cho doanh nghiệp; trên bảng đánh giá AAII v5, KT cho biết mô hình vượt các model tương đương của Nvidia ở ba mảng (tri thức/suy luận khó, code và dùng công cụ, tự động hóa đa bước) và ngang DeepSeek 4.1 Flash ở toán/khoa học.\nLưu ý: điểm số là do KT tự công bố, chưa có kiểm chứng độc lập; một số nguồn độc lập ghi nhận điểm Artificial Analysis Intelligence Index chỉ khoảng 11, thấp hơn nhiều so với mức trung bình 30. Bản preview đã có trên Token Factory và OpenRouter; báo cáo kỹ thuật và bản đầy đủ dự kiến trước cuối năm.",
-    "url": "https://view.asiae.co.kr/en/article/2026113010371311025",
-    "image": "https://cphoto.asiae.co.kr/listimglink/1/2026113010335728257_1796002436.jpg",
-    "source": "The Asia Business Daily"
-  },
-  {
-    "ts": "2026-11-30T19:00:00+07:00",
-    "flow": "internet",
-    "category": "AI & Công nghệ",
-    "title": "Hôm nay 30/11: OpenAI tắt Agent Builder, Anthropic gỡ Claude Sonnet 4.5 khỏi API, Google gỡ 5 model khỏi Antigravity",
-    "summary": "Ba hãng lớn cùng thực thi lịch ngừng hỗ trợ đã báo trước vào đúng hôm nay 30/11. Model ID ghim cứng trong config sẽ lỗi ngay từ hôm nay nếu chưa migrate.",
-    "content": "Ba hãng lớn cùng thực thi các lịch ngừng hỗ trợ đã báo trước vào đúng hôm nay 30/11.\nOpenAI tắt Agent Builder (canvas kéo-thả xây agent, ra mắt 10/2025, chỉ tồn tại khoảng 14 tháng), endpoint /v1/prompts cùng prompt object tái sử dụng, và chuyển Evals sang chế độ chỉ đọc — hướng thay thế là Agents SDK hoặc ChatGPT Workspace Agents.\nAnthropic gỡ Claude Sonnet 4.5 khỏi Claude API: từ hôm nay mọi request tới model này đều lỗi (404), bản thay thế là Claude Sonnet 5.5; cùng model này vẫn sống trên Amazon Bedrock tới 8/4/2027.\nGoogle gỡ 5 model khỏi Antigravity — Gemini 4 Argon, Gemini 3.8 Flash, GPT-OSS-120b, Claude Sonnet 4.6 và Claude Opus 4.6 — khiến người dùng miễn phí chỉ còn Gemini 4 Hydrogen; Claude Sonnet 5.5/Opus 5.5 vẫn có trên gói Google AI Pro/Ultra/Enterprise trả phí.",
-    "url": "https://enjoy.dev/blog/ai-models-shutting-down-november-2026/",
-    "image": null,
-    "source": "Enjoy Agentic Industries"
-  },
-  {
-    "ts": "2026-11-30T19:00:00+07:00",
-    "flow": "internet",
-    "category": "Bảo mật",
-    "title": "Lỗ hổng nghiêm trọng trên RubyGems.org: bất kỳ tài khoản nào có API key push cũng có thể chạy mã trên registry (CVSS 9.0)",
-    "summary": "RubyGems.org đã vá lỗ hổng nghiêm trọng trong khâu xử lý metadata khi upload gem: thẻ YAML !ruby/regexp lọt qua kiểm tra schema rồi được biên dịch thành biểu thức chính quy thật, trước cả bước kiểm tra quyền sở hữu tên gem.",
-    "content": "RubyGems.org — registry trung tâm của cộng đồng Ruby với ~199.000 gem và hơn 278 tỷ lượt tải — đã vá một lỗ hổng nghiêm trọng trong khâu xử lý metadata khi upload gem. Bộ kiểm tra schema bỏ qua thẻ YAML !ruby/regexp, nên một trường metadata mang thẻ này qua được kiểm tra dưới dạng văn bản thường, sau đó thư viện YAML Psych của Ruby biến nó thành một biểu thức chính quy thật và biên dịch mẫu do kẻ tấn công cung cấp.\nToàn bộ quá trình này chạy trước bước kiểm tra quyền sở hữu tên gem, nên kẻ tấn công chỉ cần một API key có quyền push, không cần sở hữu gem nào. Trong thử nghiệm nội bộ trên Ruby 4.0.9, đội ngũ đã nối lỗ hổng này với một lỗi hỏng bộ nhớ trong trình biên dịch regexp của Ruby và đạt được thực thi mã từ xa với quyền của worker upload.\nKhông có bằng chứng trực tiếp về khai thác trên hệ thống thật (đã rà soát 29.100 gem đăng từ 5/10–4/11), nhưng log lưu không đủ lâu nên không loại trừ hoàn toàn các lần thử trước đó. Người dùng gem trên dịch vụ hosted không cần làm gì; ai tự vận hành bản RubyGems.org riêng phải cập nhật commit chứa bản vá, đồng thời nâng Ruby lên 4.0.10 / 3.4.13 / 3.3.14 để vá 7 lỗi runtime liên quan.",
-    "url": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj4kOAlrNdJPeiYZ8iWNwxba58TktUoF3Ei1ERYUi2vmGcBHdmyaB2FsRHJ0hTkr6DB4ZbMrqK02q-SVbKjpLfunNog-q9O-AXRBuhbOIa4u3p4BXA_9pQt4qZYA9hgc3nxHip1HUIKXaWq7yF7p-6sQ6jYxjYs67wS_CqiGYt4cTP8lr-ZvzFfV5WaMTk/s1600/rubygems.jpg",
-    "source": "The Hacker News"
   }
 ]
