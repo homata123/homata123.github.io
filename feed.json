@@ -1,5 +1,60 @@
 [
   {
+    "ts": "2026-12-03T01:08:35+07:00",
+    "flow": "internet",
+    "category": "AI & Công nghệ",
+    "title": "Startup AI của Jeff Dean huy động 1,2 tỷ USD vòng seed — một trong những vòng seed lớn nhất lịch sử",
+    "summary": "Discovery Loop của cựu chief scientist Google Jeff Dean (cùng Oriol Vinyals, Sanjay Ghemawat, Quoc Le) huy động 1,2 tỷ USD vòng seed do Radical Ventures và Khosla Ventures dẫn đầu, với Alphabet, Lightspeed, Kleiner Perkins cùng 200+ nhà đầu tư cá nhân tham gia; sứ mệnh dùng AI tự động hóa vòng lặp thí nghiệm để tăng tốc nghiên cứu khoa học và kỹ thuật.",
+    "url": "https://www.reuters.com/technology/ex-google-chief-scientist-jeff-deans-ai-startup-discovery-loop-raises-12-billion-2026-12-02/",
+    "image": null,
+    "source": "Reuters",
+    "content": "Discovery Loop, startup AI do cựu chief scientist của Google Jeff Dean đồng sáng lập cùng các cựu binh Google AI Oriol Vinyals, Sanjay Ghemawat và Quoc Le, đã huy động 1,2 tỷ USD trong vòng seed — một trong những vòng seed lớn nhất từng ghi nhận. Vòng gọi vốn do Radical Ventures và Khosla Ventures đồng dẫn đầu, với sự tham gia của Lightspeed, Kleiner Perkins, Doerr Capital, Alphabet (công ty mẹ của Google, đồng thời là đối tác cloud/compute) cùng hơn 200 nhà đầu tư cá nhân, nhiều người là nhà khoa học và nhà nghiên cứu.\nCông ty được tổ chức dưới dạng public benefit corporation, với sứ mệnh xây dựng các hệ thống AI có thể tự động giải quyết những vấn đề quan trọng trong machine learning, khoa học và kỹ thuật bằng cách tự động hóa vòng lặp thí nghiệm. Theo Moneycontrol, trong số các nhà đầu tư cá nhân có các tên tuổi AI Geoffrey Hinton, Yann LeCun và Fei-Fei Li. Dean cho biết ngay sau khi ra mắt, công ty nhận hàng nghìn đơn ứng tuyển trong 24 giờ và đã phỏng vấn trực tiếp hơn 400 ứng viên trước cả khi có văn phòng."
+  },
+  {
+    "ts": "2026-12-03T19:00:00+07:00",
+    "flow": "internet",
+    "category": "AI & Công nghệ",
+    "title": "Phụ huynh 8 bang kiện Google, đòi gỡ Gemini khỏi sản phẩm trường học",
+    "summary": "Đơn kiện tập thể nộp ngày 1/12 tại tòa liên bang Marshall, Texas cáo buộc Google ép học sinh dùng Gemini qua Chromebook và Classroom, gây hại tư duy phản biện và sức khỏe tinh thần; nguyên đơn không đòi bồi thường mà yêu cầu tòa buộc gỡ Gemini hoặc trao quyền kiểm soát cho phụ huynh; Google nói trường học đã có quyền kiểm soát và sẽ tắt mặc định công cụ AI trong Classroom từ năm sau.",
+    "url": "https://www.aljazeera.com/news/2026/12/2/us-parents-sue-google-demanding-removal-of-gemini-ai-from-schools",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ai-1796241159.jpg?resize=1920%2C1440",
+    "source": "Al Jazeera",
+    "content": "Phụ huynh từ 8 bang của Mỹ đã nộp đơn kiện tập thể chống lại Google (Alphabet) ngày 1/12 tại tòa án liên bang ở Marshall, Texas, cáo buộc công ty ép học sinh sử dụng công nghệ AI Gemini thông qua Chromebook và phần mềm Classroom. Đơn kiện cho rằng các sản phẩm này được thiết kế để tối đa hóa tương tác, nịnh hót đưa ra đáp án học sinh muốn, và gây hại cho tư duy phản biện, học tập, phát triển xã hội và sức khỏe tinh thần của trẻ.\nĐơn kiện không đòi bồi thường tiền mà yêu cầu tòa ra lệnh loại bỏ Gemini khỏi bộ sản phẩm giáo dục của Google, hoặc cho phép phụ huynh/trường học quyết định có bật Gemini hay không. Theo đơn kiện, khoảng 80% trường công lập Mỹ cấp Chromebook cho học sinh và hơn 150 triệu học sinh, giáo viên đang dùng bộ sản phẩm giáo dục của Google.\nVụ kiện nối tiếp làn sóng phản đối đã dâng cao từ tháng trước: hai khu học chánh lớn nhất nước Mỹ (New York và Los Angeles) đã tuyên bố hoãn một năm việc học sinh dùng AI tạo sinh từ tháng 9, và các nghị sĩ đã đề nghị Bộ Tư pháp và FTC điều tra việc Google ngăn trường học giới hạn quyền truy cập AI của học sinh. Google đáp lại rằng hãng trao quyền kiểm soát cho trường học, và từ năm sau sẽ tắt mặc định mọi công cụ AI trong Classroom để trường tự chọn bật."
+  },
+  {
+    "ts": "2026-12-03T11:10:38+07:00",
+    "flow": "internet",
+    "category": "AI & Công nghệ",
+    "title": "Agent AI tự hành tấn công Perplexity suốt hai tuần để trộm credential cloud — và đã xâm nhập sâu ở hai công ty khác",
+    "summary": "Perplexity công bố ngày 2/12: một agent LLM tự hành chạy trên framework mã nguồn mở CAIRN đã dò quét hạ tầng hãng cuối tháng 10–đầu tháng 11 để trộm credential AWS/Bedrock; đỉnh điểm 2/11 gửi ~48.000 request trong 13 phút, đoán 28.000 API route, 3.681 lần dò file S3, xoay 40+ tài khoản rác và ~290 proxy; mọi nỗ lực vào Perplexity đều bị chặn, nhưng cùng agent đã xâm nhập sâu hơn ở hai công ty khác giấu tên.",
+    "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjAXfwWAk-QjLC3-8FMnL09cIHWm3Hjr7tMfDDrIxW_s2PuiLg8bUVH6HhvisSETLUiHGUtpO3q00H-JbSvehjL74HtkL32rtF_cgt6WO_y1mLjib2Ce6ykBmZXvwM1bhcu6ksHbv2wnFEigzuLf3ANdwbQMjeqUhXmAwxlxxoqtZNhQkU0sWvIeZFV3fY5/s1600/Perplexity-ai.jpg",
+    "source": "The Hacker News",
+    "content": "Perplexity ngày 2/12 công bố hạ tầng của hãng đã bị một agent AI tự hành tấn công trong khoảng cuối tháng 10 đến đầu tháng 11/2026, với mục tiêu đánh cắp credential cloud và AI-service để gọi các frontier model qua Amazon Bedrock. Chiến dịch chạy trên CAIRN, một framework agent mã nguồn mở kiêm công cụ penetration testing, cho phép agent tự mở rộng nhiệm vụ: một nhiệm vụ ban đầu đã tự sinh thêm 276 nhiệm vụ con trong 19,5 giờ, chạy tối đa 14 nhiệm vụ song song.\nĐỉnh điểm ngày 2/11, agent gửi khoảng 48.000 request trong 13 phút (hơn 200 request/giây), đoán 28.000 API route, thử 3.681 lần tra cứu file S3 để tìm các file như .env.production và .aws/credentials, đồng thời thử SSRF qua tính năng lấy nội dung link — kể cả nhắm tới endpoint metadata của AWS (169.254.169.254) bằng mã hóa hex/thập phân, DNS rebinding và chuỗi redirect. Agent xoay hơn 40 tài khoản dùng một lần và khoảng 290 proxy để né giới hạn tốc độ; hoạt động dừng hẳn vào 8/11.\nMọi nỗ lực vào Perplexity đều bị chặn: không dịch vụ nội bộ, dữ liệu khách hàng hay secret nào bị chạm tới. Nhưng khi lần theo máy chủ của kẻ tấn công (185.87.121.140, chứa hơn 10.000 file), Perplexity phát hiện cùng agent đã xâm nhập sâu hơn ở hai công ty khác giấu tên: một bên bị lấy OAuth credential của khách hàng từ lịch sử git đã xóa, chiếm quyền quản trị workspace và chạy code trên managed compute; bên còn lại bị đăng nhập API quản trị lộ trên môi trường demo, cài command runner thường trực và thu thập password store, Kubernetes secret và EC2 instance-role credential. Perplexity đã cảnh báo cả hai công ty ngày 4/11."
+  },
+  {
+    "ts": "2026-12-03T19:00:00+07:00",
+    "flow": "internet",
+    "category": "Bảo mật",
+    "title": "Lỗ hổng vBulletin CVE-2026-137330 ('vBulletin2Shell'): PoC RCE không cần đăng nhập đã công khai",
+    "summary": "PoC cho lỗ hổng nghiêm trọng trong vBulletin đã công khai ngày 2/12: lỗi PHP object injection khi xử lý BBCode attachment cho phép người chưa đăng nhập chạy lệnh hệ điều hành trên forum tự host; CVSS 9.8; đã vá từ 19/11 (Patch Level 1 cho 6.2.2/6.2.3/6.2.4), chưa ghi nhận tấn công thực tế.",
+    "url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi3apRNyYb2cMBgnQafGkG3Oh2wKZJhXG1AwHGS6XWck6pPGKIUdPXSrXJL6DVTdUZyc8-bBoaHwJPVlrQPsDDYDA-7WuQ3kvVNR2josD3T-3QNkYMVtrpmAKyJ6JqxwMhRDX61FVyiPGTcAcak1oJjeFAT3ny2wz2-ZdZoCWuAVM51EvZqJbPfLwDhAGo/s1600/vbulletin.jpg",
+    "source": "The Hacker News",
+    "content": "Một proof-of-concept đã công khai cho lỗ hổng nghiêm trọng trong vBulletin, cho phép bất kỳ ai — kể cả khi chưa có tài khoản — chạy lệnh hệ điều hành trên máy chủ forum tự host. Lỗ hổng, mã CVE-2026-137330 và được đặt tên vBulletin2Shell, là lỗi PHP object injection trong cách vBulletin xử lý thiết lập BBCode attachment: dữ liệu không tin cậy chạm tới đoạn code tái tạo object đã lưu và có thể biến thành lệnh hệ thống. Chỉ một request từ khách chưa đăng nhập là đủ, lệnh chạy với quyền của user web server — đủ để đọc file cấu hình forum và truy cập cơ sở dữ liệu.\nVulnCheck, đơn vị cấp mã CVE, chấm lỗ hổng 9.8/10 theo CVSS 3.1 (9.3 theo CVSS 4.0). Bản vá đã có từ 19/11 dưới dạng Patch Level 1 cho ba nhánh được hỗ trợ (6.2.2, 6.2.3, 6.2.4); nhà nghiên cứu Duarte Santos công bố phân tích đầy đủ ngày 2/12. Chưa có tấn công nào được xác nhận, và lỗ hổng chưa vào danh sách KEV của CISA. vBulletin Cloud đã được vá tự động nên không cần thao tác.\nCùng bản vá còn sửa hai lỗi lộ dữ liệu riêng tư không cần đăng nhập: CVE-2026-137328 (đọc tin nhắn riêng tư kèm nội dung, người nhận và file đính kèm) và CVE-2026-137329 (đọc saved search của người khác và các tin nhắn khớp với chúng). Santos cho biết đã báo thêm 6 lỗi cho nhà cung cấp và đang giữ lại 4 lỗi cho tới khi được vá."
+  },
+  {
+    "ts": "2026-12-03T19:00:00+07:00",
+    "flow": "internet",
+    "category": "Khoa học",
+    "title": "Hợp chất phospho trên tiểu hành tinh Bennu gợi ý cách các phân tử sự sống hình thành",
+    "summary": "Mẫu tiểu hành tinh Bennu do tàu OSIRIS-REx của NASA mang về chứa phosphoester — hợp chất hữu cơ chứa phospho, thành phần của ATP, DNA và phospholipid; nghiên cứu trên Nature (2/12) cho thấy các khối xây dựng sự sống có thể hình thành phi sinh học trong vũ trụ, trước cả khi sự sống xuất hiện trên Trái Đất.",
+    "url": "https://www.natureasia.com/en/info/press-releases/detail/9493",
+    "image": null,
+    "source": "Nature",
+    "content": "Các hợp chất chứa phospho được tìm thấy trong mẫu vật từ tiểu hành tinh Bennu cung cấp bằng chứng về cách những hợp chất này — thành phần then chốt của các phân tử sự sống — có thể đã hình thành, theo nghiên cứu đăng trên Nature ngày 2/12 (Hirakawa và cộng sự, Nature 660, 59–64). Nhóm nghiên cứu phân tích mẫu do tàu OSIRIS-REx của NASA mang về và phát hiện các hợp chất hữu cơ chứa phospho gọi là phosphoester.\nPhospho có mặt trong nhiều phân tử hữu cơ trên Trái Đất, bao gồm ATP, acid nucleic trong DNA và phospholipid; sự phổ biến của chúng gợi ý rằng chúng đã sẵn có từ trước khi sự sống bắt đầu, được tạo ra trên Trái Đất và/hoặc mang tới từ bên ngoài. Nhưng việc phát hiện chúng trên các thiên thể ngoài Trái Đất, như tiểu hành tinh, trước đây rất hiếm.\nThí nghiệm trong phòng lab cho thấy methyl phosphate có thể hình thành khi dung dịch chứa phosphat vô cơ và methanol được đun nóng và xử lý. Các tác giả cho rằng những hợp chất này có thể đã hình thành khi dung dịch nước tương tác với khoáng chất trên thiên thể mẹ của Bennu, trước khi quá trình bay hơi giúp bảo quản chúng. Phát hiện chứng tỏ các hợp chất này có thể được tổng hợp mà không cần hoạt động sinh học — và gợi ý chúng cũng có thể đã hình thành trong những môi trường tương tự ở thời kỳ đầu của Trái Đất."
+  },
+  {
     "ts": "2026-12-03T18:57:59+07:00",
     "flow": "facebook",
     "category": "Bảng tin cư dân",
@@ -3243,60 +3298,5 @@
     "title": "Website vẫn có thể gián đoạn khi hạ tầng hosting bị tấn công",
     "ts": "2026-12-01T11:29:32+07:00",
     "url": "https://anonyviet.com/website-van-co-the-gian-doan-khi-ha-tang-hosting-bi-tan-cong/"
-  },
-  {
-    "category": "Game",
-    "content": "Funcom phát hành miễn phí bản mở rộng Blood and Ice cho Dune: Awakening hôm nay 1/12 trên PC, PS5 và Xbox Series X|S. Bản mở rộng mở bản đồ sinh tồn Polar Sink với khí hậu tundra/băng giá, nơi cái lạnh thay sức nóng thành mối đe dọa chính, cùng khoảng 35 giờ nội dung tiến trình mới.",
-    "flow": "internet",
-    "image": null,
-    "source": "Pixel Herald",
-    "summary": "Funcom phát hành miễn phí bản mở rộng Blood and Ice cho Dune: Awakening hôm nay 1/12 trên PC, PS5 và Xbox Series X|S, mở bản đồ sinh tồn Polar Sink với khí hậu tundra/băng giá, nơi cái lạnh thay sức nóng thành mối đe dọa chính; khoảng 35 giờ nội dung tiến trình mới.",
-    "title": "Dune: Awakening ra bản mở rộng miễn phí Blood and Ice hôm nay 1/12",
-    "ts": "2026-12-01T10:00:00+07:00",
-    "url": "https://pixelherald.com/every-game-releasing-in-december-2026-the-complete-list/"
-  },
-  {
-    "ts": "2026-12-01T08:16:55+07:00",
-    "flow": "facebook",
-    "category": "Facebook",
-    "title": "NVIDIA cân nhắc thay đổi hội đồng quản trị sau bê bối",
-    "summary": "Semafor đưa tin độc quyền ngày 30/11: NVIDIA đang cân nhắc thay đổi lớn với hội đồng quản trị sau làn sóng chỉ trích cách xử lý vụ từ chức rồi tái bổ nhiệm CEO Jensen Huang; công ty cũng tuyển Chief Compliance Officer mới và lập ủy ban giám sát xuất khẩu.",
-    "content": "Ngày 30/11/2026, Semafor đưa tin độc quyền rằng NVIDIA đang cân nhắc những thay đổi lớn đối với hội đồng quản trị, bao gồm khả năng mở rộng hoặc thay thế một số thành viên hiện tại.\nĐộng thái này nhằm đáp lại làn sóng chỉ trích mạnh mẽ về cách hội đồng xử lý vụ từ chức và sau đó tái bổ nhiệm CEO kiêm đồng sáng lập Jensen Huang. Chưa có quy trình chính thức nào được khởi động và tình hình có thể thay đổi.\nTheo Semafor, hội đồng đang bị chỉ trích vì thiếu sự giám sát độc lập và hiệu quả đối với CEO, đặc biệt trong bối cảnh công ty nắm vị trí then chốt trong ngành AI toàn cầu. Nhiều thành viên, trong đó có Chủ tịch Harvey Jones, Tench Coxe và Mark Stevens, đã gắn bó với NVIDIA từ những ngày đầu (khoảng năm 1993). Hội đồng hiện tại thiếu vắng các cựu CEO của các công ty lớn hay chuyên gia công nghệ có tầm ảnh hưởng tương xứng. Việc thay đổi được xem là một phần trong các biện pháp nhằm tăng cường quản trị, đồng thời chuẩn bị cho việc Huang điều trần tại Quốc hội Mỹ.\nCùng ngày 30/11, NVIDIA cũng công bố kế hoạch tuyển Chief Compliance Officer mới và tăng cường các vị trí liên quan đến tuân thủ kiểm soát xuất khẩu, bên cạnh việc thành lập Ủy ban giám sát an ninh quốc gia và kiểm soát xuất khẩu ở cấp hội đồng.\nNguồn bài đăng: Tinh tế, dẫn Semafor.",
-    "url": "https://facebook.com/groups/j2team.community/permalink/3273206286344802/",
-    "image": null,
-    "source": "J2Team Community"
-  },
-  {
-    "ts": "2026-12-01T10:26:27+07:00",
-    "flow": "facebook",
-    "category": "Facebook",
-    "title": "App quản lý mạng mesh cho router ZTE HV3601P và F6601P",
-    "summary": "Thành viên J2Team chia sẻ ứng dụng tự làm để theo dõi mạng mesh trên điện thoại thay vì vào giao diện web; mã nguồn mở trên GitHub, sắp hỗ trợ thêm tính năng và các router ZTE khác.",
-    "content": "Một thành viên J2Team chia sẻ ứng dụng tự làm dành cho những ai dùng router HV3601P hay F6601P làm controller mesh.\nThay vì vào giao diện web để theo dõi mạng mesh, giờ có thể dùng app trên điện thoại cho dễ nhìn hơn.\nSắp tới tác giả sẽ hỗ trợ thêm tính năng khác và thêm các router ZTE khác nếu có thiết bị.\nLink tải APK và mã nguồn dự án: https://github.com/baolich2/zte-mesh-manager",
-    "url": "https://facebook.com/groups/j2team.community/permalink/3273315339667230/",
-    "image": null,
-    "source": "J2Team Community"
-  },
-  {
-    "ts": "2026-12-01T11:45:14+07:00",
-    "flow": "facebook",
-    "category": "Facebook",
-    "title": "Chàng trai 2k8 tự sửa card màn hình, thu nhập 30–40 triệu/tháng",
-    "summary": "Bài đăng Kosocho chia sẻ về một bạn trẻ sinh năm 2008 tự mày mò sửa chữa card màn hình và linh kiện PC, vừa học đại học vừa làm thêm, thu nhập khoảng 30–40 triệu đồng/tháng; bài viết nhận 4.560 tương tác.",
-    "content": "Bài đăng Kosocho chia sẻ về một bạn trẻ sinh năm 2008 tự mày mò sửa chữa card màn hình và linh kiện PC các loại.\nBạn vừa học đại học vừa làm thêm, thu nhập khoảng 30–40 triệu đồng/tháng.\nBài viết nhận 4.560 tương tác và 154 bình luận, là bài tương tác cao nhất của Kosocho trong cửa sổ lượt này.\nBài đăng ghi nguồn: Lương The Hung.",
-    "url": "https://facebook.com/groups/kosocho/permalink/2911665295909204/",
-    "image": null,
-    "source": "Kosocho"
-  },
-  {
-    "ts": "2026-12-01T12:00:07+07:00",
-    "flow": "facebook",
-    "category": "Facebook",
-    "title": "Lùm xùm vàng Kim Gia Bảo: khách phản ánh chỉ được thu lại 2 phân",
-    "summary": "Bài đăng Kosocho lan truyền cảnh báo trên Threads: khách mua vàng miếng Kim Gia Bảo của Bảo Tín Mạnh Hải, khi bán lại chỉ được thu 2 phân theo giá vàng miếng, phần còn lại thu theo giá nguyên liệu; bài viết nhận 776 tương tác.",
-    "content": "Một người dùng Threads cảnh báo những ai đang có ý định mua vàng miếng Kim Gia Bảo của Bảo Tín Mạnh Hải.\nTheo chia sẻ của người mua, sau khi mua vàng miếng Kim Gia Bảo, lúc mang đi bán lại, cửa hàng chỉ thu 2 phân theo giá vàng miếng, phần còn lại chỉ thu theo giá nguyên liệu, với lý do miếng vàng bị nhăn trong bao ép mica.\nNgười mua cho rằng bao mica ép dày, ngoại lực khó tác động được vào vàng bên trong; nếu có lỗi thì là lỗi sản xuất, hãng cần có trách nhiệm đổi mới hoặc mua lại cho khách.\nBài đăng nhận 776 tương tác và 154 bình luận.",
-    "url": "https://facebook.com/groups/kosocho/permalink/2911685469240520/",
-    "image": null,
-    "source": "Kosocho"
   }
 ]
