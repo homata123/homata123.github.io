@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03T09:58:03.625253+07:00",
+ "updated_at": "2026-12-03T12:57:43.547270+07:00",
  "channels": [
   {
    "channel_id": "UCrCqu1n0H52uGETAoSmgNdQ",
@@ -17,13 +17,28 @@
  "live": [],
  "latest": [
   {
+   "video": "wO34hXW74Ik",
+   "title": "[Legends Match 2026] Gerrard & Hazard Come to Vietnam to Participate in a Special Match for FC On...",
+   "channel": "EA Sports FC Online Vietnam",
+   "handle": "@EASPORTSFCONLINEVN",
+   "channel_url": "https://www.youtube.com/@EASPORTSFCONLINEVN",
+   "ts": "2026-12-03T11:00:23+07:00",
+   "views": 191,
+   "viewers": null,
+   "duration": 83,
+   "live": false,
+   "upcoming": false,
+   "url": "https://www.youtube.com/watch?v=wO34hXW74Ik",
+   "image": "https://i.ytimg.com/vi/wO34hXW74Ik/hqdefault.jpg"
+  },
+  {
    "video": "GYGFirBw88U",
    "title": "🔥 [PRESSING ARENA] NUTMEG KING CHALLENGES MELEEGOD – WHO’S HEADING TO THE LOSERS' BRACKET?",
    "channel": "EA Sports FC Online Vietnam",
    "handle": "@EASPORTSFCONLINEVN",
    "channel_url": "https://www.youtube.com/@EASPORTSFCONLINEVN",
    "ts": "2026-12-02T18:30:24+07:00",
-   "views": 9400,
+   "views": 9800,
    "viewers": null,
    "duration": 105,
    "live": false,
@@ -38,7 +53,7 @@
    "handle": "@EASPORTSFCONLINEVN",
    "channel_url": "https://www.youtube.com/@EASPORTSFCONLINEVN",
    "ts": "2026-12-02T16:30:38+07:00",
-   "views": 1800,
+   "views": 1900,
    "viewers": null,
    "duration": 194,
    "live": false,
@@ -98,7 +113,7 @@
    "handle": "@EASPORTSFCONLINEVN",
    "channel_url": "https://www.youtube.com/@EASPORTSFCONLINEVN",
    "ts": "2026-11-29T18:50:06+07:00",
-   "views": 281000,
+   "views": 282000,
    "viewers": null,
    "duration": 11466,
    "live": false,
@@ -122,21 +137,6 @@
    "image": "https://i.ytimg.com/vi/-8UnPuDaRko/hqdefault.jpg"
   },
   {
-   "video": "NOwzB9U8J9g",
-   "title": "[NHÁNH 2:1] SAVIER ĐÒI TẶNG QUÀ CHO QUIDII, FD KING ĐẠI CHIẾN NUTMEG KING! | ALL-STAR VIỆT NAM 2026",
-   "channel": "EA Sports FC Online Vietnam",
-   "handle": "@EASPORTSFCONLINEVN",
-   "channel_url": "https://www.youtube.com/@EASPORTSFCONLINEVN",
-   "ts": "2026-11-28T19:13:33+07:00",
-   "views": 236000,
-   "viewers": null,
-   "duration": 12786,
-   "live": false,
-   "upcoming": false,
-   "url": "https://www.youtube.com/watch?v=NOwzB9U8J9g",
-   "image": "https://i.ytimg.com/vi/NOwzB9U8J9g/hqdefault.jpg"
-  },
-  {
    "video": "HlsLxRQ6-bs",
    "title": "🔥[HIGHLIGHTS BRACKET 1:2] ALL-STAR VIETNAM 2026 – CLASS SHOWS, 3 HEARTBREAKING FAREWELLS!",
    "channel": "EA Sports FC Online Vietnam",
@@ -150,6 +150,21 @@
    "upcoming": false,
    "url": "https://www.youtube.com/watch?v=HlsLxRQ6-bs",
    "image": "https://i.ytimg.com/vi/HlsLxRQ6-bs/hqdefault.jpg"
+  },
+  {
+   "video": "NOwzB9U8J9g",
+   "title": "[NHÁNH 2:1] SAVIER ĐÒI TẶNG QUÀ CHO QUIDII, FD KING ĐẠI CHIẾN NUTMEG KING! | ALL-STAR VIỆT NAM 2026",
+   "channel": "EA Sports FC Online Vietnam",
+   "handle": "@EASPORTSFCONLINEVN",
+   "channel_url": "https://www.youtube.com/@EASPORTSFCONLINEVN",
+   "ts": "2026-11-28T12:00:00+07:00",
+   "views": 236000,
+   "viewers": null,
+   "duration": 12786,
+   "live": false,
+   "upcoming": false,
+   "url": "https://www.youtube.com/watch?v=NOwzB9U8J9g",
+   "image": "https://i.ytimg.com/vi/NOwzB9U8J9g/hqdefault.jpg"
   },
   {
    "video": "pDk_li0gG90",
@@ -180,21 +195,6 @@
    "upcoming": false,
    "url": "https://www.youtube.com/watch?v=UakS6wxUv0g",
    "image": "https://i.ytimg.com/vi/UakS6wxUv0g/hqdefault.jpg"
-  },
-  {
-   "video": "nQpQ1EJDC8A",
-   "title": "[NHÁNH 1:2] ANH MÌNH – EM TÔI QUYẾT CHIẾN, DJOKOVIC ĐẠI CHIẾN NAM THI! | ALL-STAR 2026",
-   "channel": "EA Sports FC Online Vietnam",
-   "handle": "@EASPORTSFCONLINEVN",
-   "channel_url": "https://www.youtube.com/@EASPORTSFCONLINEVN",
-   "ts": "2026-11-27T18:46:43+07:00",
-   "views": 281000,
-   "viewers": null,
-   "duration": 10846,
-   "live": false,
-   "upcoming": false,
-   "url": "https://www.youtube.com/watch?v=nQpQ1EJDC8A",
-   "image": "https://i.ytimg.com/vi/nQpQ1EJDC8A/hqdefault.jpg"
   },
   {
    "video": "Q09ocU5vEgg",
@@ -520,7 +520,7 @@
    "handle": "@EASPORTSFCONLINEVN",
    "channel_url": "https://www.youtube.com/@EASPORTSFCONLINEVN",
    "ts": "2026-11-29T18:50:06+07:00",
-   "views": 281000,
+   "views": 282000,
    "viewers": null,
    "duration": 11466,
    "live": false,
@@ -625,7 +625,7 @@
    "handle": "@suluoc",
    "channel_url": "https://www.youtube.com/@suluoc",
    "ts": "2026-07-14T12:44:56+07:00",
-   "views": 179921,
+   "views": 179926,
    "viewers": null,
    "duration": null,
    "live": false,
@@ -670,7 +670,7 @@
    "handle": "@suluoc",
    "channel_url": "https://www.youtube.com/@suluoc",
    "ts": "2026-07-11T09:00:11+07:00",
-   "views": 120735,
+   "views": 120739,
    "viewers": null,
    "duration": null,
    "live": false,

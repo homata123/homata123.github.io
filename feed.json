@@ -1,5 +1,49 @@
 [
   {
+    "ts": "2026-12-03T13:00:00+07:00",
+    "flow": "internet",
+    "category": "Khoa học",
+    "title": "Quantinuum chạy thành công phép tính lượng tử chịu lỗi phổ quát với giải mã GPU thời gian thực trên máy Helios",
+    "summary": "Máy Helios 98 qubit thực hiện cổng logic Toffoli chịu lỗi, GPU NVIDIA quyết định sửa lỗi theo thời gian thực; tỉ lệ lỗi logic giảm từ 10,79% xuống 0,719% mỗi lớp phép toán.",
+    "content": "Quantinuum công bố (2–3/12) thí nghiệm đầu tiên trong ngành: máy lượng tử ion bẫy Helios 98 qubit thực hiện cổng logic Toffoli chịu lỗi, trong khi GPU NVIDIA Grace Hopper qua liên kết NVQLink ra quyết định sửa lỗi theo thời gian thực — 7 lần trong một phép tính, độ trễ trung vị 1,17 mili giây.\nNhờ giải mã GPU, tỉ lệ lỗi logic giảm từ 10,79% xuống 0,719% mỗi lớp phép toán (gấp ~15 lần), một bước quan trọng hướng tới máy lượng tử chịu lỗi hoàn toàn Apollo mà hãng đặt mục tiêu 2029.\nPreprint arXiv:2612.02257, nhóm 25 tác giả do Natalie C. Brown dẫn đầu, nộp ngày 1/12/2026.",
+    "url": "https://arxiv.org/abs/2612.02257",
+    "image": null,
+    "source": "arXiv / Quantinuum"
+  },
+  {
+    "ts": "2026-12-03T13:00:00+07:00",
+    "flow": "internet",
+    "category": "Khoa học",
+    "title": "Sóng hấp dẫn \"trừ tà\" hạt ma trong lý thuyết hấp dẫn bậc bốn",
+    "summary": "Nghiên cứu trên Physical Review Letters dùng hai hệ pulsar và vụ sáp nhập GW170817 để kiểm tra lần đầu cả họ lý thuyết hấp dẫn bậc bốn; phiên bản có hạt ma bị quan sát loại trừ.",
+    "content": "Nghiên cứu đăng Physical Review Letters 137, 231501 (1/12/2026) dùng quỹ đạo co lại của hai hệ pulsar (PSR B1913+16, PSR J1738+0333) và vụ sáp nhập sao neutron GW170817 để kiểm tra lần đầu tiên cả họ lý thuyết hấp dẫn bậc bốn — bản nâng cấp thuyết tương đối rộng vốn dự đoán thêm một hạt \"ma\" spin-2.\nKết luận: phiên bản có ma không chỉ mâu thuẫn về lý thuyết (mất tính unitary) mà còn bị quan sát loại trừ — các hạt thêm vào phải nặng hơn 4,6 × 10⁻¹² eV, nếu không tín hiệu sóng hấp dẫn đã không khớp như LIGO/Virgo ghi được.\nPhiên bản không ma vẫn sống sót nhưng bị đặt giới hạn phụ thuộc khối lượng lên các hằng số liên kết.",
+    "url": "https://arxiv.org/abs/2510.17789",
+    "image": null,
+    "source": "Physical Review Letters / arXiv"
+  },
+  {
+    "ts": "2026-12-03T13:00:00+07:00",
+    "flow": "internet",
+    "category": "Game",
+    "title": "Kuro Games (cha đẻ Wuthering Waves) hé lộ game hành động multiplayer mới Burn Nor Blaze",
+    "summary": "Ngày 3/12, Kuro Games tung hai trailer đầu tiên cho Burn Nor Blaze — game hành động multiplayer với co-op 4 người, ba vai trò Assault, Aegis và Support; chưa có ngày phát hành hay nền tảng.",
+    "content": "Ngày 3/12/2026, Kuro Games tung hai trailer đầu tiên cho Burn Nor Blaze — khác hẳn các game trước vốn nặng chơi đơn, game mới nhấn mạnh multiplayer với co-op 4 người.\nNhân vật chia ba vai trò Assault, Aegis và Support, phối hợp kỹ năng để đánh boss; mỗi nhân vật \"Ignitus\" có bộ chiêu thức, combo và chiêu cuối riêng. Tiến trình theo màn thay vì thế giới mở.\nThế giới giả tưởng–công nghiệp, máy móc và ma thuật đan xen, với các bối cảnh từ cánh đồng tuyết, nhà máy hoang tàn tới thành phố chính. Chưa có ngày phát hành hay nền tảng.",
+    "url": "https://www.sportskeeda.com/esports/wuthering-waves-devs-reveal-burn-nor-blaze-new-multiplayer-action-game",
+    "image": null,
+    "source": "Sportskeeda / Kuro Games"
+  },
+  {
+    "ts": "2026-12-03T11:58:43+07:00",
+    "flow": "internet",
+    "category": "Game",
+    "title": "Video mới — Phê Game: \"Game MMO Vũ Trụ Khủng Nhất Lịch Sử - EVE ONLINE\"",
+    "summary": "Phê Game đăng video mới sáng nay (3/12, 11:58) về EVE Online — tựa MMO vũ trụ lâu đời, nơi người chơi tự viết nên lịch sử bằng các cuộc chiến liên minh và nền kinh tế do cộng đồng vận hành.",
+    "content": "Phê Game đăng video mới sáng nay (3/12, 11:58 +07) về EVE Online — tựa MMO vũ trụ lâu đời, nơi người chơi tự viết nên lịch sử bằng các cuộc chiến liên minh và nền kinh tế do chính cộng đồng vận hành.\nVideo nằm trong chuỗi nội dung phân tích game của kênh, kiểm chứng qua RSS kênh Phê Game.",
+    "url": "https://www.youtube.com/watch?v=wNNfyaP3g5g",
+    "image": "https://i.ytimg.com/vi/wNNfyaP3g5g/hqdefault.jpg",
+    "source": "Phê Game"
+  },
+  {
     "ts": "2026-12-03T07:42:19+07:00",
     "flow": "facebook",
     "category": "Facebook",
@@ -3254,49 +3298,5 @@
     "url": "https://techjournal.org/lausd-blocks-google-ai",
     "image": null,
     "source": "Tech Journal (theo AP)"
-  },
-  {
-    "ts": "2026-12-01T03:43:54+07:00",
-    "flow": "internet",
-    "category": "Khoa học",
-    "title": "Năng lượng tối có thể đến từ lực hạt nhân mạnh — không cần hạt hay trường mới",
-    "summary": "Nghiên cứu trên The Astrophysical Journal (Sheffield, UBC) đề xuất năng lượng chân không của lực mạnh (QCD) thay đổi theo tốc độ giãn nở của vũ trụ chính là năng lượng tối; kiểm chứng với CMB, DESI và siêu tân tinh cho tỷ lệ ủng hộ ~7,5:1 so với mô hình chuẩn.",
-    "content": "Nhóm vật lý thuộc Đại học Sheffield (Anh) và Đại học British Columbia (Canada) đề xuất trong bài báo 'Evolving Dark Energy Is Vacuum Energy After All' đăng trên The Astrophysical Journal: năng lượng tối — lực đẩy đang tăng tốc sự giãn nở của vũ trụ — có thể chính là năng lượng chân không của lực hạt nhân mạnh, được mô tả bằng lý thuyết sắc động lực học lượng tử (QCD).\nÝ tưởng: chân không lượng tử của lực mạnh có thể 'trượt' giữa nhiều trạng thái có cùng năng lượng, và lượng năng lượng chân không đó phụ thuộc vào việc vũ trụ có đang giãn nở hay không. Nhờ một 'công tắc' làm mờ, năng lượng này bị kìm hãm trong vũ trụ sơ khai và tăng dần theo thời gian — không cần thêm hạt hay trường bí ẩn nào, và mô hình vẫn đi qua được pha 'phantom' mà không mất ổn định.\nNhóm kiểm chứng mô hình với ánh sáng tàn dư của Big Bang (Planck, ACT, SPT), đo khoảng cách thiên hà của DESI và hai catalog siêu tân tinh. Ở kiểm tra thống kê khắt khe nhất (phạt độ linh hoạt thừa), mô hình lực mạnh vượt mô hình chuẩn với tỷ lệ khoảng 7,5:1, trong khi công thức thay đổi năng lượng tối phổ biến nhất chỉ đạt khoảng 3:1. Mô hình cũng dự đoán pha 'phantom' xảy ra sớm hơn, khoảng 6 tỷ năm trước thay vì 4 tỷ năm.\nLưu ý quan trọng: đây mới là gợi ý, chưa phải bằng chứng — ưu thế thống kê còn khiêm tốn, hình dạng của 'công tắc' do chính tác giả chọn, và việc áp dụng tính toán QCD cho vũ trụ đang giãn nở vẫn là phỏng đoán chưa tính toán trực tiếp được.",
-    "url": "https://spacechatter.com/2026/11/30/dark-energy-strong-force-qcd-vacuum/",
-    "image": null,
-    "source": "SpaceChatter"
-  },
-  {
-    "ts": "2026-12-01T07:00:00+07:00",
-    "flow": "internet",
-    "category": "Khoa học",
-    "title": "Điểm kỳ dị hố đen có thể mãi ngoài tầm với của đầu dò lượng tử",
-    "summary": "Nghiên cứu trên Physics Letters B mô hình hóa đầu dò lượng tử tiếp cận tâm hố đen Schwarzschild: theo quỹ đạo Bohm, đầu dò cần thời gian vô hạn mới tới được điểm kỳ dị, dù độ cong trong hình học hiệu dụng vẫn hữu hạn.",
-    "content": "Theo thuyết tương đối rộng, một vật rơi vào hố đen không quay (Schwarzschild) có thể tới được điểm kỳ dị trong thời gian hữu hạn. Nhưng nghiên cứu mới trên Physics Letters B cho thấy bức tranh thay đổi khi đầu dò tuân theo cơ học lượng tử.\nNhóm nghiên cứu mô hình hóa một sóng lượng tử vô hướng tương tác với độ cong không-thời gian, giữ nguyên hình học hố đen cổ điển. Khi viết lại chuyển động theo sóng dẫn (quỹ đạo Bohm) dưới dạng rơi tự do trong một hình học đã tái tỷ lệ, họ thấy các đại lượng độ cong chính vẫn hữu hạn trong hình học hiệu dụng — nhưng việc tới được tâm sẽ cần thời gian riêng vô hạn dọc theo quỹ đạo của đầu dò. Các quỹ đạo dạng ánh sáng cũng không tới được đó trong khoảng tham số hữu hạn.\nNói cách khác, điểm kỳ dị vẫn tồn tại và không-thời gian nền không thay đổi, nhưng đầu dò lượng tử không trực tiếp 'cảm nhận' metric Schwarzschild cổ điển mà lan truyền trên một hình học liên hệ do trạng thái lượng tử của vật chất quyết định.\nCác tác giả lưu ý đây là mô hình đơn giản hóa: hố đen không quay (trong khi mọi hố đen thực đều quay), chưa tính tương tác của đầu dò và các hiệu ứng lượng tử như tạo hạt. Hướng tiếp theo là kiểm tra lập luận với hố đen quay (Kerr) và thậm chí với điểm kỳ dị Big Bang.",
-    "url": "https://phys.org/news/2026-11-black-hole-singularity-quantum-probes.html",
-    "image": null,
-    "source": "phys.org"
-  },
-  {
-    "ts": "2026-11-30T20:47:40+07:00",
-    "flow": "internet",
-    "category": "Khoa học",
-    "title": "Thí nghiệm 10.000 nguyên tử heli siêu lạnh để giải 'bài toán thời gian đến' của cơ học lượng tử",
-    "summary": "Nhóm RIKEN và Paris-Saclay đề xuất dùng ngưng tụ Bose-Einstein gồm 10.000 nguyên tử heli rơi tự do 45 cm xuống detector để đo dòng hạt đến — bước tiến tới câu trả lời cho câu hỏi cơ bản: hạt lượng tử mất bao lâu để tới một vị trí.",
-    "content": "Bài toán 'thời gian đến' (arrival-time problem) hỏi một câu đơn giản mà cơ học lượng tử vẫn chưa trả lời dứt khoát: một hạt lượng tử mất bao lâu để tới một vị trí hay detector cụ thể sau khi được phát ra?\nPascal Naidon và Lucas Happ (RIKEN, Nhật Bản) cùng Denis Boiron (Université Paris-Saclay, Pháp) vừa đề xuất một thiết lập thí nghiệm có thể cho câu trả lời xác đáng hơn lý thuyết, theo nghiên cứu đăng trên Physical Review Letters.\nThí nghiệm dùng 10.000 nguyên tử heli giữ ở nhiệt độ gần độ không tuyệt đối, tạo thành ngưng tụ Bose-Einstein — hàng nghìn nguyên tử chia sẻ cùng một trạng thái lượng tử và hành xử như một hệ thống duy nhất. Hai tia laser giao nhau giữ đám mây tại chỗ; khi tắt laser, đám mây rơi tự do dưới trọng lực và giãn ra hai bên, tới một detector đặt 45 cm phía dưới.\nThí nghiệm không đo trực tiếp thời gian đến mà đo dòng hạt tới detector theo vị trí của nó, lặp lại nhiều lần với các khoảng cách khác nhau. Nhóm ước tính thí nghiệm có thể tách 4 dự đoán lý thuyết về thời gian đến thành ít nhất 3 nhóm khác biệt — qua đó loại trừ được một số dự đoán. Nhóm nhấn mạnh thí nghiệm dùng công nghệ đã có sẵn và tương tác giữa detector và hệ thống hầu như đã được hiểu rõ, nên khả năng thu được kết quả là đáng kể.",
-    "url": "https://interestingengineering.com/science/10000-helium-atoms-quantum-theory",
-    "image": null,
-    "source": "Interesting Engineering"
-  },
-  {
-    "ts": "2026-11-30T22:13:00+07:00",
-    "flow": "internet",
-    "category": "Game",
-    "title": "GTA 6 tung bản vá lớn đầu tiên 01.003.000: sửa hơn 100 lỗi, gồm lỗi kẹt nhiệm vụ chương 3",
-    "summary": "Rockstar phát hành bản vá thứ hai sau ra mắt (30/11): sửa hàng loạt lỗi chặn tiến trình, crash, màn hình đen, âm thanh và GPS; đồng thời vá luôn mẹo khóa 60 FPS trên Xbox và lỗi kẹt góc nhìn thứ nhất.",
-    "content": "Rockstar Games đã phát hành bản vá lớn đầu tiên cho Grand Theft Auto VI — update 01.003.000 trên PS5 (930.087.001) và 1.0.3.0 trên Xbox Series X|S — vào ngày 30/11/2026, bản vá thứ hai sau ra mắt (sau 01.002.002 ngày 23/11).\nBản vá sửa hơn 100 lỗi, trong đó đáng chú ý là hàng loạt lỗi chặn tiến trình ở mọi chương: nhiệm vụ phụ bị kẹt, nhiệm vụ cốt truyện không xuất hiện, và lỗi ở chương 3 khiến người chơi không thể đổi nhân vật sau nhiệm vụ 'Missing Tourists'. Các lỗi khác được sửa gồm: nhiệm vụ 'Catering Truck' hiện hai lần và không thể hoàn thành, mất túi đựng quần áo của Lucia, thời tiết kẹt hoặc chuyển quá nhanh, thời gian trong ngày không trôi ở chương 2, màn hình đen, crash, âm thanh mất hoặc lệch đồng bộ, cảnh báo 'unable to autosave' hiện sai, và GPS báo rẽ sớm hoặc sai đích.\nBản vá cũng sửa lỗi hiển thị tốc độ khung hình sai trên Xbox sau khi tiếp tục chơi — điều này đồng thời đóng lại mẹo mà người chơi dùng để khóa game ở 60 FPS — cùng lỗi kẹt góc nhìn thứ nhất sau khi dùng điện thoại trong game và lỗi nhân vật 'đổ mồ hôi vĩnh viễn'.\nDung lượng 1,178 GB trên PS5 và 2,34 GB trên Xbox; đợt triển khai trên PS5 chia làm 3 đợt trong 6 giờ.",
-    "url": "https://www.polygon.com/gta-6-first-major-patch-game-breaking-bug-fixed/",
-    "image": null,
-    "source": "Polygon"
   }
 ]
