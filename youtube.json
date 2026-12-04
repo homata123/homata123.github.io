@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04T09:58:30.802187+07:00",
+ "updated_at": "2026-12-04T13:01:14.207330+07:00",
  "channels": [
   {
    "channel_id": "UCrCqu1n0H52uGETAoSmgNdQ",
@@ -14,7 +14,23 @@
    "url": "https://www.youtube.com/@suluoc"
   }
  ],
- "live": [],
+ "live": [
+  {
+   "video": "93b-JGyeTAQ",
+   "title": "[KNOCK-OUT STAGE] MELEEGOD ĐẠI CHIẾN LUCERO, NGUYỄN MINH TÁI ĐẤU THÀNH ĐẠT | ALL-STAR VIỆT NAM 2026",
+   "channel": "EA Sports FC Online Vietnam",
+   "handle": "@EASPORTSFCONLINEVN",
+   "channel_url": "https://www.youtube.com/@EASPORTSFCONLINEVN",
+   "ts": "2026-12-04T13:00:24+07:00",
+   "views": 0,
+   "viewers": null,
+   "duration": null,
+   "live": false,
+   "upcoming": true,
+   "url": "https://www.youtube.com/watch?v=93b-JGyeTAQ",
+   "image": "https://i.ytimg.com/vi/93b-JGyeTAQ/hqdefault.jpg"
+  }
+ ],
  "latest": [
   {
    "video": "cGoY2ql2Zzw",
@@ -23,7 +39,7 @@
    "handle": "@EASPORTSFCONLINEVN",
    "channel_url": "https://www.youtube.com/@EASPORTSFCONLINEVN",
    "ts": "2026-12-03T20:30:18+07:00",
-   "views": 3200,
+   "views": 3500,
    "viewers": null,
    "duration": 216,
    "live": false,
@@ -38,7 +54,7 @@
    "handle": "@EASPORTSFCONLINEVN",
    "channel_url": "https://www.youtube.com/@EASPORTSFCONLINEVN",
    "ts": "2026-12-03T19:00:19+07:00",
-   "views": 3200,
+   "views": 3400,
    "viewers": null,
    "duration": 269,
    "live": false,
@@ -53,7 +69,7 @@
    "handle": "@EASPORTSFCONLINEVN",
    "channel_url": "https://www.youtube.com/@EASPORTSFCONLINEVN",
    "ts": "2026-12-03T18:38:04+07:00",
-   "views": 5800,
+   "views": 5900,
    "viewers": null,
    "duration": 130,
    "live": false,
@@ -78,7 +94,7 @@
   },
   {
    "video": "GYGFirBw88U",
-   "title": "🔥 [PRESSING ARENA] NUTMEG KING CHALLENGES MELEEGOD – WHO’S HEADING TO THE LOSERS' BRACKET?",
+   "title": "[TRASHTALK] NUTMEG KING CHALLENGES MELEEGOD – WHO’S GOING TO THE LOWER BRACKET?",
    "channel": "EA Sports FC Online Vietnam",
    "handle": "@EASPORTSFCONLINEVN",
    "channel_url": "https://www.youtube.com/@EASPORTSFCONLINEVN",
@@ -409,21 +425,6 @@
    "image": "https://i.ytimg.com/vi/6oJ7BG93vro/hqdefault.jpg"
   },
   {
-   "video": "zqC2EJwybKY",
-   "title": "[TRỰC TIẾP] SUBIN & LHAT ĐẠI CHIẾN, TAG BÁM ĐUỔI NGÔI ĐẦU | INVITATIONAL CUP 2026",
-   "channel": "EA Sports FC Online Vietnam",
-   "handle": "@EASPORTSFCONLINEVN",
-   "channel_url": "https://www.youtube.com/@EASPORTSFCONLINEVN",
-   "ts": "2026-09-27T19:17:13+07:00",
-   "views": 874000,
-   "viewers": null,
-   "duration": 27463,
-   "live": false,
-   "upcoming": false,
-   "url": "https://www.youtube.com/watch?v=zqC2EJwybKY",
-   "image": "https://i.ytimg.com/vi/zqC2EJwybKY/hqdefault.jpg"
-  },
-  {
    "video": "NTqvJT9XNYs",
    "title": "NK & TAG ĐỐI ĐẦU ÔNG LỚN - QUYẾT TÂM BỨT TỐC TRÊN BXH | FC PRO CHAMPIONS CUP 2026 | NGÀY 2 - 14.10",
    "channel": "EA Sports FC Online Vietnam",
@@ -574,13 +575,28 @@
    "image": "https://i.ytimg.com/vi/OmiamPRwZ1I/hqdefault.jpg"
   },
   {
+   "video": "NOwzB9U8J9g",
+   "title": "[NHÁNH 2:1] SAVIER ĐÒI TẶNG QUÀ CHO QUIDII, FD KING ĐẠI CHIẾN NUTMEG KING! | ALL-STAR VIỆT NAM 2026",
+   "channel": "EA Sports FC Online Vietnam",
+   "handle": "@EASPORTSFCONLINEVN",
+   "channel_url": "https://www.youtube.com/@EASPORTSFCONLINEVN",
+   "ts": "2026-11-28T12:00:00+07:00",
+   "views": 237000,
+   "viewers": null,
+   "duration": 12786,
+   "live": false,
+   "upcoming": false,
+   "url": "https://www.youtube.com/watch?v=NOwzB9U8J9g",
+   "image": "https://i.ytimg.com/vi/NOwzB9U8J9g/hqdefault.jpg"
+  },
+  {
    "video": "ExCXVuwM58E",
    "title": "3 lần Mỹ cân nhắc ném bom hạt nhân Việt Nam #suluoc #tomtatlichsu",
    "channel": "Sử Lược - Tóm Tắt Lịch Sử",
    "handle": "@suluoc",
    "channel_url": "https://www.youtube.com/@suluoc",
    "ts": "2026-08-02T16:00:05+07:00",
-   "views": 215809,
+   "views": 215817,
    "viewers": null,
    "duration": null,
    "live": false,
@@ -610,7 +626,7 @@
    "handle": "@suluoc",
    "channel_url": "https://www.youtube.com/@suluoc",
    "ts": "2026-07-25T10:30:01+07:00",
-   "views": 181310,
+   "views": 181308,
    "viewers": null,
    "duration": null,
    "live": false,
@@ -685,7 +701,7 @@
    "handle": "@suluoc",
    "channel_url": "https://www.youtube.com/@suluoc",
    "ts": "2026-07-24T10:56:59+07:00",
-   "views": 120548,
+   "views": 120547,
    "viewers": null,
    "duration": null,
    "live": false,
@@ -730,7 +746,7 @@
    "handle": "@suluoc",
    "channel_url": "https://www.youtube.com/@suluoc",
    "ts": "2026-07-22T10:30:35+07:00",
-   "views": 110776,
+   "views": 110774,
    "viewers": null,
    "duration": null,
    "live": false,
