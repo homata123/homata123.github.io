@@ -1,5 +1,115 @@
 [
   {
+    "ts": "2026-12-04T13:29:25+07:00",
+    "flow": "facebook",
+    "category": "Facebook",
+    "title": "Anthropic bật mí cách Claude Code xử lý codebase hàng triệu dòng",
+    "summary": "Bài đăng tổng hợp 12 mẹo để Claude Code làm việc hiệu quả với codebase lớn: không tạo index mà grep và đọc code trực tiếp; giữ file CLAUDE.md ở gốc thật gọn; mở Claude trong thư mục con cần làm; giới hạn test/lint theo thư mục; chặn file tự sinh bằng permissions.deny; dùng stop hook, skill theo đường dẫn, plugin, LSP và subagent chỉ-đọc.",
+    "content": "Bài đăng chia sẻ cách Claude Code xử lý những codebase hàng triệu dòng, theo những gì Anthropic bật mí:\n1. Không tạo index cho codebase. Các công cụ khác quét toàn bộ code rồi lưu thành \"bản đồ\", nhưng bản đồ này nhanh chóng lỗi thời khi code thay đổi. Claude tự grep và đọc code trực tiếp như một kỹ sư thật, nên lúc nào cũng làm việc với code mới nhất.\n2. File CLAUDE.md ở gốc phải thật gọn. File này giống \"sổ tay nội quy\" cho AI. Nhồi nhét quá nhiều sẽ làm AI rối và tốn context. Chỉ nên ghi con trỏ quan trọng và những cạm bẫy nguy hiểm. Quy tắc riêng cho từng phần thì đặt trong CLAUDE.md ở thư mục con tương ứng.\n3. Mở Claude ngay trong thư mục con cần làm việc, không phải thư mục gốc. Nó sẽ tự động đọc ngược lên các thư mục cha và nạp mọi file hướng dẫn trên đường đi. Nhờ vậy nó chỉ tập trung vào phần đang làm, không bị ngợp bởi toàn bộ dự án.\n4. Giới hạn test và lint theo từng thư mục. Chạy toàn bộ bộ test của cả dự án chỉ để sửa một service nhỏ là cực kỳ lãng phí thời gian và làm AI mất tập trung vì phải đọc quá nhiều kết quả không liên quan.\n5. Chặn file tự sinh và thư mục build bằng `permissions.deny` trong `.claude/settings.json`. Những file này do máy tạo ra, AI không cần đọc cũng không nên sửa. Quan trọng là commit file cấu hình để cả đội dùng chung.\n6. Đặt stop hook ở cuối mỗi phiên làm việc để tự động nhắc cập nhật CLAUDE.md. Làm vậy khi thông tin còn mới trong đầu, bạn ghi lại được bài học quan trọng thay vì vài hôm sau quên mất.\n7. Tách workflow chuyên biệt thành skill, giới hạn theo đường dẫn. Ví dụ: skill deploy thanh toán chỉ kích hoạt khi làm trong thư mục `payments/`. Nhờ vậy AI không phải nạp hướng dẫn không liên quan, giữ context luôn gọn gàng.\n8. Đóng gói skill, hook và cấu hình MCP thành một plugin. Kết quả là kỹ sư mới vào làm có ngay đầy đủ thiết lập từ ngày đầu tiên, không phải mò mẫm học lại từ đầu.\n9. Bật LSP để tìm theo symbol thay vì string. Tìm theo chuỗi ký tự rất dễ trúng hàng nghìn kết quả nếu tên hàm phổ biến, ví dụ tìm chữ \"get\". LSP giúp AI tìm chính xác theo tên hàm hoặc biến như trình soạn thảo code thông minh.\n10. Dùng subagent chỉ-đọc để vẽ bản đồ subsystem trước. Để một AI phụ chuyên đọc, không được sửa, khảo sát toàn bộ hệ thống con và tóm tắt lại. Sau khi có bức tranh đầy đủ, bạn mới cho AI chính sửa, tránh được việc sửa mò.\n11. Review lại cấu hình mỗi 3 đến 6 tháng. AI thay đổi rất nhanh. Những quy tắc viết cho phiên bản AI cũ có thể không còn phù hợp, thậm chí kìm hãm phiên bản mới.\n12. Giao cho một người chịu trách nhiệm toàn bộ setup. Nếu không có người đứng ra làm chủ, kinh nghiệm hay chỉ được truyền miệng từ người này sang người khác rồi mai một dần. Có người phụ trách, thiết lập mới được duy trì và cải tiến liên tục.",
+    "url": "https://facebook.com/groups/aiartworksvn/permalink/4641713612708153/",
+    "image": null,
+    "source": "AI Artworks VN"
+  },
+  {
+    "ts": "2026-12-04T13:23:55+07:00",
+    "flow": "facebook",
+    "category": "Facebook",
+    "title": "So tài tạo video: Claude Code viết code điều khiển Blender đấu Seedance 2.5",
+    "summary": "Bài so sánh (240 lượt tương tác) đặt Seedance 2.5 đấu với Claude Opus viết code điều khiển Blender cùng một yêu cầu: mô hình video cho ra con gà lúc đội mũ đen mỏ khoằm, lát sau mũ biến mất, mỏ teo nhỏ, cuối cùng mọc tai như cú mèo — không nhất quán và không chỉnh sửa lại được; còn mô hình 3D viết bằng code thì nhân vật giống hệt mọi khung hình, muốn thay đổi chỉ cần sửa một con số, và giữ được cả thế giới đó cho phần tiếp theo hay cho game.",
+    "content": "Các công ty làm video bằng AI đang lo sốt vó vì các mô hình ngôn ngữ lớn (LLM) ngày càng giỏi viết code để tạo video. Thế là họ đua nhau giảm giá mô hình của mình xuống thật rẻ.\nCuộc so tài: Seedance 2.5 (một AI làm video) đấu với Claude Opus (một AI viết code) cùng nhận một yêu cầu, để Claude viết code điều khiển Blender.\nHãy nhìn con gà con ở video dưới: cảnh cận đội mũ đen, mỏ khoằm; một lát sau mũ biến mất, mỏ teo nhỏ lại; cảnh cuối mọc tai như cú mèo. Một mô hình video cho bạn một video mà bạn không thể tạo lại y hệt hay chỉnh sửa được.\nCon gà ở video trên thì không đổi được. Nó là một mô hình 3D duy nhất.\nVì sao viết code lại thắng: nhân vật giống hệt nhau ở mọi khung hình; muốn thay đổi? Chỉ cần sửa một con số, không phải tạo lại rồi cầu trời cho may mắn; bạn giữ được cả thế giới đó cho phần tiếp theo và cho game.\nBài đăng thu hút 240 lượt tương tác và 26 bình luận.",
+    "url": "https://facebook.com/groups/aiartworksvn/permalink/4641708309375350/",
+    "image": null,
+    "source": "AI Artworks VN"
+  },
+  {
+    "ts": "2026-12-04T12:52:53+07:00",
+    "flow": "facebook",
+    "category": "Facebook",
+    "title": "12 từ khóa để ra lệnh cho AI làm game và giao diện chuẩn hơn",
+    "summary": "Bài đăng (736 lượt tương tác) liệt kê 12 thuật ngữ chuyên môn kèm ví dụ prompt để AI hiểu đúng ý khi làm game và UI: coyote time, hitstop, impact frame, perceived latency, optimistic UI, graceful degradation, progressive disclosure, information scent, liveness, deadlock freedom, linearizability và vacuously true.",
+    "content": "Bài đăng đưa ra 12 từ khóa kèm ví dụ prompt để AI hiểu đúng ý khi làm game và giao diện:\n1. Coyote time: thời gian ân hạn cho phép nhảy \"chữa cháy\" dù đã rời mép vực vài mili-giây. Prompt: \"Thêm coyote time 100ms\". AI hiểu cần bộ đếm ngược sau khi rời mặt đất.\n2. Hitstop: game khựng lại vài chục mili-giây khi đòn trúng đích để tăng cảm giác va chạm. Prompt: \"Thêm hitstop 50ms khi chém trúng\". AI sẽ tạm dừng animation và logic.\n3. Impact frame: frame flash trắng hoặc đổi màu đúng lúc va chạm để đòn đánh trông mạnh hơn. Prompt: \"Flash trắng 2 frame khi đạn nổ\". AI hiểu là hiệu ứng tại thời điểm chạm.\n4. Perceived latency: độ trễ người dùng cảm thấy, khác độ trễ thật. Prompt: \"Hiện skeleton ngay khi bấm để giảm perceived latency\". AI gợi ý cách che giấu độ trễ.\n5. Optimistic UI: cập nhật giao diện ngay như thể thành công, lỗi thì rollback. Prompt: \"Like hiện tim đỏ ngay, API lỗi thì revert\". AI viết code cập nhật state trước, gọi API sau.\n6. Graceful degradation: hệ thống hỏng một phần vẫn chạy mức cơ bản. Prompt: \"WebGL không hỗ trợ thì fallback canvas 2D\". AI hiểu cần cơ chế dự phòng.\n7. Progressive disclosure: chỉ hiện thông tin khi người dùng cần, tránh choáng ngợp. Prompt: \"Chỉ hiện tùy chọn nâng cao khi bấm Advanced\". AI thiết kế UI theo lớp.\n8. Information scent: dấu hiệu (tiêu đề, icon, màu) giúp người dùng đoán thông tin ở đâu. Prompt: \"Đặt tên rõ, thêm icon gợi ý cho menu\". AI tối ưu điều hướng.\n9. Liveness: hệ thống cuối cùng sẽ có tiến triển, không kẹt mãi. Prompt: \"Hàng đợi phải có retry/timeout\". AI thiết kế cơ chế đảm bảo tiến triển.\n10. Deadlock freedom: không bao giờ rơi vào cảnh hai tiến trình chờ nhau mãi. Prompt: \"Sắp xếp thứ tự lock cố định\". AI tránh circular wait.\n11. Linearizability: mọi thao tác trông như chạy tuần tự tại một thời điểm, dù thực tế song song. Prompt: \"Counter phân tán dùng Raft\". AI đảm bảo thứ tự tuyến tính.\n12. Vacuously true: mệnh đề đúng tầm thường vì tiền đề không bao giờ xảy ra. Prompt: \"Test này vacuously true vì mảng rỗng\". AI cảnh báo test vô nghĩa.\nBài đăng thu hút 736 lượt tương tác và 16 bình luận.",
+    "url": "https://facebook.com/groups/aiartworksvn/permalink/4641678606044987/",
+    "image": null,
+    "source": "AI Artworks VN"
+  },
+  {
+    "ts": "2026-12-04T12:15:41+07:00",
+    "flow": "facebook",
+    "category": "Facebook",
+    "title": "biniKey — bộ gõ tiếng Việt mới: gõ lẫn Anh–Việt không cần chuyển, nhận diện giọng nói offline",
+    "summary": "Một thành viên group giới thiệu biniKey, bộ gõ tiếng Việt với 7 tính năng: gõ Anh–Việt lẫn lộn trong cùng câu không cần bấm chuyển (đo được 9.832/9.838 ca đúng); nhận diện giọng nói không cần mạng trên Linux; tự sửa lỗi chính tả hỏi/ngã, ngh/gh/k; học theo cách gõ của người dùng; hỗ trợ Telex và VNI; chạy trên Linux, Windows 10/11 và macOS 13+; miễn phí, riêng tư, gõ thử được ngay trên web. Bài đăng có 29 lượt tương tác và 55 bình luận.",
+    "content": "Một thành viên group giới thiệu biniKey — bộ gõ tiếng Việt mới, với 7 tính năng nổi bật:\n1. Gõ Anh – Việt lẫn lộn, không cần bấm chuyển. Tự biết từ nào là tiếng Anh, từ nào là tiếng Việt, ngay trong một câu. Nhìn cả từ đứng trước lẫn từ đứng sau để chốt, và sửa lại từ vừa gõ khi từ kế tiếp cho thấy đoán sai: \"moon kinh tees\" thành \"môn kinh tế\". Không phá tên riêng, chữ viết tắt, tên biến: ESP32, ISP, user_id, GitHub đều giữ nguyên. Gõ chữ hoa bằng Caps Lock vẫn đúng. Đo được: 9.832 / 9.838 ca câu trộn Anh – Việt ra đúng; trên văn bản thật, 99,88% từ tiếng Việt ra đúng và 99,57% từ tiếng Anh được giữ nguyên.\n2. Nhận diện giọng nói không cần mạng (hiện có trên Linux). Bấm Ctrl+Alt+V, nói, bấm lần nữa là chữ hiện ra; Esc để hủy. Giọng nói được xử lý ngay trên máy, không gửi đi đâu. Chữ ra kèm sửa chính tả. Câu nói 7,8 giây ra chữ trong khoảng 0,2 giây. Gặp im lặng hay tiếng ồn thì không bịa ra chữ.\n3. Tự sửa lỗi chính tả khi gõ. Sửa hỏi/ngã khi âm tiết gõ ra không có thật: \"giử\" thành \"giữ\". Sửa ngh/gh/k đặt sai: \"ngi ngơi\" thành \"nghi ngơi\". Sửa những cụm hay viết sai: \"sữa lỗi\" thành \"sửa lỗi\", \"chia sẽ\" thành \"chia sẻ\". Khi cần, nó sửa luôn cả từ vừa gõ trước đó. Không đụng vào câu đã đúng: chạy trên 1.107 câu đúng, không đổi câu nào.\n4. Học theo cách bạn gõ. Đoán sai thì xóa từ đó rồi gõ lại đúng các phím ấy: lần này ra lựa chọn còn lại, và nó nhớ cho những lần sau. Nhớ cả thói quen dùng từ, nhưng thói quen chỉ áp đúng ngữ cảnh. Dữ liệu học chỉ lưu trên máy bạn, không học trong ô mật khẩu, xóa được bằng một nút.\n5. Telex và VNI, gõ kiểu nào cũng hiểu. Bỏ dấu cuối từ hay ngay sau nguyên âm đều được. Gõ nhầm rồi xóa giữa chừng vẫn ra đúng. Chọn được kiểu bỏ dấu mới (hoà) hoặc cũ (hòa). Ctrl+Shift+Space tạm tắt tiếng Việt mà vẫn giữ biniKey (Windows, macOS).\n6. Chạy trên 3 hệ điều hành, có cửa sổ cài đặt riêng. Linux (bản ổn định, gói .deb), Windows 10/11 và macOS 13 trở lên (hai bản này còn ghi \"thử nghiệm\"). Cửa sổ cài đặt có các mục: Telex/VNI, tự nhận tiếng Anh, tự sửa chính tả, kiểu bỏ dấu, học theo cách gõ, xóa dữ liệu đã học. Linux có thêm nút cài giọng nói. Đổi cài đặt là có tác dụng ngay, không cần khởi động lại.\n7. Miễn phí, riêng tư, gõ thử được ngay trên web. Không quảng cáo, không gửi dữ liệu gõ phím đi đâu. Trang landing page có ô gõ thử chạy đúng bộ gõ thật, kèm ô dán dòng phím cho người dùng điện thoại. Bản Windows và macOS chưa có chữ ký số, nên máy sẽ cảnh báo khi cài.",
+    "url": "https://facebook.com/groups/aiartworksvn/permalink/4641644429381738/",
+    "image": null,
+    "source": "AI Artworks VN"
+  },
+  {
+    "ts": "2026-12-04T17:29:29+07:00",
+    "flow": "facebook",
+    "category": "Bảng tin cư dân",
+    "title": "Bánh đa, bún khô sợi nhỏ Thái Bình 35k/kg",
+    "summary": "Một sạp trong chợ khu bán bánh đa, bún khô sợi nhỏ Thái Bình: 35k/kg, 68k/2kg.",
+    "content": "Một sạp trong chợ khu bán bánh đa, bún khô sợi nhỏ Thái Bình.\nGiá 35k/kg, 68k/2kg. Sợi nhỏ như sợi tăm, ăn cuốn.\nThông tin liên hệ của người bán nằm trong bài gốc tại group Chợ cư dân.",
+    "url": "https://facebook.com/groups/1770535389850168/permalink/4807530969483913/",
+    "image": null,
+    "source": "Chợ cư dân"
+  },
+  {
+    "ts": "2026-12-04T17:28:31+07:00",
+    "flow": "facebook",
+    "category": "Bảng tin cư dân",
+    "title": "Ngao 2 cùi to 100k/0,5kg, 200k/kg",
+    "summary": "Một sạp hải sản trong chợ khu bán ngao 2 cùi to, sủi sạch sạn cát: 100k/0,5kg, 200k/kg; ship từ 0,5kg kèm sả; hấp, nướng mỡ hành, hấp thái, nấu canh đều ngon ngọt. Miễn ship Gemek 1-2, Vinsmart, khu vực An Khánh và Tây Mỗ.",
+    "content": "Một sạp hải sản trong chợ khu bán ngao 2 cùi to, sủi sạch sạn cát.\nHấp, nướng mỡ hành, hấp thái, nấu canh siêu ngon ngọt. Ship từ 0,5kg kèm sả để các bác về hấp.\nGiá 100k/0,5kg, 200k/kg. Miễn ship Gemek 1-2, Vinsmart, khu vực An Khánh và Tây Mỗ.\nThông tin liên hệ của người bán nằm trong bài gốc tại group Chợ cư dân.",
+    "url": "https://facebook.com/groups/1770535389850168/permalink/4807529999484010/",
+    "image": null,
+    "source": "Chợ cư dân"
+  },
+  {
+    "ts": "2026-12-04T17:28:05+07:00",
+    "flow": "facebook",
+    "category": "Bảng tin cư dân",
+    "title": "Mít chín 25k/kg, bóc múi 50k/kg",
+    "summary": "Một sạp trong chợ khu bán mít chín: 25k/kg, bóc múi 50k/kg, ship trong buổi chiều.",
+    "content": "Một sạp trong chợ khu bán mít chín.\nGiá 25k/kg; bóc múi 50k/kg. Ship trong buổi chiều.\nThông tin liên hệ của người bán nằm trong bài gốc tại group Chợ cư dân.",
+    "url": "https://facebook.com/groups/1770535389850168/permalink/4807529276150749/",
+    "image": null,
+    "source": "Chợ cư dân"
+  },
+  {
+    "ts": "2026-12-04T17:27:41+07:00",
+    "flow": "facebook",
+    "category": "Bảng tin cư dân",
+    "title": "Quýt hương xả lỗ 70k/2kg",
+    "summary": "Một sạp trong chợ khu xả lỗ quýt hương: 70k/2kg, quýt ngọt và thơm.",
+    "content": "Một sạp trong chợ khu xả lỗ quýt hương.\nGiá sale 70k/2kg. Quýt hương ngọt và thơm.\nThông tin liên hệ của người bán nằm trong bài gốc tại group Chợ cư dân.",
+    "url": "https://facebook.com/groups/1770535389850168/permalink/4807528699484140/",
+    "image": null,
+    "source": "Chợ cư dân"
+  },
+  {
+    "ts": "2026-12-04T17:27:21+07:00",
+    "flow": "facebook",
+    "category": "Bảng tin cư dân",
+    "title": "Nộm tai xoài 55k/suất, nem Giao Thủy 45k/nắm — còn 10 suất",
+    "summary": "Một sạp trong chợ khu bán đồ ăn tối: nộm tai xoài 55k/suất 2 lạng (kèm bánh đa, rau thơm cuốn), nem Giao Thủy 45k/nắm 2 lạng; còn 10 suất nộm và 10 nắm nem, ship luôn trong tối nay.",
+    "content": "Một sạp trong chợ khu bán đồ ăn tối, còn 10 suất nộm tai xoài và 10 nắm nem Giao Thủy.\nNộm tai xoài: 55k/suất 2 lạng, có kèm bánh đa rau thơm cuốn. Nem Giao Thủy: 45k/nắm 2 lạng. Ship luôn trong tối nay.\nThông tin liên hệ của người bán nằm trong bài gốc tại group Chợ cư dân.",
+    "url": "https://facebook.com/groups/1770535389850168/permalink/4807528406150836/",
+    "image": null,
+    "source": "Chợ cư dân"
+  },
+  {
+    "ts": "2026-12-04T17:26:11+07:00",
+    "flow": "facebook",
+    "category": "Bảng tin cư dân",
+    "title": "Gà nướng muối ớt ăn tối sẵn ship: 220k/set đầy đủ",
+    "summary": "Một sạp trong chợ khu bán gà nướng muối ớt ăn tối, sẵn ship: 220k/set đầy đủ (tặng xôi, bánh bao, dưa chuột), nửa con 110k/set; nhận đơn từ bây giờ, ưu tiên ship trước cho người đặt sớm.",
+    "content": "Một sạp trong chợ khu bán gà nướng muối ớt ăn tối, sẵn ship.\nGiá 220k/set đầy đủ, tặng xôi, bánh bao và dưa chuột. Nửa con 110k/set.\nSạp nhận đơn từ bây giờ, ưu tiên ship trước cho người đặt sớm; nhận đặt tiệc, liên hoan, sinh nhật, gia đình.\nThông tin liên hệ của người bán nằm trong bài gốc tại group Chợ cư dân.",
+    "url": "https://facebook.com/groups/1770535389850168/permalink/4807526999484310/",
+    "image": null,
+    "source": "Chợ cư dân"
+  },
+  {
     "ts": "2026-12-04T09:06:00+07:00",
     "flow": "internet",
     "category": "AI & Công nghệ",
@@ -3188,115 +3298,5 @@
     "url": "https://facebook.com/groups/kosocho/permalink/2912249372517463/",
     "image": null,
     "source": "Kosocho"
-  },
-  {
-    "ts": "2026-12-01T22:18:00+07:00",
-    "flow": "facebook",
-    "category": "Facebook",
-    "title": "Alibaba chính thức công khai bộ AI agent 55.700 sao: hệ thống duyệt code tự động chuẩn doanh nghiệp",
-    "summary": "Alibaba chính thức công khai bộ AI agent đạt 55.700 sao: hệ thống duyệt code tự động chuẩn doanh nghiệp, miễn phí hoàn toàn, được giới thiệu là công cụ đáng thử để làm nội dung phân tích sâu về AI.",
-    "content": "Alibaba chính thức công khai bộ AI agent 55.700 sao.\nĐây là hệ thống duyệt code tự động chuẩn doanh nghiệp, miễn phí hoàn toàn. Bài đăng giới thiệu đây là công cụ đáng thử để làm video phân tích sâu về AI, thay vì chỉ review các chatbot thông thường.\nBài đăng nhận 29 tương tác và 3 bình luận.",
-    "url": "https://facebook.com/groups/aiartworksvn/permalink/4637988606413987/",
-    "image": null,
-    "source": "AI Artworks VN"
-  },
-  {
-    "ts": "2026-12-01T21:14:22+07:00",
-    "flow": "facebook",
-    "category": "Facebook",
-    "title": "Dự án bộ Office miễn phí 125MB cho người Việt, hứa công bố link tải và mã nguồn mở vào ngày mai",
-    "summary": "Một thành viên giới thiệu dự án bộ phần mềm văn phòng miễn phí cho người Việt: bộ cài 125MB, hỗ trợ Windows/macOS/Linux, chạy trực tiếp trên máy không lưu đám mây, không thu thập dữ liệu, miễn phí vĩnh viễn không quảng cáo không tài khoản; tác giả hứa công bố link tải và mã nguồn mở trên GitHub vào ngày mai.",
-    "content": "Một thành viên giới thiệu dự án bộ phần mềm văn phòng miễn phí cho người Việt, với tuyên bố 'đặt dấu chấm hết cho kỷ nguyên chảy máu hàng tỷ đô la ngoại tệ'.\nTheo tác giả, bộ cài gói gọn trong đúng 125MB, hỗ trợ đầy đủ Windows, macOS và Linux; chạy trực tiếp trên máy, không ép lưu lên đám mây, không thu thập dữ liệu ngầm; giao diện tối giản, miễn phí vĩnh viễn, không quảng cáo, không tài khoản.\nTác giả tính toán chi phí bản quyền Microsoft Office tại Việt Nam: với khoảng 19,5 triệu máy tính có nhu cầu (18,5 triệu máy Windows và 1 triệu máy MacBook), mua đứt bản quyền vĩnh viễn tốn khoảng 122.200 tỷ đồng (tương đương ~4,8 tỷ USD), còn trả phí thuê bao Microsoft 365 tốn khoảng 37.050 tỷ đồng/năm (tương đương ~1,45 tỷ USD mỗi năm). Các con số này là tính toán của tác giả bài đăng.\nTrước khi tung ra đường link tải, tác giả cho biết sẽ công bố chính thức vào ngày mai, kèm mã nguồn mở trên GitHub.\nBài đăng nhận 624 tương tác và 283 bình luận.",
-    "url": "https://facebook.com/groups/aiartworksvn/permalink/4637910583088456/",
-    "image": null,
-    "source": "AI Artworks VN"
-  },
-  {
-    "ts": "2026-12-01T21:12:53+07:00",
-    "flow": "facebook",
-    "category": "Facebook",
-    "title": "Ảnh chế 'Bảng tuần hoàn Gemini': Google đặt tên model theo nguyên tố hóa học",
-    "summary": "Ảnh chế 'Bảng tuần hoàn Gemini' nhận 521 tương tác: cộng đồng đùa rằng Google đã tính tới chuyện đặt tên đủ model theo 88 nguyên tố hóa học — các model Gemini hiện tại mang tên Argon, Carbon, Hydrogen, Krypton, Neon...",
-    "content": "Một ảnh chế 'Bảng tuần hoàn Gemini' (The Periodic Table of Gemini) đang được chia sẻ trong group.\nCộng đồng đùa rằng Google đã tính tới chuyện đặt tên đủ model theo 88 nguyên tố hóa học: các model Gemini hiện tại mang tên Argon, Carbon, Hydrogen, Krypton, Neon...\nBài đăng nhận 521 tương tác và 38 bình luận.",
-    "url": "https://facebook.com/groups/aiartworksvn/permalink/4637908866421961/",
-    "image": null,
-    "source": "AI Artworks VN"
-  },
-  {
-    "ts": "2026-12-02T08:29:43+07:00",
-    "flow": "facebook",
-    "category": "Bảng tin cư dân",
-    "title": "Gà trống/mái 105.000đ/kg, ngan dé 189.000đ/con, hỗ trợ làm sạch",
-    "summary": "Một sạp trong chợ khu bán gà trống/mái 105k/1kg lông, hỗ trợ làm sạch, xát muối, trả đủ tim gan lòng mề; gà trống 2,5–3kg/con, gà mái 1,9–2,2kg/con. Ngan dé cái có 5 con, 189k/1 con, làm sạch 2–2,1kg/con.",
-    "content": "Một sạp trong chợ khu bán gà trống và gà mái 105k/1kg lông, hỗ trợ làm sạch, xát muối, trả đủ tim gan lòng mề.\nGà trống 2,5–3kg/1 con cả lông; gà mái 1,9–2,2kg/1 con.\nNgan dé cái có 5 con, 189k/1 con, đã hỗ trợ làm sạch 2–2,1kg/1 con, về chỉ việc nấu.\nSẵn ship trong khu.\nThông tin liên hệ nằm trong bài gốc tại group.",
-    "url": "https://facebook.com/groups/1770535389850168/permalink/4803937573176586/",
-    "image": null,
-    "source": "Chợ cư dân"
-  },
-  {
-    "ts": "2026-12-02T08:25:32+07:00",
-    "flow": "facebook",
-    "category": "Bảng tin cư dân",
-    "title": "Cơm nhà ngày rét: combo 100.000–120.000đ, canh ốc chuối đậu 50.000đ/hộp, cá kho 70.000–80.000đ/khúc",
-    "summary": "Một bếp ăn trong khu phục vụ cả trưa và chiều, đồ nhà làm: combo 100k (7 nem rán + 1 hộp canh ốc chuối đậu, hoặc 2 lạng nem tai + 1 hộp canh, hoặc 2,5 lạng chả lá lốt + 1 hộp canh), combo 120k (1 hộp canh + 10 nem rán, hoặc 1 khúc cá kho + 1 hộp canh); cá kho riềng chuối xanh 70–80k/khúc, canh ốc chuối đậu thịt ba chỉ 50k/hộp.",
-    "content": "Một bếp ăn trong khu phục vụ cả trưa và chiều, đồ nhà làm sạch sẽ, nóng hổi, chuẩn vị cơm nhà.\nCombo 100k: 7 chiếc nem rán + 1 hộp canh ốc chuối đậu; hoặc 2 lạng nem tai + 1 hộp canh ốc chuối đậu; hoặc 2,5 lạng chả lá lốt + 1 hộp canh ốc chuối đậu.\nCombo 120k: 1 hộp canh ốc chuối đậu + 10 chiếc nem rán; hoặc 1 khúc cá kho + 1 hộp canh ốc chuối đậu.\nMenu hôm nay: cá kho riềng chuối xanh 70–80k/khúc tùy khúc; canh ốc chuối đậu thịt ba chỉ 50k/hộp; nem rán 70k/chục (kèm nước chấm); nem tai 25k/lạng; chả lá lốt 20k/lạng; giò ép 25k/lạng; nem ngọt 8k/cái; xúc xích 10k/cái; lạc rang 20k/túi hơn 2 lạng.\nMiễn ship quanh An Thượng; An Khánh – Vin Smart City đơn từ 100k ship 5k, dưới 100k ship 10k.\nThông tin liên hệ nằm trong bài gốc tại group.",
-    "url": "https://facebook.com/groups/1770535389850168/permalink/4803933396510337/",
-    "image": null,
-    "source": "Chợ cư dân"
-  },
-  {
-    "ts": "2026-12-02T08:19:32+07:00",
-    "flow": "facebook",
-    "category": "Bảng tin cư dân",
-    "title": "Vịt cỏ Vân Đình 155.000đ/con, thịt sạch 1,6–1,7kg",
-    "summary": "Một cư dân bán vịt cỏ Vân Đình (Thanh Oai), 155k/1 con đã thịt sạch, nặng 1,6–1,7kg; vịt nạc, không có mỡ.",
-    "content": "Một cư dân bán đàn vịt cỏ Vân Đình (Thanh Oai), 155k/1 con đã thịt sạch, nặng 1,6–1,7kg.\nVịt nạc, không có mỡ; bác nào từng ăn vịt nhà này nuôi thì biết vị ngon.\nShip trong khu.\nThông tin liên hệ nằm trong bài gốc tại group.",
-    "url": "https://facebook.com/groups/1770535389850168/permalink/4803928029844207/",
-    "image": null,
-    "source": "Chợ cư dân"
-  },
-  {
-    "ts": "2026-12-02T08:26:52+07:00",
-    "flow": "facebook",
-    "category": "Bảng tin cư dân",
-    "title": "Yến tinh chế cho bé sale 250.000đ/set 10 viên, tặng thêm 2 viên",
-    "summary": "Một sạp trong chợ khu sale yến tinh chế baby cho các bạn nhỏ: 300k/set 10 viên, sale còn 250k/set, tặng thêm 2 viên (hoặc tặng hũ chưng), tặng tiếp đường phèn và táo đỏ chưng cùng.",
-    "content": "Một sạp trong chợ khu sale yến tinh chế baby dành cho các bạn nhỏ.\nGiá 300k/1 set 10 viên, sale còn 250k/1 set 10 viên, tặng thêm 2 viên (hoặc tặng hũ chưng), tặng tiếp đường phèn và táo đỏ chưng cùng.\nYến tinh chế khô, nở nhiều, để được thoải mái.\nThông tin liên hệ nằm trong bài gốc tại group.",
-    "url": "https://facebook.com/groups/1770535389850168/permalink/4803934873176856/",
-    "image": null,
-    "source": "Chợ cư dân"
-  },
-  {
-    "ts": "2026-12-02T08:23:03+07:00",
-    "flow": "facebook",
-    "category": "Bảng tin cư dân",
-    "title": "Hoa tươi thứ Tư: ly vàng 75.000đ/5 cành, đơn đỏ Ý 59.000đ/10 cành, hướng dương 49.000đ/10 bông",
-    "summary": "Một shop hoa trong khu gửi list hoa tươi thứ Tư: ly vàng nhọn thơm 5 tai 75k/5 cành; đơn đỏ Ý (đỏ nhung) 59k/10 cành to đẹp; hướng dương 49k/10 bông; hồng chùm Sophia 58k/bó; thạch thảo tím 39k/set 3 bó nhỏ; phăng hồng, phăng mix màu 42k/bó 18–20 bông. Freeship.",
-    "content": "Một shop hoa trong khu gửi list hoa tươi thứ Tư.\nLy vàng nhọn thơm 5 tai: 75k/5 cành. Đơn đỏ Ý (đỏ nhung): 59k/10 cành to đẹp. Hướng dương: 49k/10 bông. Hồng chùm Sophia: 58k/bó. Thạch thảo tím: 39k/set 3 bó nhỏ. Phăng hồng, phăng mix màu: 42k/bó 18–20 bông.\nFreeship.\nThông tin liên hệ nằm trong bài gốc tại group.",
-    "url": "https://facebook.com/groups/1770535389850168/permalink/4803930879843922/",
-    "image": null,
-    "source": "Chợ cư dân"
-  },
-  {
-    "ts": "2026-12-02T08:29:33+07:00",
-    "flow": "facebook",
-    "category": "Bảng tin cư dân",
-    "title": "Cho thuê chung cư An Khánh: 2PN từ 7 triệu/tháng, 3PN từ 10,5 triệu/tháng",
-    "summary": "Một môi giới đăng quỹ căn cho thuê khu An Khánh (Gemek 1, Gemek 2, Thăng Long Victory T1–T4, 18T–32T The Golden An Khánh), cập nhật hằng ngày. Căn 2PN: 7–9,5 triệu/tháng tùy diện tích 55–79m² và nội thất; căn 3PN: 10,5–12 triệu/tháng. Đây là tin cho thuê, không phải rao bán.",
-    "content": "Một môi giới đăng quỹ căn cho thuê khu An Khánh (Gemek 1, Gemek 2, Thăng Long Victory T1–T4, 18T–32T The Golden An Khánh), cập nhật hằng ngày.\nCăn 2 phòng ngủ: 7–9,5 triệu/tháng tùy diện tích (55–79m²) và nội thất (đồ cơ bản hoặc full đồ), vào ở luôn hoặc theo lịch cụ thể từng căn; ví dụ 7 triệu cho Gemek 1 68m² đủ đồ, 7,5–8,5 triệu cho 18T/32T The Golden An Khánh 66m², 9 triệu cho Gemek 2 66m² full đồ, 9,5 triệu cho Gemek 2 66m² đồ cơ bản.\nCăn 3 phòng ngủ: 10,5–12 triệu/tháng (Gemek 1 83m² full đồ đẹp, Thăng Long Capital 96,8m² full đồ).\nĐây là tin cho thuê, không phải rao bán.\nThông tin liên hệ nằm trong bài gốc tại group.",
-    "url": "https://facebook.com/groups/1770535389850168/permalink/4803937446509932/",
-    "image": null,
-    "source": "Chợ cư dân"
-  },
-  {
-    "ts": "2026-12-02T07:00:00+07:00",
-    "flow": "internet",
-    "category": "AI & Công nghệ",
-    "title": "Amazon ra mắt Ergo: model open-weights 1,1 nghìn tỷ tham số, chạy hơn 400 token/giây",
-    "summary": "Amazon công bố Ergo tại re:Invent ngày 1/12 — model mã nguồn mở chuyên coding và agent dài hơi, 1,1 nghìn tỷ tham số (MoE, 55B active), chạy hơn 400 token/giây trên Bedrock với chip Trainium3, bản Turbo lên 2.200 token/giây; giá $1/$3 mỗi triệu token.",
-    "content": "Amazon đã ra mắt Ergo tại hội nghị re:Invent ngày 1/12 — model open-weights đầu tiên do hãng tự xây từ đầu, chuyên cho lập trình và các tác vụ agent kéo dài.\nErgo là model mixture-of-experts với 1,1 nghìn tỷ tham số (55 tỷ active mỗi token), cửa sổ ngữ cảnh 1 triệu token, đầu ra tối đa 128.000 token. Trên Bedrock, model chạy hơn 400 token/giây nhờ chip Trainium3; chế độ Turbo trên hệ thống Trainium3SR mới đạt 2.200 token/giây (bản preview giới hạn). Giá: $1 mỗi triệu token đầu vào, $3 mỗi triệu token đầu ra, $0,03 cho cached input — và không lưu trữ dữ liệu người dùng.\nĐiểm số do Amazon tự công bố: 74,2% DeepSWE, 31,5% FrontierSWE v2, 46,2% Terminal-Bench 4.0 — vẫn thua Kimi K3.1 Pro ở một số bài kiểm tra công khai. Trọng số tải về được qua Hugging Face (626 GB bản MXFP4), hỗ trợ SGLang và vLLM ngay từ ngày đầu, theo giấy phép Amazon Ergo Open-Weights License.",
-    "url": "https://venturebeat.com/technology/amazon-debuts-open-weights-ai-model-ergo-running-at-up-to-2-200-tokens-per-second-on-its-trainium-chips",
-    "image": null,
-    "source": "VentureBeat"
   }
 ]
