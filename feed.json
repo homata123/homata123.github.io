@@ -1,5 +1,60 @@
 [
   {
+    "ts": "2026-12-03T01:16:00+07:00",
+    "flow": "internet",
+    "category": "AI & Công nghệ",
+    "title": "Claude của Anthropic tuyên bố giải bài toán không gian con bất biến trên không gian Hilbert",
+    "summary": "Bài báo 5 trang ký tên \"Claude, Anthropic\" (2/12) dựng một toán tử bị chặn trên ℓ² chỉ có hai không gian con bất biến đóng tầm thường, kèm bản formal hóa Lean 4 đã qua kiểm tra máy — nhưng chưa qua peer review và chưa có chuyên gia độc lập xác nhận.",
+    "content": "Ngày 2/12, Anthropic công bố bài báo 5 trang \"A counterexample to the invariant subspace problem on ℓ²\", ký tên \"Claude, Anthropic\". Bài báo khẳng định tồn tại một toán tử bị chặn trên không gian Hilbert ℓ² mà chỉ có hai không gian con bất biến đóng tầm thường là điểm 0 và toàn bộ không gian — tức đáp án cho bài toán không gian con bất biến nổi tiếng là \"không\".\nTheo bài báo, chứng minh do một mô hình nghiên cứu nội bộ của Claude tạo ra ngày 14/11/2026; các nhà nghiên cứu của Anthropic đã đọc và cùng Claude hoàn thiện cách trình bày. Chứng minh đi kèm bản formal hóa Lean 4 khoảng 3.640 dòng, chỉ dùng 3 tiên đề chuẩn của Lean, và đã qua kiểm tra máy.\nTrạng thái xác minh: đây mới là tuyên bố, chưa phải kết quả đã được chấp nhận. Chưa qua peer review, chưa có chuyên gia lý thuyết toán tử nào xác nhận công khai, và kết quả mâu thuẫn với preprint của Per Enflo (2023) khẳng định đáp án ngược lại. Cần chờ giới chuyên môn rà soát — tương tự cách tiếp cận thận trọng với tuyên bố Riemann trước đây.",
+    "url": "https://interestingengineering.com/culture/claude-counterexample-hilbert-space-invariant-subspace-problem",
+    "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Claude-solves-math-problem.jpg",
+    "source": "Interesting Engineering"
+  },
+  {
+    "ts": "2026-12-03T22:57:00+07:00",
+    "flow": "internet",
+    "category": "AI & Công nghệ",
+    "title": "Ai2 ra mắt Molmo 3: mô hình vision-language mở hiểu không gian 3D",
+    "summary": "Molmo 3 (4B/8B, Apache 2.0) ước lượng độ sâu, hướng bề mặt và định vị đa góc nhìn trong một kiến trúc; bản 8B đạt 83,0 điểm Depth-Eval, vượt Gemini 4 Argon (62,0) — nhưng code huấn luyện và dữ liệu mới vẫn chưa công bố.",
+    "content": "Ngày 3/12, Allen Institute for AI (Ai2) công bố Molmo 3, họ mô hình vision-language mở ở hai kích cỡ 4B và 8B, được thiết kế để hiểu không gian 3D: ước lượng độ sâu, hướng bề mặt, định vị cùng một điểm qua nhiều góc nhìn (kể cả khi bị che khuất) và phân đoạn vật thể.\nTrên các benchmark do Ai2 xây dựng, Molmo 3 8B đạt 83,0 điểm Depth-Eval so với 62,0 của Gemini 4 Argon, và vượt GPT-6 Astra cùng chuyên gia Metric3D v2 ở một số hạng mục bề mặt. Trọng số mở theo giấy phép Apache 2.0, chạy được trên GPU 16 GB (bản 4B) và 24 GB (bản 8B).\nLưu ý: phần \"mở\" có dấu sao — code huấn luyện và 11 bộ dữ liệu mới vẫn ghi \"sắp ra mắt\", một số dữ liệu huấn luyện của bên thứ ba chỉ cho phép dùng học thuật/phi thương mại, và điểm số do chính Ai2 tự đo, chưa có đội độc lập tái kiểm chứng. Đây là bản phát hành cuối trong chuỗi bốn bản \"Beyond the Model\" của Ai2.",
+    "url": "https://www.unite.ai/ai2-releases-open-weight-molmo-3-for-3d-vision-and-spatial-reasoning/",
+    "image": "https://www.unite.ai/wp-content/uploads/2026/12/ai2-releases-open-weight-molmo-3-for-3d-vision-and-spatial-reasoning.jpg",
+    "source": "Unite.AI"
+  },
+  {
+    "ts": "2026-12-03T22:01:00+07:00",
+    "flow": "internet",
+    "category": "AI & Công nghệ",
+    "title": "Meta bắt đầu bán Muse Charm giá 299 USD — thiết bị chuyên dụng đầu tiên cho trợ lý Muse",
+    "summary": "Muse Charm — thiết bị bỏ túi cho trợ lý AI Muse với màn hình OLED 2 inch, cảm biến vân tay, camera trước 5MP/sau 9MP, pin 24 giờ, kèm 12 tháng 5G Verizon — mở bán tại Meta Lab từ 3/12.",
+    "content": "Meta bắt đầu bán Muse Charm, thiết bị chuyên dụng đầu tiên cho trợ lý AI Muse, với giá 299 USD từ ngày 3/12 tại các cửa hàng Meta Lab; người dùng cũng có thể đặt hàng ngay qua ứng dụng Muse.\nThiết bị có màn hình cảm ứng OLED khoảng 2 inch, nút cảm biến vân tay, camera trước 5 megapixel và camera sau 9 megapixel, Wi-Fi và Bluetooth, modem 5G tích hợp kèm 12 tháng dịch vụ Verizon, thời lượng pin tới 24 giờ và chuẩn chống nước/bụi IP54. Thiết kế dạng móc khóa, có dây đeo đi kèm, vỏ trong suốt để lộ mạch bên trong.\nMuse Charm được giới thiệu lần đầu tại Meta Connect ngày 23/9/2026 và được định vị cho các tương tác ngắn bằng giọng nói với Muse mà không cần mở điện thoại. Thiết bị không thực hiện cuộc gọi điện thoại thông thường.",
+    "url": "https://www.reuters.com/technology/meta-starts-selling-299-muse-charm-ai-device-2026-12-03/",
+    "image": null,
+    "source": "Reuters"
+  },
+  {
+    "ts": "2026-12-03T22:18:00+07:00",
+    "flow": "internet",
+    "category": "Bảo mật",
+    "title": "Lỗ hổng Acronis Backup plugin CVE-2026-87887 đang bị khai thác ngoài thực tế",
+    "summary": "Lỗi phân quyền sai (CVSS 7.5) trong plugin sao lưu Acronis cho cPanel & WHM và Plesk cho phép đọc thông tin nhạy cảm không cần đăng nhập; Acronis xác nhận đã bị khai thác, CISA đưa vào KEV ngày 3/12.",
+    "content": "Ngày 3/12, Acronis công bố khuyến cáo SEC-12645 cho CVE-2026-87887, lỗi rò rỉ thông tin nhạy cảm do phân quyền không đúng (CVSS 7.5) trong Acronis Backup plugin cho cPanel & WHM và Acronis Backup extension cho Plesk trên Linux. Lỗi cho phép kẻ tấn công qua mạng đọc dữ liệu nhạy cảm mà không cần tài khoản hay tương tác người dùng.\nAcronis xác nhận: \"Exploitation of this vulnerability has been detected in the wild in limited, targeted attacks\" — đã phát hiện khai thác ngoài thực tế trong các cuộc tấn công có chủ đích giới hạn nhằm vào plugin cPanel & WHM. Cùng ngày, CISA đưa lỗ hổng vào danh mục Known Exploited Vulnerabilities (KEV), hạn vá cho cơ quan liên bang Mỹ là 17/12.\nBản vá: plugin cPanel & WHM lên bản 1.9.3.1031, extension Plesk lên 1.8.12.659. Người dùng bản 1.9.4 cần lưu ý: Acronis vẫn đang chuẩn bị bản vá cho nhánh này.",
+    "url": "https://securityonline.info/acronis-backup-plugin-cve-2026-87887-exploited/",
+    "image": "https://securityonline.info/wp-content/uploads/2026/12/acronis-backup-plugin-cpanel-whm-plesk-cve-2026-87887-exploited.webp",
+    "source": "SecurityOnline.info"
+  },
+  {
+    "ts": "2026-12-04T10:00:00+07:00",
+    "flow": "internet",
+    "category": "Bảo mật",
+    "title": "CubeCart 6.8.7 vá lỗ hổng RCE chưa đăng nhập đang bị khai thác",
+    "summary": "GHSA-86w8-pwv3-4vph (critical) cho phép khách chưa đăng nhập chạy lệnh trên máy chủ cửa hàng CubeCart 6.6.0–6.8.6; đã có vụ tấn công ngày 2/12 — nâng cấp lên 6.8.7 ngay.",
+    "content": "Ngày 2/12, CubeCart phát hành bản 6.8.7 để vá ba lỗ hổng, trong đó có một lỗi critical đã bị khai thác ngoài thực tế: GHSA-86w8-pwv3-4vph, lỗi thực thi mã từ xa chưa cần đăng nhập, ảnh hưởng các bản 6.6.0–6.8.6.\nTheo khuyến cáo, đã ghi nhận vụ tấn công ngày 2/12 vào một cửa hàng chạy 6.7.5: kẻ tấn công thay đổi thiết lập bản quyền của cửa hàng, chạy lệnh trên máy chủ, cài webshell vào thư mục ảnh rồi khôi phục lại văn bản gốc để che giấu.\nCùng bản vá còn sửa một lỗi SQL injection chưa đăng nhập ở tìm kiếm cửa hàng (GHSA-jfqc-r63w-28cp, CVSS 7.5) và một lỗi yếu ở khóa truy cập tải xuống kỹ thuật số. Các lỗ hổng này chưa có mã CVE và chưa vào danh mục KEV của CISA. Chủ shop tự host CubeCart cần nâng cấp lên 6.8.7 ngay và sao lưu đầy đủ trước khi cập nhật.",
+    "url": "https://www.rescana.com/post/cubecart-6-8-7-fixes-exploited-unauthenticated-rce-ghsa-86w8-pwv3-4vph-update-now",
+    "image": "https://www.rescana.com/post/img/cubecart-6-8-7-fixes-exploited-unauthenticated-rce-ghsa-86w8-pwv3-4vph-update-now-cover-v1.png",
+    "source": "Rescana"
+  },
+  {
     "ts": "2026-12-04T08:15:52+07:00",
     "flow": "facebook",
     "category": "Facebook",
@@ -3243,60 +3298,5 @@
     "url": "https://facebook.com/groups/vgu.tech.alumni/permalink/1522689076434268/",
     "image": null,
     "source": "VGU Tech Alumni"
-  },
-  {
-    "ts": "2026-12-01T17:47:09+07:00",
-    "flow": "facebook",
-    "category": "Facebook",
-    "title": "Ba lớp độc lập cho Skill: tách Vai trò/Giao tiếp, Quy trình và Kho dữ liệu tĩnh",
-    "summary": "Bài chia sẻ kinh nghiệm đóng gói quy trình cho AI: đừng nhồi mọi thứ vào một file hướng dẫn duy nhất mà tách Skill ra ba lớp độc lập — Vai trò và Giao tiếp, Quy trình xử lý, Kho dữ liệu tĩnh — vì ba thứ có tốc độ thay đổi khác nhau; tách ra thì một bộ quy trình chuẩn dùng lại được cho nhiều dự án, thêm dữ liệu mới chỉ cần mở đúng tệp phụ trợ.",
-    "content": "Bài chia sẻ kinh nghiệm đóng gói quy trình cho AI trong group VGU Tech Alumni.\nLúc mới tập đóng gói quy trình cho AI, rất dễ mắc phải: có bao nhiêu quy tắc, dữ liệu dự án, ví dụ mẫu hay bảng theo dõi công việc đều nhồi hết vào đúng một file hướng dẫn duy nhất. Ban đầu nhìn rất gọn, nhưng càng cập nhật thêm, chính file đó lại làm AI chạy chệch choạc — nhớ được giọng điệu thì quên mất bước kiểm tra, còn mình mỗi lần muốn thêm vài dòng dữ liệu mới lại loay hoay sợ sửa nhầm làm lệch luôn phần quy trình.\nVấn đề không nằm ở việc file dài hay ngắn, mà ở chỗ đang nhét những thứ có tốc độ thay đổi khác nhau vào cùng một rổ. Cách giao tiếp có thể nhiều tháng mới chỉnh nhẹ; khung quy trình xử lý cần đứng yên để giữ mặt bằng chất lượng; còn dữ liệu dự án, ghi chú thực tế hay sổ theo dõi công việc thì biến động gần như mỗi ngày. Gộp chung cả ba vào một chỗ thì sửa dữ liệu cũng chạm vào quy trình, mà AI thì phải vác cả khối chữ nặng nề dù nhiều khi chỉ cần tra đúng một mẩu thông tin.\nCách giúp hệ thống nhẹ hẳn đầu óc là tách một Skill ra làm ba lớp độc lập:\nLớp một là Vai trò và Giao tiếp — chỉ quy định cách AI tương tác, xưng hô ở vòng ngoài.\nLớp hai là Quy trình xử lý — chỉ chứa thuần khung làm việc: đầu vào nhận gì, đi qua mấy bước, tiêu chuẩn đầu ra ra sao, tuyệt đối không chôn cứng dữ liệu của riêng dự án nào vào đây.\nLớp ba là Kho dữ liệu tĩnh — tách hẳn ra các tệp phụ trợ riêng như hồ sơ dự án, kho ghi chú thực tế hay sổ nhật ký công việc; làm cho đầu việc nào thì lớp Quy trình chỉ việc gọi đúng tệp dữ liệu của đầu việc đó lên đối chiếu.\nTách được như vậy thì một bộ quy trình chuẩn có thể lắp qua lắp lại cho nhiều dự án song song mà không phải viết lại từ đầu, còn lúc cần nạp thêm dữ liệu mới cũng chỉ mở đúng tệp phụ trợ ra bổ sung.\nTác giả kết luận: làm việc lâu với AI mới thấy, bí quyết giúp nó chạy ổn định ít khi nằm ở việc nhồi thêm chữ cho thật dày, mà nằm ở cách cấu trúc rõ ràng: dữ liệu ra dữ liệu, quy trình ra quy trình.",
-    "url": "https://facebook.com/groups/vgu.tech.alumni/permalink/1522653779771131/",
-    "image": null,
-    "source": "VGU Tech Alumni"
-  },
-  {
-    "ts": "2026-12-01T20:25:46+07:00",
-    "flow": "facebook",
-    "category": "Bảng tin cư dân",
-    "title": "Giò sạch nhà làm 170.000đ/kg, giao 5h30 sáng mai",
-    "summary": "Một sạp trong chợ khu làm giò sạch nhà làm, giao 5h30 sáng mai: 170k/1 cây 1kg, 90k/0,5kg; 100% thủ công, không pha độn; giao sáng sớm để ăn sáng, ăn trưa hay tối đều được, hợp làm phở cuốn, cơm chiên hay kẹp bánh mỳ.",
-    "content": "Một sạp trong chợ khu làm giò sạch nhà làm, giao 5h30 sáng mai.\nGiá 170k/1 cây 1kg, 90k/0,5kg. Thịt tăng nên sạp xin phép tăng thêm 5k để bà có thêm tí công; giò ngon, sạch sẽ vệ sinh, 100% nhà làm thủ công, đảm bảo không pha độn gì.\nSạp giao sáng sớm mai từ 5h30, để ăn sáng, ăn trưa hay tối đều được; mùa này mà làm phở cuốn hay cơm chiên, kẹp bánh mỳ thì hết ý.\nThông tin liên hệ nằm trong bài gốc tại group.",
-    "url": "https://facebook.com/groups/1770535389850168/permalink/4803238256579851/",
-    "image": null,
-    "source": "Chợ cư dân"
-  },
-  {
-    "ts": "2026-12-01T20:24:49+07:00",
-    "flow": "facebook",
-    "category": "Bảng tin cư dân",
-    "title": "Mẹt gà, mẹt lợn và các loại lẩu 450.000–850.000đ, đặt là ship, gọi là có",
-    "summary": "Một sạp trong chợ khu nhận làm mẹt gà, mẹt lợn, lẩu chó, lẩu mèo, lẩu trâu, lẩu ngựa (thắng cố), lẩu gà, lẩu thập cẩm: giá 450k–850k tùy lượng người ăn (2 người, 3 người hay nhiều người đều nhận); cam kết đồ tươi, nói không với đông lạnh, ship tận nơi nóng hổi.",
-    "content": "Một sạp trong chợ khu nhận làm mẹt và lẩu, đặt là ship, gọi là có liền.\nGiá chỉ 450k–850k tùy theo lượng người ăn; 2 người, 3 người hay nhiều người sạp đều nhận làm hết.\nCác món: mẹt gà, mẹt lợn, lẩu chó, lẩu mèo, lẩu trâu, lẩu ngựa (thắng cố), lẩu gà, lẩu thập cẩm.\nSạp cam kết đồ tươi, nói không với đông lạnh; ship tận nơi, nóng hổi và đầy đủ.\nThông tin liên hệ nằm trong bài gốc tại group.",
-    "url": "https://facebook.com/groups/1770535389850168/permalink/4803236776579999/",
-    "image": null,
-    "source": "Chợ cư dân"
-  },
-  {
-    "ts": "2026-12-01T20:24:47+07:00",
-    "flow": "facebook",
-    "category": "Bảng tin cư dân",
-    "title": "Trái cây dư ít giảm nhanh: lê đường VIP 49.000đ/2kg, quýt sim 59.000đ/2kg, cam canh 75.000đ/2kg",
-    "summary": "Một sạp trong chợ khu giảm nhanh trái cây còn dư: lê đường VIP ngọt lịm 70k/2kg còn 49k/2kg, quýt sim rám đen ngọt mọng 75k/2kg còn 59k/2kg, quýt hương nhí 95k/2kg còn 65k/2kg, cam canh Mộc Châu tươi ngọt 110k/2kg còn 75k/2kg, lõi bưởi da xanh Bến Tre 99k/4 lõi.",
-    "content": "Một sạp trong chợ khu giảm nhanh trái cây còn dư.\nLê đường VIP ngọt lịm: 70k/2kg còn 49k/2kg (rẻ hơn rau). Quýt sim rám đen ngọt mọng: 75k/2kg còn 59k/2kg. Còn 2kg quýt hương nhí ngọt lịm: 95k/2kg còn 65k/2kg. 6kg cam canh Mộc Châu tươi ngọt: 110k/2kg còn 75k/2kg. Lõi bưởi da xanh Bến Tre (gọt vỏ nấu chè dư lõi, size 6–8 vườn cỗi, ngọt, bao khô 100%): 99k/4 lõi.\nThông tin liên hệ nằm trong bài gốc tại group.",
-    "url": "https://facebook.com/groups/1770535389850168/permalink/4803236649913345/",
-    "image": null,
-    "source": "Chợ cư dân"
-  },
-  {
-    "ts": "2026-12-01T20:22:05+07:00",
-    "flow": "facebook",
-    "category": "Bảng tin cư dân",
-    "title": "Bánh ăn sáng mai, treo cửa 5h30: bánh mỳ chuột 18.000đ/5 cái, bánh mỳ kẹp thịt nướng 23.000đ",
-    "summary": "Một sạp trong chợ khu bán bánh ăn sáng mai, treo cửa 5h30: bánh mỳ chuột 18k/5 cái, Donerkebap (bánh tam giác) 23k, bánh mỳ kẹp thịt nướng 23k, bánh mỳ hoa cúc 28k/cái size to, bánh mỳ sốt ruốc 25k/2 cái, bánh Donut 25k/2 cái, bánh mỳ hot dog 17k, bánh mỳ con cua 20k/2 cái, bánh mỳ con sâu 20k/2 cái, hamburger thịt heo xúc xích 18k, bánh mỳ mềm socola/sầu riêng 25k.",
-    "content": "Một sạp trong chợ khu bán bánh ăn sáng mai, 5h30 sáng mai treo cửa.\nBánh mỳ chuột: 18k/5 cái. Donerkebap (bánh tam giác): 23k. Bánh mỳ kẹp thịt nướng: 23k. Bánh mỳ hoa cúc: 28k/1 cái size to. Bánh mỳ sốt ruốc: 25k/2 cái. Bánh Donut: 25k/2 cái. Bánh mỳ hot dog: 17k. Bánh mỳ con cua: 20k/2 cái. Bánh mỳ con sâu: 20k/2 cái. Hamburger thịt heo xúc xích: 18k. Bánh mỳ mềm socola, sầu riêng: 25k.\nThông tin liên hệ nằm trong bài gốc tại group.",
-    "url": "https://facebook.com/groups/1770535389850168/permalink/4803232713247072/",
-    "image": null,
-    "source": "Chợ cư dân"
   }
 ]
