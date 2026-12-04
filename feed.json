@@ -1,5 +1,27 @@
 [
   {
+    "ts": "2026-12-04T12:39:55+07:00",
+    "flow": "internet",
+    "category": "AI & Công nghệ",
+    "title": "OpenAI hụt mục tiêu doanh thu nội bộ quý 4, GPT-6.2 đón nhận nhạt nhòa",
+    "summary": "Wall Street Journal (qua Reuters) cho biết OpenAI kết thúc tháng 11 với doanh thu quy năm khoảng 50 tỷ USD — gần như không đổi so với hai tháng trước và thấp hơn gần 20% so với dự báo nội bộ quý 4; cổ phiếu AI giảm theo tin này.",
+    "content": "Wall Street Journal (dẫn nguồn thạo tin) cho biết OpenAI đang tụt lại so với mục tiêu doanh thu nội bộ quý 4, trước thềm đợt IPO tiềm năng. Hãng kết thúc tháng 11 với doanh thu quy năm khoảng 50 tỷ USD — gần như không đổi so với hai tháng trước và thấp hơn gần 20% so với dự báo nội bộ cho quý này.\nTăng trưởng gần như chững lại từ cuối quý 3, chủ yếu do màn ra mắt nhạt nhòa của GPT-6.2; chi tiêu của cả người dùng cá nhân lẫn doanh nghiệp đều tăng chậm hơn kỳ vọng trong tháng 10 và 11. Tin này khiến cổ phiếu AI như Nvidia, Oracle giảm trong phiên 4/12.\nOpenAI phản hồi rằng tính đến cuối quý 3 hãng có hơn 130 tỷ USD trên bảng cân đối kế toán, đủ cho kế hoạch dài hạn. CFO Sarah Friar từng cho biết doanh thu quy năm cuối quý 3 đã gần 50 tỷ USD sau khi mảng doanh nghiệp tăng gấp đôi.",
+    "url": "https://www.reuters.com/business/openai-trails-internal-fourth-quarter-revenue-targets-wsj-reports-2026-12-04/",
+    "image": null,
+    "source": "Reuters"
+  },
+  {
+    "ts": "2026-12-04T22:00:00+07:00",
+    "flow": "internet",
+    "category": "Bảo mật",
+    "title": "Hai lỗ hổng nghiêm trọng của Veeam Service Provider Console đang bị khai thác",
+    "summary": "Trung tâm An ninh mạng Canada (khuyến cáo AV26-777, 2/12) cho biết CVE-2026-58073 (CVSS 9.5) và CVE-2026-58072 (CVSS 9.0) trong Veeam Service Provider Console đang bị khai thác ngoài thực tế; bản vá 9.3.0.35057 đã có từ tháng 8.",
+    "content": "Trung tâm An ninh mạng Canada cập nhật khuyến cáo AV26-777 ngày 2/12: theo báo cáo nguồn mở, hai lỗ hổng nghiêm trọng trong Veeam Service Provider Console (VSPC) đang bị khai thác ngoài thực tế. Cơ sở dữ liệu EUVD của ENISA cũng ghi nhận cả hai CVE đã bị khai thác từ 23/11.\nCVE-2026-58073 (CVSS 9.5): kẻ tấn công không cần đăng nhập có thể giả mạo một agent sao lưu được quản lý và lấy cắp thông tin đăng nhập của agent đó. CVE-2026-58072 (CVSS 9.0): ghi file tùy ý lên máy chủ quản lý, có thể dẫn tới thực thi mã từ xa.\nCả hai ảnh hưởng VSPC 9.2.1.33875 và mọi bản 9.x cũ hơn; Veeam đã vá từ ngày 4/8/2026 trong bản 9.3.0.35057. Tính đến 3/12, chưa CVE nào vào danh sách KEV của CISA — các nhà cung cấp dịch vụ dùng VSPC chưa nâng cấp nên cập nhật ngay và rà soát log.",
+    "url": "https://mlq.ai/news/canada-warns-two-critical-veeam-console-flaws-are-being-exploited/",
+    "image": "https://mlq.ai/media/news_images/canada-warns-two-critical-veeam-console-flaws-are-being-exploited.jpg",
+    "source": "MLQ.ai"
+  },
+  {
     "ts": "2026-12-04T21:23:49+07:00",
     "flow": "facebook",
     "category": "Bảng tin cư dân",
@@ -3274,28 +3296,6 @@
     "summary": "Theo bài đăng, SpaceX đã mua Cursor từ tháng 8 và nay gộp dưới tên Grok Build; IDE, session agent và model bên thứ ba vẫn giữ nguyên, còn Agents Window được viết lại từ đầu, bỏ VS Code, nhanh hơn và có thêm TUI cho terminal.",
     "content": "Theo bài đăng, Cursor chính thức thành Grok Build: SpaceX mua từ tháng 8, giờ gộp luôn dưới tên Grok Build. IDE, session agent và model bên thứ ba vẫn giữ nguyên.\nAgents Window được viết lại từ đầu, bỏ VS Code, nhanh hơn, ít RAM hơn, mượt gấp 3, và có thêm TUI cho terminal.\nBài đăng đùa rằng ai còn Cursor bản cũ thì có thể “bỏ vào bảo tàng đồ hiếm”.",
     "url": "https://facebook.com/groups/aiartworksvn/permalink/4638904216322426/",
-    "image": null,
-    "source": "AI Artworks VN"
-  },
-  {
-    "ts": "2026-12-02T14:12:00+07:00",
-    "flow": "facebook",
-    "category": "Facebook",
-    "title": "Test khả năng tạo video của ERGO — AI open-weight từ Jeff Bezos và Amazon",
-    "summary": "Bài đăng thử nghiệm khả năng tạo video của ERGO, mô hình AI open-weight gắn với Jeff Bezos và Amazon.",
-    "content": "Bài đăng thử nghiệm khả năng tạo video của ERGO, được giới thiệu là mô hình AI open-weight từ Jeff Bezos và Amazon.\nBài nhận 10 tương tác.",
-    "url": "https://facebook.com/groups/aiartworksvn/permalink/4638894812990033/",
-    "image": null,
-    "source": "AI Artworks VN"
-  },
-  {
-    "ts": "2026-12-02T14:09:02+07:00",
-    "flow": "facebook",
-    "category": "Facebook",
-    "title": "AI phục dựng màn kiểm tra nồng độ cồn thời nhà Thanh",
-    "summary": "Video AI hài hước phục dựng cảnh kiểm tra nồng độ cồn thời nhà Thanh; bài thu hút 538 tương tác, tiêu biểu cho mảng tác phẩm AI giải trí của group.",
-    "content": "Bài đăng là một video AI hài hước, phục dựng cảnh kiểm tra nồng độ cồn trong bối cảnh thời nhà Thanh.\nBài nhận 538 tương tác và 5 bình luận, là một trong những bài tương tác cao nhất của group trong buổi chiều.",
-    "url": "https://facebook.com/groups/aiartworksvn/permalink/4638892262990288/",
     "image": null,
     "source": "AI Artworks VN"
   }
