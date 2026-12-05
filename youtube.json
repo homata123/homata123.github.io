@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T10:00:24.469189+07:00",
+ "updated_at": "2026-12-05T12:59:36.402737+07:00",
  "channels": [
   {
    "channel_id": "UCrCqu1n0H52uGETAoSmgNdQ",
@@ -14,8 +14,39 @@
    "url": "https://www.youtube.com/@suluoc"
   }
  ],
- "live": [],
+ "live": [
+  {
+   "video": "IxulLVxDK2I",
+   "title": "[KNOCK-OUT STAGE] NGUYỄN MINH SO TÀI SAVIER, LUCERO TÁI ĐẤU SANG JUNIOR | ALL-STAR VIỆT NAM 2026",
+   "channel": "EA Sports FC Online Vietnam",
+   "handle": "@EASPORTSFCONLINEVN",
+   "channel_url": "https://www.youtube.com/@EASPORTSFCONLINEVN",
+   "ts": "2026-12-05T11:32:16+07:00",
+   "views": 0,
+   "viewers": null,
+   "duration": null,
+   "live": false,
+   "upcoming": true,
+   "url": "https://www.youtube.com/watch?v=IxulLVxDK2I",
+   "image": "https://i.ytimg.com/vi/IxulLVxDK2I/hqdefault.jpg"
+  }
+ ],
  "latest": [
+  {
+   "video": "yUdrnp6rMYo",
+   "title": "🎤 [POST-MATCH INTERVIEW] THANH DAT, SAVIER, AND DJOKOVIC – THREE PERSPECTIVES AFTER A VOLATILE KN...",
+   "channel": "EA Sports FC Online Vietnam",
+   "handle": "@EASPORTSFCONLINEVN",
+   "channel_url": "https://www.youtube.com/@EASPORTSFCONLINEVN",
+   "ts": "2026-12-05T10:03:39+07:00",
+   "views": 879,
+   "viewers": null,
+   "duration": 277,
+   "live": false,
+   "upcoming": false,
+   "url": "https://www.youtube.com/watch?v=yUdrnp6rMYo",
+   "image": "https://i.ytimg.com/vi/yUdrnp6rMYo/hqdefault.jpg"
+  },
   {
    "video": "93b-JGyeTAQ",
    "title": "[KNOCK-OUT STAGE] MELEEGOD ĐẠI CHIẾN LUCERO, NGUYỄN MINH TÁI ĐẤU THÀNH ĐẠT | ALL-STAR VIỆT NAM 2026",
@@ -23,7 +54,7 @@
    "handle": "@EASPORTSFCONLINEVN",
    "channel_url": "https://www.youtube.com/@EASPORTSFCONLINEVN",
    "ts": "2026-12-04T17:09:38+07:00",
-   "views": 167000,
+   "views": 168000,
    "viewers": null,
    "duration": 12281,
    "live": false,
@@ -38,7 +69,7 @@
    "handle": "@EASPORTSFCONLINEVN",
    "channel_url": "https://www.youtube.com/@EASPORTSFCONLINEVN",
    "ts": "2026-12-04T15:00:08+07:00",
-   "views": 625,
+   "views": 674,
    "viewers": null,
    "duration": 146,
    "live": false,
@@ -68,7 +99,7 @@
    "handle": "@EASPORTSFCONLINEVN",
    "channel_url": "https://www.youtube.com/@EASPORTSFCONLINEVN",
    "ts": "2026-12-03T19:00:19+07:00",
-   "views": 4600,
+   "views": 4700,
    "viewers": null,
    "duration": 269,
    "live": false,
@@ -83,7 +114,7 @@
    "handle": "@EASPORTSFCONLINEVN",
    "channel_url": "https://www.youtube.com/@EASPORTSFCONLINEVN",
    "ts": "2026-12-03T18:38:04+07:00",
-   "views": 7000,
+   "views": 7100,
    "viewers": null,
    "duration": 130,
    "live": false,
@@ -173,28 +204,13 @@
    "handle": "@EASPORTSFCONLINEVN",
    "channel_url": "https://www.youtube.com/@EASPORTSFCONLINEVN",
    "ts": "2026-11-29T21:00:17+07:00",
-   "views": 43000,
+   "views": 44000,
    "viewers": null,
    "duration": 449,
    "live": false,
    "upcoming": false,
    "url": "https://www.youtube.com/watch?v=5SeOpygPILw",
    "image": "https://i.ytimg.com/vi/5SeOpygPILw/hqdefault.jpg"
-  },
-  {
-   "video": "N6kB87y3sKs",
-   "title": "[NHÁNH 2:2] DJOKOVIC VS THÀNH MAN TÁI ĐẤU, THÀNH HÒA ĐẠI CHIẾN LUCERO | ALL-STAR VIỆT NAM 2026",
-   "channel": "EA Sports FC Online Vietnam",
-   "handle": "@EASPORTSFCONLINEVN",
-   "channel_url": "https://www.youtube.com/@EASPORTSFCONLINEVN",
-   "ts": "2026-11-29T18:50:06+07:00",
-   "views": 283000,
-   "viewers": null,
-   "duration": 11466,
-   "live": false,
-   "upcoming": false,
-   "url": "https://www.youtube.com/watch?v=N6kB87y3sKs",
-   "image": "https://i.ytimg.com/vi/N6kB87y3sKs/hqdefault.jpg"
   },
   {
    "video": "Q09ocU5vEgg",
@@ -273,7 +289,7 @@
   },
   {
    "video": "gF1N_vqOocI",
-   "title": "Tào Tháo dựng cơ đồ - Lưu Bị mất Từ Châu - Lữ Bố bị tiêu diệt | Tóm tắt Tam Quốc (P2)",
+   "title": "Cao Cao establishes his empire - Liu Bei loses Xuzhou - Lu Bu is defeated | Summary of the Three ...",
    "channel": "Sử Lược - Tóm Tắt Lịch Sử",
    "handle": "@suluoc",
    "channel_url": "https://www.youtube.com/@suluoc",
@@ -392,21 +408,6 @@
    "upcoming": false,
    "url": "https://www.youtube.com/watch?v=qB1lC0hPzhU",
    "image": "https://i.ytimg.com/vi/qB1lC0hPzhU/hqdefault.jpg"
-  },
-  {
-   "video": "6oJ7BG93vro",
-   "title": "VIỆT NAM ĐẠI CHIẾN THÁI LAN, NK VÀ TAG RA QUÂN | FC PRO CHAMPIONS CUP 2026 | NGÀY 1 - 13.10",
-   "channel": "EA Sports FC Online Vietnam",
-   "handle": "@EASPORTSFCONLINEVN",
-   "channel_url": "https://www.youtube.com/@EASPORTSFCONLINEVN",
-   "ts": "2026-10-13T22:12:58+07:00",
-   "views": 895000,
-   "viewers": null,
-   "duration": 25530,
-   "live": false,
-   "upcoming": false,
-   "url": "https://www.youtube.com/watch?v=6oJ7BG93vro",
-   "image": "https://i.ytimg.com/vi/6oJ7BG93vro/hqdefault.jpg"
   },
   {
    "video": "NTqvJT9XNYs",
@@ -574,6 +575,21 @@
    "image": "https://i.ytimg.com/vi/NOwzB9U8J9g/hqdefault.jpg"
   },
   {
+   "video": "-JpgzOvddi0",
+   "title": "[NHÁNH 1:1] NỘI CHIẾN SEVEN TV, LUCERO THÁCH THỨC THÀNH MAN | ALL-STAR VIỆT NAM 2026",
+   "channel": "EA Sports FC Online Vietnam",
+   "handle": "@EASPORTSFCONLINEVN",
+   "channel_url": "https://www.youtube.com/@EASPORTSFCONLINEVN",
+   "ts": "2026-11-21T17:18:17+07:00",
+   "views": 233000,
+   "viewers": null,
+   "duration": 12966,
+   "live": false,
+   "upcoming": false,
+   "url": "https://www.youtube.com/watch?v=-JpgzOvddi0",
+   "image": "https://i.ytimg.com/vi/-JpgzOvddi0/hqdefault.jpg"
+  },
+  {
    "video": "ExCXVuwM58E",
    "title": "3 lần Mỹ cân nhắc ném bom hạt nhân Việt Nam #suluoc #tomtatlichsu",
    "channel": "Sử Lược - Tóm Tắt Lịch Sử",
@@ -625,7 +641,7 @@
    "handle": "@suluoc",
    "channel_url": "https://www.youtube.com/@suluoc",
    "ts": "2026-07-14T12:44:56+07:00",
-   "views": 180059,
+   "views": 180065,
    "viewers": null,
    "duration": null,
    "live": false,
@@ -670,7 +686,7 @@
    "handle": "@suluoc",
    "channel_url": "https://www.youtube.com/@suluoc",
    "ts": "2026-07-11T09:00:11+07:00",
-   "views": 120842,
+   "views": 120858,
    "viewers": null,
    "duration": null,
    "live": false,
@@ -730,7 +746,7 @@
    "handle": "@suluoc",
    "channel_url": "https://www.youtube.com/@suluoc",
    "ts": "2026-07-22T10:30:35+07:00",
-   "views": 110789,
+   "views": 110790,
    "viewers": null,
    "duration": null,
    "live": false,
