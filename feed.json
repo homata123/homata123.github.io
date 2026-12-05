@@ -1,5 +1,60 @@
 [
   {
+    "ts": "2026-12-03T19:00:00+07:00",
+    "flow": "internet",
+    "category": "AI & Công nghệ",
+    "title": "Cognition huy động hơn 3 tỷ USD, định giá 78 tỷ USD",
+    "summary": "Hãng đứng sau coding agent Devin công bố vòng gọi vốn mới do Founders Fund, General Catalyst, Lightspeed, Khosla Ventures và Avenir dẫn đầu; doanh thu run-rate tăng từ gần 900 triệu USD lên hơn 1,4 tỷ USD, Citi đã triển khai Devin cho 14.000 kỹ sư.",
+    "content": "Cognition, công ty đứng sau coding agent Devin, ngày 3/12 công bố đã huy động hơn 3 tỷ USD với định giá 78 tỷ USD. Vòng gọi vốn do Founders Fund, General Catalyst, Lightspeed, Khosla Ventures và Avenir dẫn đầu.\nKể từ vòng gọi vốn trước vào tháng 9, doanh thu run-rate của công ty tăng từ gần 900 triệu USD lên hơn 1,4 tỷ USD, số pull request Devin được merge mỗi ngày tăng 95%. Citi đã triển khai Devin cho 14.000 kỹ sư, theo công ty giúp tiết kiệm 30% chi phí nhà cung cấp công nghệ.\nĐịnh giá 78 tỷ USD cao hơn khoảng 30% so với giá 60 tỷ USD mà SpaceX trả để mua Cursor hồi tháng 8, và cao hơn 60% so với định giá 48 tỷ USD của chính Cognition hồi tháng 9.",
+    "url": "https://cognition.com/blog/cognition-at-78b",
+    "image": "https://cognition.com/images/cognition-at-78b/cover.png",
+    "source": "Cognition"
+  },
+  {
+    "ts": "2026-12-03T21:00:08+07:00",
+    "flow": "internet",
+    "category": "AI & Công nghệ",
+    "title": "Mistral ra mắt Crashtral, mô hình vật lý mô phỏng va chạm xe",
+    "summary": "Mô hình nền tảng vật lý đầu tiên của Mistral (1,5 tỷ tham số) dự đoán biến dạng xe trong va chạm trực diện chỉ trong vài giây thay vì hàng giờ; huấn luyện trên 40.000 mô phỏng của 8 mẫu xe và vượt các mô hình chuyên biệt từng xe.",
+    "content": "Mistral AI ngày 3/12 giới thiệu Mistral Crash Dynamics, biệt danh Crashtral — mô hình nền tảng vật lý đầu tiên của hãng, dự đoán biến dạng của xe trong va chạm trực diện chỉ trong vài giây, thay vì hàng giờ như mô phỏng phần tử hữu hạn truyền thống.\nMô hình 1,5 tỷ tham số, dựa trên kiến trúc transformer Armadillo, được huấn luyện trên 40.000 mô phỏng va chạm toàn xe của 8 mẫu xe. Theo bài báo trên arXiv, nó chính xác hơn các mô hình chuyên biệt từng xe 2,7% về độ dịch chuyển và 4,8% về biến dạng dẻo với cùng ngân sách tính toán.\nBản preview hiện dành cho đối tác; trọng số mở dự kiến phát hành trên Hugging Face tháng 1/2027. Stellantis đang thử nghiệm Crashtral với dữ liệu va chạm của riêng hãng. Bản đầu chỉ xử lý va chạm trực diện, chưa phải công cụ sản xuất.",
+    "url": "https://mistral.ai/news/mistral-crash-dynamics",
+    "image": "https://mistral.ai/cms-media/api/media/file/Thumbnail-Blog%20(1).png",
+    "source": "Mistral AI"
+  },
+  {
+    "ts": "2026-12-05T10:00:00+07:00",
+    "flow": "internet",
+    "category": "Bảo mật",
+    "title": "CISA bổ sung 3 lỗ hổng đang bị khai thác vào danh mục KEV: Azure APIM và PingIDM",
+    "summary": "CVE-2026-139934 (9.8) trong Azure API Management bản Classic cho phép kẻ tấn công chưa xác thực thực hiện thao tác quản trị, kể cả quản lý secret; hai lỗi PingIDM CVE-2026-80325 và CVE-2026-80326 (9.3) cho phép người dùng đã đăng nhập chạy script trên máy chủ IDM hoặc vượt kiểm soát quyền.",
+    "content": "CISA ngày 4/12 bổ sung ba lỗ hổng vào danh mục Known Exploited Vulnerabilities (KEV) dựa trên bằng chứng đang bị khai thác, hạn khắc phục 7/12.\nCVE-2026-139934 (CVSS 9.8) là lỗi phân quyền trong Azure API Management các bản Classic (Developer, Basic, Standard, Premium): kẻ tấn công chưa xác thực có thể gửi yêu cầu mạng đặc biệt để thực hiện thao tác quản trị, bao gồm quản lý secret. Microsoft đã vá phía nền tảng từ 19/11, nhưng secret có thể đã bị lộ cần được xoay lại và kiểm tra log.\nHai lỗi PingIDM CVE-2026-80325 và CVE-2026-80326 (CVSS 9.3) đều là lỗi phân quyền: lỗi thứ nhất cho phép người dùng đã đăng nhập lạm dụng xác thực policy object để chạy script trên máy chủ IDM; lỗi thứ hai cho phép người dùng ít quyền vượt qua kiểm soát truy cập theo trường khi sao chép managed object. Cần nâng cấp lên 8.1.2, 8.0.3 hoặc 7.5.4 và áp dụng thêm thay đổi cấu hình theo khuyến cáo của Ping.",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+    "image": null,
+    "source": "CISA"
+  },
+  {
+    "ts": "2026-12-04T03:07:51+07:00",
+    "flow": "internet",
+    "category": "Bảo mật",
+    "title": "Nhóm INC Ransom tuyên bố đánh cắp 650 GB dữ liệu của Nvidia",
+    "summary": "Nhóm ransomware tuyên bố đã lấy tài liệu kỹ thuật, bản thiết kế, firmware và lộ trình sản phẩm giai đoạn 2019–2026, kèm ảnh chụp màn hình, và đặt hạn 21 ngày để Nvidia phản hồi. Nvidia chưa xác nhận; tuyên bố chưa được kiểm chứng độc lập.",
+    "content": "Nhóm ransomware INC Ransom ngày 3/12 đăng lên trang rò rỉ dữ liệu của mình, tuyên bố đã đánh cắp khoảng 650 GB dữ liệu nội bộ của Nvidia, bao gồm tài liệu dự án, bộ thiết kế, BOM, file CAD, tài liệu firmware và gỡ lỗi cho BIOS, BMC và CPLD, cùng các dự án chung với Oracle, Meta và nền tảng Vera Rubin. Nhóm cho biết dữ liệu bao phủ các dự án từ 2019 đến 2026.\nNhóm đã đăng 25 ảnh chụp màn hình làm bằng chứng và đặt hạn 21 ngày để Nvidia phản hồi yêu cầu tống tiền, đồng thời tuyên bố đã liên hệ với nhiều lãnh đạo cấp cao của Nvidia.\nNvidia chưa xác nhận vụ việc và các tuyên bố chưa được kiểm chứng độc lập. Đây là vụ thứ hai nhắm vào Nvidia trong khoảng hai tuần, sau khi nhóm The Gentlemen tháng trước cũng tuyên bố đã đánh cắp dữ liệu của hãng.",
+    "url": "https://www.theregister.com/cyber-crime/2026/12/03/nvidia-ransomed-again-crew-claims-execs-didnt-care/5314398",
+    "image": "https://image.theregister.com/5314415.jpg?imageId=5314415&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+    "source": "The Register"
+  },
+  {
+    "ts": "2026-12-05T10:00:00+07:00",
+    "flow": "internet",
+    "category": "Bảo mật",
+    "title": "Lỗ hổng RCE không cần đăng nhập trong CODESYS Control đe dọa ~10 triệu bộ điều khiển công nghiệp",
+    "summary": "CVE-2026-127148 (9.8), thuộc dự án nghiên cứu PLC2Shell của Limes Security, cho phép kẻ tấn công chỉ cần truy cập mạng là chạy mã tùy ý trên PLC của nhiều hãng. Bản vá đã có cho 13 sản phẩm Windows; 13 sản phẩm Linux chờ bản 4.24.0.0 trong tháng 12.",
+    "content": "Limes Security công bố dự án nghiên cứu PLC2Shell, phát hiện khoảng 40 lỗ hổng trong CODESYS Control Runtime, CODESYS Visualization và các thành phần kỹ thuật. Nghiêm trọng nhất là CVE-2026-127148 (CVSS 9.8): lỗi ghi ngoài giới hạn trong thành phần xử lý dịch vụ online, cho phép kẻ tấn công chưa xác thực thực thi mã tùy ý trên bộ điều khiển chỉ bằng quyền truy cập mạng.\nCODESYS Control là runtime được nhúng trong PLC của hàng trăm nhà sản xuất (Beckhoff, WAGO, Schneider Electric, PLCnext...), với hơn 10 triệu thiết bị tương thích đang sử dụng. Nhóm nghiên cứu đã chứng minh thực thi mã trên runtime Windows, Linux, VxWorks và trên một bộ điều khiển Schneider Electric Modicon M241 thật.\nBản vá 3.5.22.50 đã có cho 13 sản phẩm Windows; 13 sản phẩm Linux chờ bản 4.24.0.0 dự kiến trong tháng 12. Chưa có bằng chứng khai thác thực tế; nhóm nghiên cứu giữ kín chi tiết khai thác trong khi các bản vá được triển khai.",
+    "url": "https://plc2shell.com/en/plc2shell-vulnerability/",
+    "image": "https://plc2shell.com/images/plc2shell-og.png",
+    "source": "Limes Security"
+  },
+  {
     "ts": "2026-12-05T08:30:30+07:00",
     "flow": "facebook",
     "category": "Bảng tin cư dân",
@@ -3243,60 +3298,5 @@
     "url": "https://facebook.com/groups/1770535389850168/permalink/4804697063100637/",
     "image": null,
     "source": "Chợ cư dân"
-  },
-  {
-    "ts": "2026-12-02T13:50:00+07:00",
-    "flow": "internet",
-    "category": "AI & Công nghệ",
-    "title": "NVIDIA ra mắt dòng mô hình mở Nemotron 4, dẫn đầu là Nemotron 4 Super",
-    "summary": "Nemotron 4 cho agent lập trình và công việc tri thức doanh nghiệp; bản Super cho thông lượng cao gấp 5 lần ở benchmark coding, toán và đa ngôn ngữ, dự kiến phát hành đầu 2027.",
-    "content": "NVIDIA công bố tại GTC Washington dòng mô hình mở Nemotron 4 cho agent lập trình và công việc tri thức doanh nghiệp.\nNemotron 4 Super cho thông lượng cao gấp 5 lần ở các benchmark coding, toán và đa ngôn ngữ, dự kiến phát hành đầu 2027.\nCùng đợt còn có Nemotron 3.5 Decision (mô hình ra quyết định 8B), CodonFM 5B cho y sinh, Kumo cho dữ liệu bảng, GR00T 2 cho robot và Alpamayo 2 Edge cho xe tự hành công nghiệp, cùng bộ khung đánh giá rủi ro Model Risk Bench.",
-    "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
-    "image": null,
-    "source": "NVIDIA Newsroom"
-  },
-  {
-    "ts": "2026-12-02T06:25:00+07:00",
-    "flow": "internet",
-    "category": "AI & Công nghệ",
-    "title": "Anthropic ra mắt ứng dụng Claude chính thức cho Apple Watch",
-    "summary": "Dùng giọng nói là chính: mở hoặc tiếp tục chat ngay trên cổ tay; có mặt trên mọi gói kể cả Free, yêu cầu watchOS 26 trở lên.",
-    "content": "Anthropic phát hành ứng dụng Claude native cho Apple Watch, dùng giọng nói là chính: mở phiên trò chuyện mới hoặc tiếp tục đoạn chat cũ ngay trên cổ tay, đổi model, giọng nói, ngôn ngữ và tốc độ nói, phê duyệt thao tác của Claude khi dùng connector.\nCó mặt trên mọi gói kể cả Free, yêu cầu watchOS 26 trở lên và iPhone đã cài Claude mới nhất.\nSau khi đăng nhập, đồng hồ dùng được qua Wi-Fi hoặc cellular mà không cần iPhone bên cạnh.",
-    "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2295579000.jpg?w=1024",
-    "source": "TechCrunch"
-  },
-  {
-    "ts": "2026-12-01T18:22:00+07:00",
-    "flow": "internet",
-    "category": "Bảo mật",
-    "title": "Chiến dịch \"React2Keys\": hơn 50.000 credential bị đánh cắp từ 19.000 máy chủ Next.js qua lỗ hổng React2Shell",
-    "summary": "Khai thác RCE React2Shell (CVE-2025-55182, CVSS 10.0) để đánh cắp hơn 50.000 credential từ hơn 19.000 host thuộc 400+ tổ chức; chỉ vá thôi chưa đủ vì key cấy vẫn còn.",
-    "content": "CloudSEK công bố chiến dịch tự động hoá \"React2Keys\" khai thác lỗ hổng RCE React2Shell (CVE-2025-55182, CVSS 10.0) trên các máy chủ Node.js chưa vá.\nTừ 09–19/11, chiến dịch đã đánh cắp hơn 50.000 credential — gồm AWS, Azure, Google Cloud, API key của Anthropic, OpenAI, Gemini, token GitHub, SSH key — từ hơn 19.000 host thuộc 400+ tổ chức, dùng AI để kiểm tra và xếp hạng giá trị từng credential, đồng thời cấy SSH key để duy trì truy cập.\nKhuyến nghị: vá React/Next.js lên bản sửa, xoay toàn bộ credential trên host bị ảnh hưởng và rà soát SSH authorized_keys — chỉ vá thôi chưa đủ vì key cấy vẫn còn.",
-    "url": "https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation/",
-    "image": null,
-    "source": "SecurityWeek"
-  },
-  {
-    "ts": "2026-12-02T19:00:00+07:00",
-    "flow": "internet",
-    "category": "Bảo mật",
-    "title": "CMS NukeViet (phổ biến tại Việt Nam) vá 3 lỗ hổng nghiêm trọng, trong đó có XSS qua SVG đạt CVSS 9.3",
-    "summary": "Bản 4.6.02 (và 4.5.12) vá XSS qua thực thể DTD trong SVG tải lên (CVE-2026-94567), RCE qua ảnh polyglot và lỗi deserialization ở extension store.",
-    "content": "NukeViet phát hành bản 4.6.02 (và 4.5.12) vá 3 lỗ hổng: CVE-2026-94567 — XSS nghiêm trọng (CVSS 9.3) qua thực thể DTD trong file SVG tải lên; CVE-2026-94597 — RCE qua ảnh polyglot (CVSS 7.5); CVE-2026-61832 — lỗi deserialization ở extension store do tắt kiểm tra TLS (CVSS 7.5).\nCác site còn ở nhánh 4.5.x vẫn dính CVE-2026-61832, vì lỗi này chỉ được sửa từ 4.6.00 trở lên.\nKhuyến nghị nâng cấp lên 4.6.02; trong lúc chờ, tắt guest attachments trên comments và tắt short_open_tag.",
-    "url": "https://rescuephp.com/news/nukeviet-4-6-02-image-upload-rce-svg-dtd-xss-extension-store-unserialize-cves",
-    "image": null,
-    "source": "RescuePHP"
-  },
-  {
-    "ts": "2026-12-02T16:00:00+07:00",
-    "flow": "internet",
-    "category": "Khoa học",
-    "title": "Gaia công bố bản đồ 3D chi tiết nhất về Dải Ngân Hà: gần 2 tỉ ngôi sao, 23 hố đen \"ngủ đông\" mới",
-    "summary": "Gaia Data Release 4 tổng hợp 66 tháng quan sát với hơn 1,5 nghìn tỉ phép đo của 2,8 tỉ thiên thể; phát hiện 23 hố đen ngủ đông mới và vài nghìn ứng viên ngoại hành tinh.",
-    "content": "ESA vừa phát hành Gaia Data Release 4 — đợt dữ liệu chính đầu tiên của sứ mệnh Gaia, tổng hợp 66 tháng quan sát với hơn 1,5 nghìn tỉ phép đo của 2,8 tỉ thiên thể (hơn 400 TB dữ liệu).\nNổi bật nhất: 23 hố đen khối lượng sao đang \"ngủ đông\" mới (trước đây chỉ biết 3), trong đó có hố đen ngủ đông nặng nhất từng biết (37 lần khối lượng Mặt Trời) và hố đen gần Trái Đất nhất (khoảng 650 năm ánh sáng).\nĐợt dữ liệu còn gồm danh sách sơ bộ vài nghìn ứng viên ngoại hành tinh khổng lồ ôn hòa, hàng trăm trong số đó gần như đã chắc chắn — mở ra kỷ nguyên mới cho việc nghiên cứu cấu trúc và lịch sử Dải Ngân Hà.",
-    "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
-    "image": "https://media.esa.int/global/public/common/image/2026/11/402784/image-thumb__402784__social_share/gaia-dr4-rgb-cartesian-2000x1000.5eca8c7c.jpg",
-    "source": "ESA"
   }
 ]
