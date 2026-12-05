@@ -1,5 +1,126 @@
 [
   {
+    "ts": "2026-12-05T13:58:56+07:00",
+    "flow": "facebook",
+    "category": "Facebook",
+    "title": "Clip viral: lính cứu hỏa Kazakhstan lao vào lửa cứu người, được Tổng thống trao huân chương",
+    "summary": "Trung sĩ Dauren Tungatov bất chấp bộ đồ cứu hỏa gần như bị lửa nuốt trọn vẫn dập đám cháy và cứu người bên trong tại Kazakhstan; cứu được 1 người, sơ tán 10 người khác gồm 4 trẻ em, không thiệt hại về người, và được Tổng thống trao Huân chương Aibyn hạng Ba.",
+    "content": "Đoạn clip đang viral trên X ghi lại khoảnh khắc Trung sĩ Dauren Tungatov bất chấp bộ đồ cứu hỏa của mình gần như bị lửa nuốt trọn vẫn dũng cảm kiên cường dập đám cháy và cứu người bên trong đám cháy tại Kazakhstan.\nĐược biết sau đó, anh và lực lượng đã cứu được 1 người từ cầu thang bộ và sơ tán 10 người khác trong đó có 4 trẻ em mà không có thiệt hại về người.\nNgay sau vụ cháy, anh còn được Tổng thống Kazakhstan ký sắc lệnh trao tặng Huân chương Aibyn hạng Ba vì lòng dũng cảm và sự quên mình khi làm nhiệm vụ.",
+    "url": "https://facebook.com/groups/j2team.community/permalink/3278809989117765/",
+    "image": null,
+    "source": "J2Team Community"
+  },
+  {
+    "ts": "2026-12-05T13:29:36+07:00",
+    "flow": "facebook",
+    "category": "Facebook",
+    "title": "Meiiie — mô hình AI thuần Việt 350M tham số, tự huấn luyện từ đầu",
+    "summary": "Một thành viên J2Team đã huấn luyện xong mô hình ngôn ngữ tiếng Việt từ đầu, tự build cả tokenizer tiếng Việt, với 350M tham số và 3,96 tỷ token dữ liệu, nhờ GPU Google Colab; mô hình nói được tiếng Việt và hội thoại nhiều lượt nhưng kiến thức chưa cô đặc, tác giả sẽ tiếp tục nuôi lớn.",
+    "content": "Sau chuỗi ngày bị mọi người kêu là như người trên trời, tác giả đã huấn luyện xong một mô hình ngôn ngữ tiếng Việt từ đầu (tự build cả tokenizer tiếng Việt) với 350M tham số và 3,96 tỷ token dữ liệu, cảm ơn GPU của Google Colab đã tài trợ cho giấc mơ này.\nMô hình Meiiie hiện tại nói được tiếng Việt và hội thoại nhiều lượt, nhưng kiến thức thì chưa cô đặc: tác giả ví dụ, nếu trong một lượt hội thoại bắt đầu bằng con gà thì mấy lượt tiếp theo hỏi nối nó sẽ tả con mèo như con gà. Dữ liệu tiếng Việt sạch rất hạn chế so với tiếng Anh, và còn vài chục tỷ token nữa Meiiie vẫn đang ăn dần. Tác giả thừa nhận hiện tại nó vẫn hơi ngớ ngẩn, nhưng bản thân học được rất nhiều và có thể sẽ tiếp tục nuôi nó lớn tiếp.\nTác giả cũng nhắn ai có dữ liệu thì đóng góp (ít thì 1 tỷ, nhiều thì 10 tỷ token), không có dữ liệu thì donate GPU, vì tương lai nền model AI nội địa Việt Nam.\nThử trực tiếp: https://meiiie.holilihu.online\nWeights và báo cáo: https://huggingface.co/hacamy123456/Meiiie-350M-v3\nCode: https://github.com/meiiie/Meiiie-LLM",
+    "url": "https://facebook.com/groups/j2team.community/permalink/3278782572453840/",
+    "image": null,
+    "source": "J2Team Community"
+  },
+  {
+    "ts": "2026-12-05T13:20:19+07:00",
+    "flow": "facebook",
+    "category": "Facebook",
+    "title": "Xe tăng hạng nhẹ T-1 lần đầu trình làng tại Triển lãm Quốc phòng quốc tế Việt Nam 2026",
+    "summary": "Tại Triển lãm Quốc phòng quốc tế Việt Nam 2026 (10–13/12/2026, sân bay Gia Lâm, Hà Nội), Bộ Quốc phòng sẽ lần đầu trình làng mẫu xe tăng hạng nhẹ T-1, sản phẩm chủ lực do Nhà máy Z125 tự nghiên cứu, thiết kế và chế tạo hoàn toàn mới.",
+    "content": "Tại Triển lãm Quốc phòng quốc tế Việt Nam 2026 (diễn ra từ ngày 10 đến 13/12/2026 tại sân bay Gia Lâm, Hà Nội), Bộ Quốc phòng Việt Nam sẽ lần đầu tiên trình làng mẫu xe tăng hạng nhẹ T-1.\nĐây là sản phẩm chủ lực do đội ngũ cán bộ, kỹ sư của Nhà máy Z125 (Tổng cục Công nghiệp Quốc phòng) tự nghiên cứu, thiết kế và chế tạo hoàn toàn mới.",
+    "url": "https://facebook.com/groups/kosocho/permalink/2917203632022037/",
+    "image": null,
+    "source": "Kosocho"
+  },
+  {
+    "ts": "2026-12-05T09:27:46+07:00",
+    "flow": "facebook",
+    "category": "Facebook",
+    "title": "Không tổ chức lễ cưới 500 triệu thì đi được 14 chuyến du lịch cho 2 người",
+    "summary": "Bài chia sẻ tính toán: với 500 triệu thay vì một lễ cưới, hai người đi được 7 tour quốc tế khoảng 400 triệu và 7 tour trong nước khoảng 100 triệu — tổng cộng hơn 70 ngày du lịch.",
+    "content": "Bài chia sẻ đặt giả thiết: nếu không tổ chức một lễ cưới 500 triệu, hai người có thể đi được những chuyến du lịch sau (tính theo giá 2 người).\nSeries tour quốc tế: châu Âu 15 ngày 62tr × 2 = 124tr; New Zealand 12 ngày 42tr × 2 = 84tr; Nhật Bản mùa hoa anh đào 7 ngày 32tr × 2 = 64tr; Bali 5 ngày 17tr × 2 = 34tr; Seoul – Jeju 6 ngày 22tr × 2 = 44tr; Singapore 4 ngày 17tr × 2 = 34tr; Bangkok – Chiang Mai 5 ngày 14tr × 2 = 28tr.\nSeries tour trong nước: Phú Quốc 4 ngày 9tr × 2 = 18tr; Đà Nẵng – Hội An 4 ngày 8tr × 2 = 16tr; Đà Lạt 3 ngày 4tr × 2 = 8tr; Nha Trang 4 ngày 9tr × 2 = 18tr; Hà Giang 5 ngày 12tr × 2 = 24tr; Quy Nhơn – Phú Yên 4 ngày 9tr × 2 = 18tr; Côn Đảo 3 ngày 10tr × 2 = 20tr.\nTổng kết: 7 chuyến quốc tế khoảng 400tr, 7 chuyến trong nước khoảng 100tr, tổng cộng khoảng 500tr cho hơn 70 ngày đi du lịch.",
+    "url": "https://facebook.com/groups/kosocho/permalink/2916973808711686/",
+    "image": null,
+    "source": "Kosocho"
+  },
+  {
+    "ts": "2026-12-05T10:38:27+07:00",
+    "flow": "facebook",
+    "category": "Facebook",
+    "title": "Hải pháo tự động PT-176 của Việt Nam tương đương AK-176 của Nga",
+    "summary": "Hải pháo PT-176 do Nhà máy Z173 Hồng Hà chế tạo, đạt các tính năng tương đương AK-176 của Nga: tốc độ bắn tới 120 phát/phút, tầm bắn hiệu quả 10km, xa nhất 15,7km; cùng tổ hợp PT-306 sẽ là trang bị chủ chốt trên các chiến hạm nội địa.",
+    "content": "Hải pháo tự động PT-176 do Nhà máy Z173 Hồng Hà chế tạo, đã đạt các tính năng tương đương AK-176 của Nga.\nPháo có thể tùy chỉnh tốc độ bắn lên tới 120 phát/phút, tầm bắn hiệu quả đến 10km và tầm bắn xa nhất đến 15,7km.\nCùng với tổ hợp PT-306, PT-176 sẽ trở thành trang bị chủ chốt trên các chiến hạm nội địa trong tương lai, góp phần nâng cao năng lực tự chủ trang bị của Hải quân Việt Nam.",
+    "url": "https://facebook.com/groups/kosocho/permalink/2917044058704661/",
+    "image": null,
+    "source": "Kosocho"
+  },
+  {
+    "ts": "2026-12-05T14:28:36+07:00",
+    "flow": "facebook",
+    "category": "Bảng tin cư dân",
+    "title": "Rau củ và trái cây cuối tuần: súp lơ xanh 30k/2 cây, rau cần 18k/mớ, chuối tiêu 15k/kg",
+    "summary": "Một sạp trong chợ khu bán rau củ và trái cây cuối tuần, ship được luôn: súp lơ xanh 30k/2 cây, rau cần 18k/mớ, cải xoong 20k/mớ, rau ngót 15k/mớ, đỗ cove 35k/kg, chuối tiêu 15k/kg, đu đủ 25k/kg, mít Thái bóc sẵn 35k/khay, nước dừa 35k/chai, trứng gà ta 125k/30 quả.",
+    "content": "Một sạp trong chợ khu bán rau củ và trái cây cuối tuần, ship được luôn.\nRau củ: súp lơ xanh vừa cắt 30k/2 cây, rau cần 18k/mớ, cải xoong mớ to 8 lạng 20k/mớ, rau ngót quế lá giòn 15k/mớ, đỗ cove 35k/kg, su hào củ to non 22k/2 củ, bắp cải ta 20k/cây, dưa chuột non giòn 30k/kg, cà chua ta múi 32k/kg, cải bẹ muối dưa 20k/kg, cà pháo giòn 25k/kg.\nTrái cây: chuối tiêu chín tới 15k/kg, đu đủ chín cây 25k/kg, dứa Ba Vì chín ngọt gọt sẵn 20k/quả, mít Thái bóc sẵn chia khay 500g 35k/khay, nước dừa tươi nguyên chất 35k/chai to.\nKhác: sắn nếp 35k/2kg, củ từ 40k/kg, củ dền Mộc Châu 38k/kg (70k/2kg), chanh ta 40k/kg, hành tây 25k/kg, cà rốt 20k/kg, bí đỏ 20k/kg, bí xanh Mộc Châu 25k/kg, khoai tây ta 45k/2kg, khoai lang Nhật 60k/2kg, khoai lang mật 30k/kg, lá chè xanh 20k/nửa kg, trứng gà ta 125k/30 quả, trứng vịt lộn 55k/10 quả kèm rau răm.\nThông tin liên hệ nằm trong bài gốc tại group.",
+    "url": "https://facebook.com/groups/1770535389850168/permalink/4808924412677902/",
+    "image": null,
+    "source": "Chợ cư dân"
+  },
+  {
+    "ts": "2026-12-05T14:27:25+07:00",
+    "flow": "facebook",
+    "category": "Bảng tin cư dân",
+    "title": "Cá hố dòng xuất, size 1–2kg/con, 220k/kg",
+    "summary": "Một sạp trong chợ khu bán cá hố dòng xuất, size VIP 1–2kg/con, 220k/kg; cá to thịt dày, giàu canxi, tốt cho trí não, được khuyên dùng cho trẻ nhỏ và mẹ bầu.",
+    "content": "Một sạp trong chợ khu bán cá hố dòng xuất, size VIP 1–2kg/con, hiếm khi có size như này.\nCá to thịt dày, ăn mê luôn; dinh dưỡng lành tính hơn cá thu, giàu canxi, rất tốt cho trí não; được giới thiệu là lựa chọn số một cho trẻ nhỏ và mẹ bầu, bên Hàn – Trung chuộng nhất.\nGiá: 220k/kg.\nThông tin liên hệ nằm trong bài gốc tại group.",
+    "url": "https://facebook.com/groups/1770535389850168/permalink/4808922616011415/",
+    "image": null,
+    "source": "Chợ cư dân"
+  },
+  {
+    "ts": "2026-12-05T14:27:03+07:00",
+    "flow": "facebook",
+    "category": "Bảng tin cư dân",
+    "title": "Gom đơn cốm chuẩn Mễ Trì, ship An Khánh – Hoài Đức 5–15k, trả đơn tối mỗi ngày",
+    "summary": "Một sạp trong chợ khu gom đơn cốm chuẩn Mễ Trì, hàng tự nhà làm mới mỗi ngày, ship quanh khu vực An Khánh – Hoài Đức 5–15k, trả đơn vào tối mỗi ngày: cốm non, xôi cốm sen dừa và cốm xào 100k/500g, bánh cốm 70k/10 chiếc, mochi cốm 50k/6 chiếc.",
+    "content": "Một sạp trong chợ khu gom đơn cốm chuẩn Mễ Trì, ship quanh khu vực An Khánh – Hoài Đức từ 5–15k, nhận gom và trả đơn vào tối mỗi ngày; hàng tự nhà làm, sản xuất mới mỗi ngày, hỗ trợ đổi 1:1 nếu sản phẩm bị lỗi.\nGiá: cốm non Mễ Trì 100k/500g, xôi cốm sen dừa 100k/500g, cốm xào cuộn lá 100k/500g, bánh cốm và xu xuê 70k/10 chiếc, mochi cốm 50k/6 chiếc, mix 3 loại bánh 70k/9 chiếc, chả cốm và xúc xích cốm 90k/500g, bánh chưng cốm 110k/chiếc, sữa chua cốm 70k/vỉ, trà sữa cốm 45k/lon, rượu cốm 100k/lít, chè lam cốm/chè lam gấc/chè lam truyền thống 120k/kg.\nCó túi và hộp quà, nhận phối set theo ngân sách để biếu tặng người thân, bạn bè hoặc đồng nghiệp.\nThông tin liên hệ nằm trong bài gốc tại group.",
+    "url": "https://facebook.com/groups/1770535389850168/permalink/4808921906011486/",
+    "image": null,
+    "source": "Chợ cư dân"
+  },
+  {
+    "ts": "2026-12-05T14:25:51+07:00",
+    "flow": "facebook",
+    "category": "Bảng tin cư dân",
+    "title": "Cá rô phi sông Đà 65k/kg, size 2–2,5kg/con, còn khoảng 10 con",
+    "summary": "Một sạp trong chợ khu bán cá rô phi sông Đà 65k/kg, size 2–2,5kg/con, còn khoảng 10 con, hàng còn sống khỏe, hỗ trợ làm sạch; nướng, kho, chiên đều ngon, một con đủ cho 3–4 người ăn.",
+    "content": "Một sạp trong chợ khu bán cá rô phi sông Đà, chuẩn hàng thả sông nên thịt chắc, ngọt, cá xanh biếc, bao tươi ngon.\nGiá chỉ 65k/kg, size 2–2,5kg/con; hàng còn sống khỏe, hỗ trợ làm sạch, còn tầm 10 con.\nCá rô phi to nướng, kho, chiên đều ngon, nhiều thịt; một con 3–4 người ăn thoải mái.\nThông tin liên hệ nằm trong bài gốc tại group.",
+    "url": "https://facebook.com/groups/1770535389850168/permalink/4808920269344983/",
+    "image": null,
+    "source": "Chợ cư dân"
+  },
+  {
+    "ts": "2026-12-05T14:25:29+07:00",
+    "flow": "facebook",
+    "category": "Bảng tin cư dân",
+    "title": "Hải sản Nam Định đúng mùa: ruột ốc móng tay 95k/kg, vụn bề bề 135k/kg",
+    "summary": "Một sạp trong chợ khu bán hải sản Nam Định bóc mới liên tục: ruột ốc móng tay 95k/kg, thịt giòn ngọt, đã làm sạch kỹ, không sạn cát; vụn bề bề 135k/kg, ngọt thịt; sẵn hàng ship nhanh tận cửa.",
+    "content": "Một sạp trong chợ khu bán hải sản Nam Định đúng mùa, hàng bóc mới liên tục từ Nam Định lên, tươi ngon, sạch sẽ.\nRuột ốc móng tay 95k/kg (có xíu nước): thịt giòn ngọt, đã làm sạch kỹ, không sạn cát; xào rau muống, xào nấm, sả ớt hay nhúng lẩu đều được.\nVụn bề bề 135k/kg: ngọt thịt, tươi ngon; chuyên trị món xào mì, nấu canh hoặc làm nem hải sản.\nSẵn hàng, ship nhanh tận cửa.\nThông tin liên hệ nằm trong bài gốc tại group.",
+    "url": "https://facebook.com/groups/1770535389850168/permalink/4808919859345024/",
+    "image": null,
+    "source": "Chợ cư dân"
+  },
+  {
+    "ts": "2026-12-05T14:23:34+07:00",
+    "flow": "facebook",
+    "category": "Bảng tin cư dân",
+    "title": "Nước dừa sen lạnh 30k/cốc 700ml, dừa chai 35k/chai, quẩy bơ mềm 55k/10 chiếc",
+    "summary": "Một sạp trong chợ khu bán đồ uống, quà chiều cuối tuần: nước dừa sen lạnh 30k/cốc to 700ml, dừa chai 60k/2 chai hoặc 35k/chai, quẩy bơ mềm 55k/10 chiếc hoặc 35k/5 chiếc; ship sau 15h.",
+    "content": "Một sạp trong chợ khu bán đồ uống, quà chiều cuối tuần.\nNước dừa sen lạnh: 30k/cốc to 700ml.\nDừa chai: 60k/2 chai, 35k/chai.\nQuẩy bơ mềm: 55k/10 chiếc, 35k/5 chiếc.\nShip sau 15h.\nThông tin liên hệ nằm trong bài gốc tại group.",
+    "url": "https://facebook.com/groups/1770535389850168/permalink/4808916996011977/",
+    "image": null,
+    "source": "Chợ cư dân"
+  },
+  {
     "ts": "2026-12-05T00:26:00+07:00",
     "flow": "internet",
     "category": "Game",
@@ -3177,126 +3298,5 @@
     "url": "https://facebook.com/groups/1770535389850168/permalink/4804781529758857/",
     "image": null,
     "source": "Chợ cư dân"
-  },
-  {
-    "ts": "2026-12-02T20:54:30+07:00",
-    "flow": "facebook",
-    "category": "Bảng tin cư dân",
-    "title": "Vịt bầu to nạc, 200.000 đồng/2 con, chốt sáng mai",
-    "summary": "Một sạp trong chợ khu gom vịt bầu cân to, nạc dày thịt, chốt đơn sáng mai: 200.000 đồng/2 con, vịt sau thịt nặng 3,7–4kg/2 con; giá mở hàng cho đàn mới.",
-    "content": "Một sạp trong chợ khu gom vịt bầu cân to, nạc dày thịt, chốt đơn sáng mai.\nGiá: 200.000 đồng/2 con. Vịt sau thịt nặng 3,7–4kg/2 con.\nSạp cho biết đây là giá mở hàng chào đàn mới.\nThông tin liên hệ nằm trong bài gốc tại group.",
-    "url": "https://facebook.com/groups/1770535389850168/permalink/4804781206425556/",
-    "image": null,
-    "source": "Chợ cư dân"
-  },
-  {
-    "ts": "2026-12-02T20:52:58+07:00",
-    "flow": "facebook",
-    "category": "Bảng tin cư dân",
-    "title": "Sữa chua uống Yakult: 250.000 đồng/thùng 50 lọ",
-    "summary": "Một sạp trong chợ khu gom sữa chua uống lên men, giao chiều nay, miễn phí ship: 250.000 đồng/thùng 50 lọ, có vị ít đường, có đường và vị đào, được mix 3 vị trong một thùng; sữa về liên tục, date mới.",
-    "content": "Một sạp trong chợ khu gom sữa chua uống lên men, giao chiều nay, miễn phí ship.\nGiá: 250.000 đồng/thùng 50 lọ (10 vỉ). Các vị: ít đường, có đường, vị đào; được mix 3 vị trong một thùng.\nSữa chua uống men sống, dung tích 65ml/chai, phù hợp cho trẻ từ 1 tuổi trở lên. Sạp cho biết sữa về liên tục, date mới, khách đặt mới lấy.\nThông tin liên hệ nằm trong bài gốc tại group.",
-    "url": "https://facebook.com/groups/1770535389850168/permalink/4804778933092450/",
-    "image": null,
-    "source": "Chợ cư dân"
-  },
-  {
-    "ts": "2026-12-02T20:52:50+07:00",
-    "flow": "facebook",
-    "category": "Bảng tin cư dân",
-    "title": "Cua biển đỏ 90.000 đồng/kg, giao thứ 6, hỗ trợ xay sẵn",
-    "summary": "Một sạp trong chợ khu bán cua biển đỏ, giao thứ 6: 90.000 đồng/kg, nấu canh ngọt, hỗ trợ xay sẵn vì càng cua to cứng, máy xay gia đình khó xay.",
-    "content": "Một sạp trong chợ khu bán cua biển đỏ, giao thứ 6.\nGiá: 90.000 đồng/kg. Loại này nấu canh ngọt, không bị nồng.\nSạp hỗ trợ xay sẵn vì cua càng to cứng, máy xay gia đình khó xay.\nThông tin liên hệ nằm trong bài gốc tại group.",
-    "url": "https://facebook.com/groups/1770535389850168/permalink/4804778769759133/",
-    "image": null,
-    "source": "Chợ cư dân"
-  },
-  {
-    "ts": "2026-12-02T19:45:35+07:00",
-    "flow": "facebook",
-    "category": "Facebook",
-    "title": "Jensen Huang thừa nhận chip AI Nvidia bị tuồn sang Trung Quốc",
-    "summary": "CEO Nvidia thừa nhận trước Quốc hội Mỹ rằng các dòng chip AI tiên tiến của tập đoàn đã bị chuyển trái phép sang Trung Quốc.",
-    "content": "CEO Nvidia Jensen Huang thừa nhận trước Quốc hội Mỹ, trong lời khai có tuyên thệ, rằng các dòng chip AI tiên tiến được săn đón của tập đoàn đã bị chuyển trái phép sang Trung Quốc.\nTuyên bố này đánh dấu sự đảo ngược lập trường của ông sau nhiều năm phủ nhận việc các biện pháp hạn chế thương mại của Mỹ bị vi phạm.",
-    "url": "https://facebook.com/groups/j2team.community/permalink/3275155056149925/",
-    "image": null,
-    "source": "J2Team Community"
-  },
-  {
-    "ts": "2026-12-02T17:44:07+07:00",
-    "flow": "facebook",
-    "category": "Facebook",
-    "title": "Bức thư cuối Warren Buffett gửi cổ đông",
-    "summary": "Những lời khuyên tổng kết cả đời của Buffett khi thông báo nghỉ hưu tháng 11/2025: học từ thất bại, chọn đúng người để theo, và sống xứng đáng với điều mình muốn người khác nhớ về mình.",
-    "content": "Bài đăng trích phần được cho là hay nhất trong bức thư cuối Warren Buffett gửi cổ đông, khi ông thông báo nghỉ hưu vào tháng 11/2025.\n\"Đừng quá tự trách bản thân về những sai lầm trong quá khứ — học một chút từ thất bại và bước tiếp. Không bao giờ là quá muộn để cải thiện bản thân. Chọn đúng người để theo và học tập họ.\"\nBài viết nhắc câu chuyện Alfred Nobel đọc cáo phó của chính mình trên báo khi anh trai mất vì tòa soạn in nhầm, rồi nhận ra cần thay đổi — và khuyên: đừng chờ đến lúc đó, hãy tự quyết định bạn muốn người khác nhớ gì về mình và sống thật xứng đáng.\n\"Sự vĩ đại không đến từ tiền, danh vọng hay quyền lực. Khi bạn giúp người khác bằng bất cứ cách nào trong hàng nghìn cách khác nhau, bạn đang giúp cả thế giới. Lòng tốt rẻ nhưng mà vô giá.\"",
-    "url": "https://facebook.com/groups/j2team.community/permalink/3275023292829768/",
-    "image": null,
-    "source": "J2Team Community"
-  },
-  {
-    "ts": "2026-12-02T12:39:39+07:00",
-    "flow": "facebook",
-    "category": "Facebook",
-    "title": "LumReels — tool mã nguồn mở làm faceless reels",
-    "summary": "Công cụ tự làm để chạy video faceless reels: hơn 100 mẫu Việt Nam hóa, có trình chỉnh sửa kiểu CapCut, chạy với nhiều AI và tối ưu token tiết kiệm khoảng 20-30%.",
-    "content": "Tác giả chia sẻ công cụ tự làm để chạy faceless reels, mã nguồn mở trên GitHub: https://github.com/lumtekvn/lumreels\nHơn 100 mẫu, có nhiều mẫu bản địa, Việt Nam hóa; có luôn trình chỉnh sửa với giao diện tương tự CapCut và các tính năng cơ bản để chạy tự động.\nChạy với gần như đầy đủ các AI, nhưng tốt nhất với Claude; tối ưu token sử dụng để làm video dựa vào guidance, tiết kiệm khoảng 20-30% so với việc đưa cả một clip vào rồi bảo nó làm giống.\nTác giả khuyên cài cùng vienue-tts để chạy tiếng Việt cho chuẩn.",
-    "url": "https://facebook.com/groups/j2team.community/permalink/3274742566191174/",
-    "image": null,
-    "source": "J2Team Community"
-  },
-  {
-    "ts": "2026-12-02T17:38:50+07:00",
-    "flow": "facebook",
-    "category": "Facebook",
-    "title": "Cháy ô tô 16 chỗ trước chợ Bến Thành, người dân xúm vào giúp đỡ",
-    "summary": "Vụ cháy ô tô 16 chỗ xảy ra khoảng 9h sáng nay trước chợ Bến Thành (TPHCM); người dân xung quanh nhanh chóng hỗ trợ khi thấy xe gặp nạn.",
-    "content": "Vụ cháy ô tô 16 chỗ xảy ra khoảng 9h sáng nay trước chợ Bến Thành (TPHCM).\nBài đăng ghi lại hình ảnh người dân xung quanh nhanh chóng hỗ trợ khi thấy xe gặp nạn, với dòng chú thích: \"Người Việt Nam tôi mỗi khi thấy ai đó gặp nạn\".",
-    "url": "https://facebook.com/groups/kosocho/permalink/2913436339065433/",
-    "image": null,
-    "source": "Kosocho"
-  },
-  {
-    "ts": "2026-12-02T16:16:31+07:00",
-    "flow": "facebook",
-    "category": "Facebook",
-    "title": "6 khách Ấn Độ đi xe, tranh cãi tiền cước với tài xế",
-    "summary": "Tài xế lấy 10k/người, nhóm 6 khách đòi trả 40k; tài xế không đi thì khách đòi báo cảnh sát và định chặn luôn tài xế.",
-    "content": "6 khách Ấn Độ đi xe, tài xế lấy 10k/người thì nhóm khách đòi trả có 40k.\nAnh tài không đi thì khách đòi báo cảnh sát và định chặn luôn tài xế.",
-    "url": "https://facebook.com/groups/kosocho/permalink/2913355809073486/",
-    "image": null,
-    "source": "Kosocho"
-  },
-  {
-    "ts": "2026-12-02T17:18:41+07:00",
-    "flow": "facebook",
-    "category": "Facebook",
-    "title": "Shark Bình bị truy tố thêm 3 tội danh vụ tiền số AntEx",
-    "summary": "Sau án 10 năm tù vì giúp Mr Pips rửa tiền, Shark Bình tiếp tục bị truy tố 3 tội danh mới liên quan dự án tiền số AntEx.",
-    "content": "Sau án 10 năm tù vì giúp Mr Pips rửa tiền, Shark Bình tiếp tục bị truy tố 3 tội danh mới liên quan dự án tiền số AntEx: lừa đảo chiếm đoạt tài sản, vi phạm quy định về kế toán gây hậu quả nghiêm trọng và trốn thuế.",
-    "url": "https://facebook.com/groups/kosocho/permalink/2913415869067480/",
-    "image": null,
-    "source": "Kosocho"
-  },
-  {
-    "ts": "2026-12-02T18:47:27+07:00",
-    "flow": "facebook",
-    "category": "Facebook",
-    "title": "Mẹo tiết kiệm token khi làm việc với model lớn",
-    "summary": "Chia hình thức suy luận theo model có sẵn và dùng file HANDOFF.md làm \"bộ não\" của bot để giữ ngữ cảnh thấp, ít chạm giới hạn 5h/tuần.",
-    "content": "Chia ra các hình thức suy luận theo model có sẵn: hỏi/đáp dùng model thấp, triển khai code và logic khó dùng model cao (cứ gửi thẳng prompt, bot tự hiểu) — thay vì một model xử lý mọi câu hỏi dù dễ nhất, bot sẽ tự chia việc, giúp tiết kiệm ngữ cảnh, tiết kiệm token và ít chạm giới hạn 5h/tuần.\nHANDOFF.md được ví như \"bộ não\" của bot: sau khi /clear đoạn chat hay bắt đầu phiên mới, miễn còn trong cùng thư mục làm việc, bot sẽ nhớ nhờ file tóm tắt toàn bộ nội dung trò chuyện trước đó. Có thể đặt nhắc nhở khi mức dùng chạm ngưỡng, handoff xong rồi bắt đầu phiên chat mới hoặc /clear để tiếp tục; sau khi làm xong, ngữ cảnh hiện tại có thể giảm từ 30-40% xuống chỉ còn 3-7%.\nTheo tác giả, lỗi không biết handoff hay không để ý phần trăm sử dụng là nguyên nhân chính khiến nhiều người than hết giới hạn 5h hay giới hạn tuần.",
-    "url": "https://facebook.com/groups/aiartworksvn/permalink/4639155149630666/",
-    "image": null,
-    "source": "AI Artworks VN"
-  },
-  {
-    "ts": "2026-12-02T19:26:13+07:00",
-    "flow": "facebook",
-    "category": "Facebook",
-    "title": "Web game miễn phí code bằng Claude, chủ đề võ lâm/Warcraft",
-    "summary": "Web game miễn phí, code 100% bằng Claude, mỗi prompt một map, dành cho người thích tựa game võ lâm hoặc Warcraft.",
-    "content": "Bài đăng giới thiệu web game miễn phí, code 100% bằng Claude, mỗi prompt một map, dành cho người ưa thích tựa game võ lâm hoặc Warcraft.",
-    "url": "https://facebook.com/groups/aiartworksvn/permalink/4639199392959575/",
-    "image": null,
-    "source": "AI Artworks VN"
   }
 ]
