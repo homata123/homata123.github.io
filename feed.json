@@ -1,5 +1,93 @@
 [
   {
+    "ts": "2026-12-05T19:00:00+07:00",
+    "flow": "internet",
+    "category": "AI & Công nghệ",
+    "title": "OpenAI tuyên bố model nội bộ bác bỏ giả thuyết Poincaré trơn 4 chiều",
+    "summary": "OpenAI đăng 6 bản thảo lên kho openai/math: một model nội bộ chưa phát hành được cho là đã dựng được các \"exotic 4-sphere\"; nếu đúng, giả thuyết Poincaré trơn 4 chiều — bài toán mở nổi tiếng của tô-pô — là sai. Chưa qua bình duyệt độc lập.",
+    "content": "OpenAI đăng 6 bản thảo (ngày 4/12) lên kho openai/math, cho rằng một model nội bộ chưa phát hành đã dựng được các \"exotic 4-sphere\" — những không gian trơn có tô-pô của mặt cầu 4 chiều chuẩn nhưng cấu trúc trơn khác — qua hai hướng: đồng điều Khovanov và monopole phi Abel.\nNếu các bản thảo đứng vững, giả thuyết Poincaré trơn 4 chiều, một trong những bài toán mở nổi tiếng nhất của tô-pô, sẽ là sai.\nCần thận trọng: bản kiểm chứng Lean đi kèm chỉ chứng minh sự tồn tại của một đa tạp trơn đồng phôi nhưng không vi phôi với mặt cầu 4 chiều chuẩn, chưa bao quát toàn bộ kết quả hình học trong bài. OpenAI tự gọi các bản thảo là dữ liệu nghiên cứu thô và cảnh báo kết quả chưa được hình thức hóa có thể có vấn đề — cần chờ giới tô-pô thẩm định độc lập.",
+    "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+    "image": null,
+    "source": "OpenAI / GitHub"
+  },
+  {
+    "ts": "2026-12-05T19:00:00+07:00",
+    "flow": "internet",
+    "category": "AI & Công nghệ",
+    "title": "OpenAI đưa ChatGPT Enterprise tới toàn bộ cơ quan bang California",
+    "summary": "Thỏa thuận toàn bang công bố 4/12: cơ quan bang và địa phương đủ điều kiện dùng ChatGPT Enterprise không phí nền tảng theo người dùng, giảm 50% phí sử dụng, không yêu cầu tối thiểu số ghế hay cam kết chi tiêu.",
+    "content": "OpenAI và bang California công bố thỏa thuận toàn bang (4/12; hợp đồng được Sở Công nghệ California chốt ngày 1/12): các cơ quan bang và địa phương đủ điều kiện được dùng ChatGPT Enterprise mà không thu phí nền tảng theo người dùng, giảm 50% phí sử dụng, không yêu cầu tối thiểu số ghế hay cam kết chi tiêu.\nThỏa thuận còn mở quyền truy cập API Platform để đội ngũ công nghệ của chính quyền xây tính năng AI vào dịch vụ của mình, như xử lý hồ sơ, quản lý vụ việc và cải thiện quy trình phục vụ công dân.\nĐây là bước mở rộng chương trình OneGov 2.0 của OpenAI — vốn bao phủ chính quyền liên bang, bang, địa phương và bộ lạc — sang chính quyền bang lớn nhất nước Mỹ. Trước đó Anthropic đã có thỏa thuận tương tự với bang từ tháng 7, cũng với mức giảm 50%.",
+    "url": "https://statescoop.com/california-expands-ai-access-statewide-through-new-agreement-with-openai/",
+    "image": null,
+    "source": "StateScoop"
+  },
+  {
+    "ts": "2026-12-05T19:00:00+07:00",
+    "flow": "internet",
+    "category": "AI & Công nghệ",
+    "title": "Nvidia có thể nộp báo cáo quý muộn vì rà soát rủi ro sau vụ Huang",
+    "summary": "Theo Semafor (Reuters đưa lại 5/12), Nvidia dự kiến nộp muộn báo cáo tài chính quý gửi SEC để rà soát thêm phần công bố rủi ro sau những tiết lộ về quan hệ của CEO Jensen Huang; cổ phiếu giảm hơn 6% trước giờ mở cửa.",
+    "content": "Theo phóng viên Rohan Goswami của Semafor (Reuters đưa lại ngày 5/12), Nvidia dự kiến nộp muộn báo cáo tài chính quý gửi Ủy ban Chứng khoán Mỹ (SEC), dù chỉ vài ngày trước CFO Colette Kress nói hồ sơ gần xong và đúng tiến độ.\nLý do là công ty cần rà soát thêm phần công bố rủi ro sau những tiết lộ về quan hệ của CEO Jensen Huang. Cổ phiếu Nvidia giảm hơn 6% trong phiên giao dịch trước giờ mở cửa.\nBối cảnh: Huang vừa bị chất vấn tại Thượng viện Mỹ hôm thứ Năm về cáo buộc máy tính chứa chip Nvidia bị buôn lậu vào Trung Quốc, và về quan hệ của ông với Alice Huang — người mà giới chức Mỹ cáo buộc có liên hệ với tình báo Trung Quốc, cáo buộc mà Bắc Kinh phủ nhận.",
+    "url": "https://www.reuters.com/world/china/nvidia-likely-delay-its-quarterly-financial-report-semafor-reports-2026-12-04/",
+    "image": null,
+    "source": "Reuters"
+  },
+  {
+    "ts": "2026-12-05T19:00:00+07:00",
+    "flow": "internet",
+    "category": "Bảo mật",
+    "title": "OpenEMR bị khai thác: hơn 1.000 cuộc tấn công, cài webshell trong chưa đầy 4 phút",
+    "summary": "Theo VulnCheck qua The Hacker News (5/12), kẻ tấn công đã khai thác 8 lỗ hổng OpenEMR — phần mềm hồ sơ sức khỏe điện tử của hơn 100.000 nhà cung cấp — chỉ một ngày sau khi hơn 100 lỗ hổng được công bố.",
+    "content": "Theo VulnCheck (qua The Hacker News, 5/12), các tác nhân đe dọa đã khai thác 8 lỗ hổng của OpenEMR — phần mềm hồ sơ sức khỏe điện tử mã nguồn mở được hơn 100.000 nhà cung cấp y tế sử dụng — chỉ một ngày sau khi hơn 100 lỗ hổng được công bố.\nHơn 1.000 cuộc tấn công nhắm vào OpenEMR đã được ghi nhận trên mạng honeypot của VulnCheck kể từ 9/11, từ 12 địa chỉ IP. Kẻ tấn công trộm thông tin đăng nhập cơ sở dữ liệu, triển khai webshell PHP và thực thi implant đa kiến trúc với nhiều lớp duy trì quyền truy cập cùng backdoor SSH.\nCác lỗi bị khai thác gồm: CVE-2026-24849 (đọc file tùy ý, 9.9), CVE-2026-32238 (command injection, 9.1), CVE-2026-126443 (vượt qua xác thực Patient Finder, 6.5), CVE-2026-124446/124450/124490 (đọc/ghi file tùy ý, 8.7–9.4), CVE-2026-124469 (SQL injection, 9.4), CVE-2026-124488 (vượt qua form Encounter, 8.6).\nTrong chiến dịch webshell, kẻ tấn công đi từ trộm thông tin đăng nhập tới triển khai webshell rồi xác minh payload trên đĩa — cho phép đọc/ghi file tùy ý — trong chưa đầy 4 phút. Người dùng được khuyến nghị cập nhật lên phiên bản 8.5.0 (phát hành 26/10); nếu chưa vá được thì hạn chế truy cập internet trực tiếp và kiểm tra webshell, khóa SSH lạ.",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi5U7YGcWksEQiJoUlL40RDdHxbxG-ahWKrS2QVQxxVMREzc3sNAghds2i1f_iVluq-OEKYCW-WKvqDr2ODQHPNW6-H7MxgXCVmsc57pRK3IkkFAfAYprON0CoS05jdc6u1sooXXEBG7aR5z0mKKHBpRd9_VaFZSoweplyANRJtF-rh9DXtpMWbmzs5hK1u/s1600/open-veeam.jpg",
+    "source": "The Hacker News"
+  },
+  {
+    "ts": "2026-12-05T19:00:00+07:00",
+    "flow": "internet",
+    "category": "Khoa học",
+    "title": "Rối lượng tử ở nhiệt độ phòng trong vật liệu siêu mỏng",
+    "summary": "Nhóm Purdue (Nature Materials, 4/12) tạo được rối lượng tử giữa một spin electron và một spin hạt nhân carbon-13 trong hexagonal boron nitride ở nhiệt độ phòng — điều trước đây thường cần làm lạnh sâu.",
+    "content": "Nhóm nghiên cứu Đại học Purdue do Tongcang Li dẫn đầu đã chứng minh rối lượng tử ở nhiệt độ phòng giữa một spin electron và một spin hạt nhân carbon-13 trong hexagonal boron nitride (hBN), một vật liệu siêu mỏng. Kết quả đăng trên Nature Materials (4/12).\nNhóm đã tạo các trạng thái rối tối đa (trạng thái Bell) và xác minh sự rối bằng chụp cắt lớp trạng thái lượng tử. Việc tạo rối ở nhiệt độ phòng là bước tiến đáng kể, vì rối lượng tử trước đây thường đòi hỏi làm lạnh sâu.\nNhóm dùng spin hạt nhân làm bộ nhớ lượng tử cho cảm biến spin electron, giúp đo tín hiệu từ trong thời gian dài hơn với độ phân giải tần số tốt hơn hẳn: thời gian kết hợp của spin electron kéo dài từ khoảng 148 nano giây lên 38 micro giây (gấp khoảng 250 lần) nhờ kỹ thuật tách động (dynamical decoupling). Ứng dụng tiềm năng là cảm biến lượng tử hiệu quả hơn, hoạt động không cần làm lạnh.",
+    "url": "https://phys.org/news/2026-12-room-temperature-spooky-action-efficient.html",
+    "image": null,
+    "source": "phys.org"
+  },
+  {
+    "ts": "2026-12-05T19:00:00+07:00",
+    "flow": "internet",
+    "category": "Khoa học",
+    "title": "Tinh thể siêu rắn từ exciton tương tác mạnh",
+    "summary": "Nhóm Université Côte d'Azur/CNRS (Nature Physics, 4/12) tạo được tinh thể siêu rắn — vừa có trật tự tinh thể vừa chảy không ma sát — từ các exciton trong gallium arsenide, với một hạt trên mỗi vị trí lưới.",
+    "content": "Các nhà nghiên cứu tại Université Côte d'Azur, CNRS, CRHEA và các cơ quan khác đã tạo được tinh thể siêu rắn — vật chất kết hợp trật tự không gian của chất rắn với hành vi siêu lỏng (chảy không ma sát) — từ các exciton bán dẫn, tức các cặp electron–lỗ trống liên kết. Bài báo đăng trên Nature Physics (4/12).\nTrong thí nghiệm, các điện cực nhỏ tạo điện trường lên hai lớp gallium arsenide (GaAs), hình thành lưới bẫy cách nhau 250 nm, trong đó các exciton tự hình thành tinh thể lượng tử lưỡng cực tại các mức lấp đầy phân số, ở khoảng 10 mK.\nDùng giao thoa không gian, nhóm phát hiện hành vi lượng tử của exciton vẫn phối hợp trên toàn tinh thể, kèm các xoáy lượng tử nhỏ — xác nhận các tinh thể exciton hành xử như siêu lỏng, tức là siêu rắn.\nĐiểm mới: siêu rắn tinh thể trước đây chỉ được hình dung trong nghiên cứu heli siêu rắn, nơi khuyết tật hay lỗ trống được cho là cần thiết để duy trì tính siêu lỏng. Công trình này cho thấy khuyết tật không cần thiết ở quy mô vài trăm hạt, và mở ra một khung thực nghiệm mới cho vật chất lượng tử tương quan mạnh.",
+    "url": "https://phys.org/news/2026-12-physicists-supersolid-crystals-strongly-interacting.html",
+    "image": "https://scx1.b-cdn.net/csz/news/800a/2026/physicists-create-supe.jpg",
+    "source": "phys.org"
+  },
+  {
+    "ts": "2026-12-05T19:00:00+07:00",
+    "flow": "internet",
+    "category": "Khoa học",
+    "title": "Bão mặt trời kéo vệ tinh lệch quỹ đạo theo ba kiểu khác nhau",
+    "summary": "ESA công bố 2/12: phân tích 278 cơn bão địa từ bằng dữ liệu Swarm, GRACE và GRACE Follow-On cho thấy ba nguồn bão mặt trời làm khí quyển trên nóng lên theo ba kiểu khác nhau, tạo ra ba dạng lực cản khác nhau cho vệ tinh.",
+    "content": "Các nhà nghiên cứu Đại học Oulu (Phần Lan) và ESA đã phân tích 278 cơn bão địa từ bằng dữ liệu từ sứ mệnh Swarm của ESA cùng các sứ mệnh GRACE và GRACE Follow-On (Mỹ–Đức). Kết quả đăng trên Journal of Geophysical Research, ESA công bố ngày 2/12.\nKhi bão mặt trời làm khí quyển trên nóng lên và giãn nở, vệ tinh ở quỹ đạo thấp gặp mật độ khí cao hơn và chịu lực cản lớn hơn — có thể làm chậm vệ tinh, lệch quỹ đạo và tăng nguy cơ va chạm.\nBa kiểu khác nhau: sóng xung kích từ vụ phun trào nhanh gây tăng mật độ đột ngột và mạnh nhất, nhưng tan nhanh; mây từ (CME) làm nóng dần nhưng duy trì nhiều giờ, tổng lực cản tích lũy tương đương sóng xung kích; dòng gió mặt trời nhanh yếu hơn nhưng kéo dài lâu nhất.\nTác giả chính Marcus Pedersen ví khí quyển trên như \"miếng bọt biển nhiệt\": nó phản ứng với lịch sử tích lũy của quá trình nóng lên trước đó, nên không chỉ cường độ đỉnh mà cả thời gian sự kiện quyết định lực cản thêm. Hiểu các kiểu này giúp dự báo quỹ đạo vệ tinh chính xác hơn sau bão.",
+    "url": "https://phys.org/news/2026-12-swarm-unveils-impacts-geomagnetic-storms.html",
+    "image": null,
+    "source": "phys.org"
+  },
+  {
+    "ts": "2026-12-05T18:00:17+07:00",
+    "flow": "internet",
+    "category": "Video",
+    "title": "XCreepy: ANALOG HORROR - Polished Mercury | Thực Thể Giả Dạng Đức Mẹ Maria",
+    "summary": "Video analog horror mới của XCreepy, đăng 18:00 hôm nay (5/12): thực thể giả dạng Đức Mẹ Maria — \"Polished Mercury\".",
+    "content": "Video analog horror mới của kênh XCreepy, đăng lúc 18:00 hôm nay (5/12).\nChủ đề: \"Polished Mercury\" — thực thể giả dạng Đức Mẹ Maria.",
+    "url": "https://www.youtube.com/watch?v=xTMyNpoS58s",
+    "image": "https://i.ytimg.com/vi/xTMyNpoS58s/hqdefault.jpg",
+    "source": "XCreepy"
+  },
+  {
     "ts": "2026-12-05T18:57:29+07:00",
     "flow": "facebook",
     "category": "Bảng tin cư dân",
@@ -3210,93 +3298,5 @@
     "url": "https://facebook.com/groups/j2team.community/permalink/3275855926079838/",
     "image": null,
     "source": "J2Team Community"
-  },
-  {
-    "ts": "2026-12-02T23:41:31+07:00",
-    "flow": "facebook",
-    "category": "Facebook",
-    "title": "JetBrains thông báo tăng giá gói đăng ký từ ngày 01/02/2027",
-    "summary": "Từ 01/02/2027 JetBrains tăng giá các gói IDE, bộ công cụ .NET, dotUltimate và All Products Pack; mua hoặc gia hạn trước mốc này vẫn giữ giá hiện tại, được gia hạn trước tối đa 3 năm.",
-    "content": "Từ ngày 1 tháng 2 năm 2027, JetBrains sẽ tăng giá các gói đăng ký cho các công cụ IDE, bộ công cụ .NET, dotUltimate và All Products Pack.\nLý do hãng chia sẻ là chi phí vận hành ngày càng tăng (hạ tầng, dịch vụ đi kèm, lạm phát), đồng thời cần thêm nguồn lực để đầu tư cải thiện hiệu năng, làm tính năng mới và mở rộng hỗ trợ cho nhiều công nghệ lẫn quy trình làm việc hơn. Mức tăng cụ thể khác nhau tùy từng loại tiền tệ, xem chi tiết trên trang Pricing của JetBrains.\nNếu mua mới hoặc gia hạn các gói bị ảnh hưởng trước ngày 01/02/2027, vẫn được áp dụng mức giá hiện tại. Cả gói cá nhân lẫn gói thương mại đều cho phép gia hạn trước tối đa 3 năm; khi gia hạn sớm, gói mới tính hiệu lực từ ngày thực hiện gia hạn, còn phần thời gian chưa dùng hết của gói hiện tại được quy đổi trừ vào chi phí gia hạn.",
-    "url": "https://facebook.com/groups/j2team.community/permalink/3275427892789308/",
-    "image": null,
-    "source": "J2Team Community"
-  },
-  {
-    "ts": "2026-12-02T22:50:48+07:00",
-    "flow": "facebook",
-    "category": "Facebook",
-    "title": "VietDi — app tra biển báo phụ: ~1 triệu dữ liệu biển báo, cảnh báo và địa điểm",
-    "summary": "App VietDi tra biển báo phụ với khoảng 1 triệu dữ liệu biển báo, cảnh báo và địa điểm; có trên Android, iOS, CarPlay, tặng code lifetime dịp Noel.",
-    "content": "Tác giả giới thiệu VietDi, app tra biển báo phụ, sau khoảng 1,5 tháng nhập được cỡ trăm nghìn biển báo phụ vào hệ thống.\nVietDi có sẵn trên Android và iOS, CarPlay Widget, PIP, Live Activities. App có khoảng 1 triệu dữ liệu biển báo, cảnh báo và địa điểm như trạm sạc, xăng, đăng kiểm, đỗ xe, rửa xe... và không có dẫn đường (tác giả cho rằng Google Maps là số 1).\nNguồn dữ liệu cộng đồng: hệ sinh thái VietDi hoạt động trên 2 app Camera Giao Thông VN và VietDi; tổng install tới thời điểm hiện tại khoảng 1,7 triệu lượt organic.\nDịp Noel tác giả tặng code lifetime trên group.",
-    "url": "https://facebook.com/groups/j2team.community/permalink/3275371762794921/",
-    "image": null,
-    "source": "J2Team Community"
-  },
-  {
-    "ts": "2026-12-02T21:29:45+07:00",
-    "flow": "facebook",
-    "category": "Facebook",
-    "title": "Trang chủ Apple đổi giao diện tưởng niệm Warren Buffett",
-    "summary": "Apple thay đổi giao diện trang chủ để tưởng niệm Warren Buffett sau khi ông qua đời ở tuổi 96, kèm câu nói nổi tiếng của ông về lòng tốt — vinh danh hiếm hoi thường chỉ dành cho nhân vật tầm Steve Jobs.",
-    "content": "Trang chủ Apple đã thay đổi giao diện để tưởng niệm Warren Buffett sau khi ông qua đời ở tuổi 96, kèm theo câu nói nổi tiếng của ông: \"Khi bạn giúp đỡ ai đó bằng bất kỳ cách nào trong hàng ngàn cách, bạn đang giúp đỡ cả thế giới. Lòng tốt không tốn kém nhưng cũng vô giá.\"\nĐây là sự vinh danh đặc biệt hiếm hoi mà Apple thường chỉ dành cho những nhân vật có tầm ảnh hưởng lớn tới lịch sử công ty như Steve Jobs.\nMối lương duyên giữa Warren Buffett và Apple bắt đầu từ năm 2016, khi ông phá vỡ nguyên tắc suốt nhiều thập kỷ là né tránh cổ phiếu công nghệ để chi hàng chục tỷ USD mua vào cổ phiếu Apple, biến Berkshire Hathaway trở thành một trong những cổ đông lớn nhất của hãng.\nChủ tịch điều hành Tim Cook chia sẻ rằng Buffett là người \"có một không hai, đã tin tưởng vào Apple ngay cả khi những người khác không tin\".",
-    "url": "https://facebook.com/groups/j2team.community/permalink/3275275842804513/",
-    "image": null,
-    "source": "J2Team Community"
-  },
-  {
-    "ts": "2026-12-03T07:14:25+07:00",
-    "flow": "facebook",
-    "category": "Facebook",
-    "title": "Đi ăn đồ nướng Hàn Quốc, khách phải đổi vỉ 4 lần mới được cái sạch",
-    "summary": "Khách đi ăn đồ nướng Hàn Quốc, chờ vỉ nóng thật nóng mới nướng thì phát hiện vỉ bẩn, phải đổi tới lần thứ 4 mới được cái sạch — cảnh báo nên kiểm tra vỉ trước khi nướng.",
-    "content": "Một thực khách chia sẻ trải nghiệm đi ăn đồ nướng Hàn Quốc: đa số mọi người đều để thịt lên nướng ngay khi than vỉ được đem lên, nhưng hôm đó người này ngồi chờ cho vỉ nóng thật nóng mới chịu nướng thì phát hiện vỉ bẩn.\nNgười này cho biết phải nói đổi lần thứ 4 mới được cái vỉ sạch; nếu không đổi được thì đã về luôn.\nBài đăng thu hút hơn 1.000 lượt tương tác và 176 bình luận, nhiều người chia sẻ kinh nghiệm kiểm tra vỉ trước khi nướng.",
-    "url": "https://facebook.com/groups/kosocho/permalink/2914185985657135/",
-    "image": null,
-    "source": "Kosocho"
-  },
-  {
-    "ts": "2026-12-02T21:54:18+07:00",
-    "flow": "facebook",
-    "category": "Facebook",
-    "title": "Truy tố diễn viên Trương Ngọc Ánh vì lạm dụng tín nhiệm chiếm đoạt hơn 19,1 tỉ đồng",
-    "summary": "Diễn viên Trương Ngọc Ánh bị truy tố vì lạm dụng tín nhiệm chiếm đoạt hơn 19,1 tỉ đồng; bài đăng thu hút gần 3.100 lượt tương tác.",
-    "content": "Diễn viên Trương Ngọc Ánh bị truy tố vì lạm dụng tín nhiệm chiếm đoạt hơn 19,1 tỉ đồng.\nBài đăng thu hút gần 3.100 lượt tương tác, cao nhất trong các bài Kosocho được chọn lần này.",
-    "url": "https://facebook.com/groups/kosocho/permalink/2913725025703231/",
-    "image": null,
-    "source": "Kosocho"
-  },
-  {
-    "ts": "2026-12-02T21:48:19+07:00",
-    "flow": "facebook",
-    "category": "Facebook",
-    "title": "Tiệm giặt là ở Mumbai nhận đồ rồi trả về gần như chưa giặt",
-    "summary": "Khách sạn ITC Mumbai Central lấy phí giặt là cao nên khách nhờ lễ tân gọi tiệm giặt bên ngoài; 3 ngày sau đồ trả về gần bằng giá khách sạn, đóng gói chuyên nghiệp — nhưng gần như chưa được giặt.",
-    "content": "Một người dùng chia sẻ trải nghiệm ở Mumbai, Ấn Độ: khách sạn ITC Mumbai Central lấy phí dịch vụ giặt là cao nên người này hỏi lễ tân chỗ giặt bên ngoài; lễ tân gọi bên giặt là đến nhận và nói chỗ này yên tâm nhất.\n3 ngày sau, đồ được mang trả về, lấy giá gần bằng khách sạn, đóng gói bằng bìa carton và nylon rất chuyên nghiệp, cẩn thận.\nKhi kiểm tra, cổ áo sơ mi hơi ướt, nách áo vẫn nguyên mùi lăn nách, đũng quần vẫn nguyên mùi, vệt bẩn sau lưng vẫn còn nguyên; chỉ có cổ áo đã được dùng nước làm sạch qua và vết kem đánh răng trên quần đã được gột tẩy.",
-    "url": "https://facebook.com/groups/kosocho/permalink/2913717749037292/",
-    "image": null,
-    "source": "Kosocho"
-  },
-  {
-    "ts": "2026-12-02T22:17:18+07:00",
-    "flow": "facebook",
-    "category": "Facebook",
-    "title": "Đừng để AI làm \"teo não\": 3 cách giữ tư duy lập trình sắc bén trong thời đại Vibe Coding",
-    "summary": "Tóm tắt video \"How to fix your vibe-coded brain\" của bigboxSWE: lạm dụng AI Agent dễ rơi vào trạng thái \"vibe-coded brain rot\"; 3 cách cân bằng là tự code tay hàng tuần, kết hợp có kỷ luật, và dùng AI để xử lý nợ nhận thức.",
-    "content": "Bài viết tóm tắt video \"How to fix your vibe-coded brain\" của kênh bigboxSWE.\nLạm dụng AI Agent rất dễ khiến người làm nghề rơi vào trạng thái \"vibe-coded brain rot\": commit đẩy lên xanh mướt nhưng đầu óc rỗng tuếch, đụng lỗi cơ bản cũng chỉ biết đi tìm AI. Tác giả video kể tình huống phải chui vào một EC2 container bị chậm để tìm nguyên nhân, thay vì mở terminal kiểm tra log như phản xạ bình thường thì lại tìm cách gắn AI Agent vào container đó, đốt nguyên một tiếng đồng hồ để cấu hình Agent cho tác vụ chẩn đoán vốn chỉ tốn vài phút.\n3 cách thực tế được chia sẻ:\n1. Dành riêng một khoảng thời gian tự code tay hoàn toàn: duy trì \"nghi thức\" tự code tay từ 2 đến 10 tiếng mỗi tuần, không chạm vào AI. Một nghiên cứu năm 2020 tại hội nghị ICSE (Đại học Michigan) cho thấy tự tay viết code kích hoạt mạnh các vùng não liên quan đến tập trung, trí nhớ làm việc, lập kế hoạch và nhận thức không gian.\n2. Kết hợp tự code và AI Agent một cách có kỷ luật: với phần đã quá quen thuộc thì giao hết cho AI làm cho nhanh, còn khi đụng bài toán hóc búa hay khái niệm mới thì tự gõ tay từ đầu. Có thể dùng skill guideme.md của Semyon Sinchenko: AI đóng vai người dẫn đường giải thích cấu trúc repo và các điểm mấu chốt, nhưng tuyệt đối không viết code hộ.\n3. Dùng chính AI để xử lý Cognitive Debt (nợ nhận thức): yêu cầu AI giải thích lại hệ thống ở tầng kiến trúc và logic, tạo các bản giải thích tương tác, hoặc yêu cầu AI giải thích nguyên nhân gốc rễ thay vì chỉ bảo \"fix đi\".\nKết luận của bài viết: những người khai thác AI hiệu quả nhất hiện nay đa phần là những kỹ sư đã cực kỳ cứng tay từ trước khi AI xuất hiện; công cụ giúp khuếch đại năng lực, nhưng nền tảng tư duy là thứ không thể mua bằng token.",
-    "url": "https://facebook.com/groups/vgu.tech.alumni/permalink/1523899042979938/",
-    "image": null,
-    "source": "VGU Tech Alumni"
-  },
-  {
-    "ts": "2026-12-02T22:03:58+07:00",
-    "flow": "facebook",
-    "category": "Facebook",
-    "title": "Lập trình viên đang ở vị thế tốt hơn nhiều so với chúng ta nghĩ trong kỷ nguyên AI",
-    "summary": "Tóm tắt video của NovaLabs: tâm lý bi quan cho rằng AI sẽ xóa sổ nghề lập trình xuất phát từ việc đánh đồng \"viết code\" với \"làm kỹ sư phần mềm\"; nhu cầu thuê dev sửa sản phẩm do AI tạo ra tăng hơn 8 lần từ 2023.",
-    "content": "Bài viết tóm tắt video \"Developers Might Be in a Better Position Than You Think\" của kênh NovaLabs.\nTâm lý bi quan cho rằng AI sẽ xóa sổ nghề lập trình xuất phát từ việc đánh đồng chuyện \"viết code\" với \"làm kỹ sư phần mềm\". Khi AI giúp bất kỳ ai cũng có thể tạo ra ứng dụng dễ dàng gấp 10 lần, số lượng hệ thống lỗi, hở bảo mật và cần người hiểu bản chất vào xử lý cũng tăng vọt.\nThực tế được nêu: một chủ doanh nghiệp hay founder không biết gì về React hay Database hoàn toàn có thể mô tả ý tưởng để AI dựng ra phiên bản đầu tiên của sản phẩm — cho đến ngày hệ thống bắt đầu dở chứng: website sập, database trả về sai dữ liệu, luồng thanh toán bị gãy, hoặc dính lỗ hổng bảo mật mà người tạo ra nó còn chẳng biết là tồn tại. AI coding agent sửa đi sửa lại không được, đốt sạch cả trăm nghìn token mà lỗi cũ vẫn nằm đó; cuối cùng vẫn phải tìm một người thực sự hiểu bên dưới hệ thống đang chạy cái gì — chính là lập trình viên.\nSố liệu thực tế từ Upwork: các công việc liên quan đến sửa chữa, cải thiện hoặc hoàn thiện sản phẩm do AI tạo ra đã tăng 70% so với cùng kỳ năm trước; riêng mảng phát triển phần mềm, nhóm việc làm này đã tăng hơn 8 lần kể từ năm 2023. Ngoài thị trường đã xuất hiện những đơn vị chuyên nhận dọn dẹp code do AI sinh ra với mức phí lên tới 10.000 USD mỗi tuần.\nBài viết lưu ý: AI rồi cũng sẽ ngày càng giỏi debug hơn, nên cơ hội thật sự chỉ nằm ở những người làm được nhiều hơn việc sinh code — nắm chắc kiến trúc và hiểu chuyện gì xảy ra dưới tầng sâu khi hệ thống gặp sự cố.",
-    "url": "https://facebook.com/groups/vgu.tech.alumni/permalink/1523886529647856/",
-    "image": null,
-    "source": "VGU Tech Alumni"
   }
 ]
