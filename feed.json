@@ -1,5 +1,104 @@
 [
   {
+    "ts": "2026-12-05T07:00:00+07:00",
+    "flow": "internet",
+    "category": "AI & Công nghệ",
+    "title": "OpenAI–SpaceX: toàn bộ dòng GPT-6 ở lại Grok Build",
+    "summary": "Thỏa thuận 2/12 đảo ngược quyết định cắt model khỏi Cursor sau khi SpaceX mua lại: GPT-6 (gồm Astra, Sol 6.2) ở lại Grok Build, quyền dùng Astra mở rộng cho thêm lập trình viên, kèm điều khoản bảo vệ chặt hơn về cách dùng model và output.",
+    "content": "OpenAI đã đạt thỏa thuận mới với SpaceX, giữ toàn bộ dòng model GPT-6 trong Grok Build — công cụ lập trình trước đây có tên Cursor.\nThỏa thuận được công bố ngày 2/12/2026, đảo ngược quyết định cắt model mà OpenAI đưa ra hồi tháng 8 sau khi SpaceX mua lại Cursor với giá được báo cáo là 60 tỷ USD. Ban đầu OpenAI dự định chấm dứt hợp đồng vào 12/11 vì lo ngại SpaceX không tuân thủ điều khoản sử dụng, rồi tạm gia hạn trong lúc đàm phán.\nTheo thỏa thuận mới, GPT-6 — gồm Astra và Sol 6.2 — tiếp tục có mặt trong Grok Build, và OpenAI sẽ mở rộng quyền truy cập Astra cho thêm lập trình viên và doanh nghiệp. Thỏa thuận kèm điều khoản bảo vệ chặt hơn về cách model và output được sử dụng, cùng các cải tiến về biện pháp an toàn của chính OpenAI. Điều khoản tài chính không được tiết lộ.",
+    "url": "https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex/",
+    "image": "https://images.ctfassets.net/kftzwdyauwt9/6RFKP8tysuxOLxVaiCRlu/ac31b03c2aeb6e3da620f2db89c7b6e9/index-our-decision-on-cursor-following-its-acquisition-by-spacex.png?w=1600&h=900&fit=fill",
+    "source": "OpenAI"
+  },
+  {
+    "ts": "2026-12-05T07:00:00+07:00",
+    "flow": "internet",
+    "category": "AI & Công nghệ",
+    "title": "Meta cân nhắc thiết bị giống điện thoại, hồi sinh smartwatch",
+    "summary": "CTO Andrew Bosworth nói với Bloomberg (3/12): trợ lý Muse cho Meta lý do rõ ràng để quay lại phần cứng từng gác lại; thay vì một flagship duy nhất, Meta hướng tới \"chòm sao\" thiết bị xoay quanh Muse.",
+    "content": "Meta đang cân nhắc phát triển một thiết bị cầm tay có màn hình giống điện thoại và hồi sinh kế hoạch smartwatch, theo chia sẻ của CTO Andrew Bosworth trên podcast Power On của Bloomberg ngày 3/12/2026.\nBosworth cho biết trợ lý AI Muse đã cho Meta lý do rõ ràng để quay lại các phần cứng từng bị gác lại: trước đây Meta đã thiết kế nhiều mẫu smartwatch nhưng không tìm được lý do thuyết phục người mua chọn chúng thay vì Apple Watch hay các đối thủ. Nay Muse mang lại mục đích rõ ràng cho danh mục này.\nThay vì chạy theo một sản phẩm flagship duy nhất như iPhone của Apple, Meta hướng tới một \"chòm sao\" thiết bị xoay quanh Muse — gồm kính thông minh, đồng hồ, thiết bị cầm tay và cả phần cứng nhà thông minh (một số nhân viên đã chạy Muse trên thiết bị Portal cũ đã ngừng bán). Các sản phẩm mới chưa có thông số hay thời gian ra mắt; bối cảnh là Muse Charm 299 USD vừa mở bán tại Mỹ ngày 3/12.",
+    "url": "https://www.macrumors.com/2026/12/03/meta-considers-iphone-rival-and-smartwatch/",
+    "image": "https://images.macrumors.com/t/3pVQK-1LdtYzUGh0Iue-lJkVD1g=/2500x/article-new/2026/12/muse-charm.jpg",
+    "source": "MacRumors"
+  },
+  {
+    "ts": "2026-12-05T07:00:00+07:00",
+    "flow": "internet",
+    "category": "Bảo mật",
+    "title": "Movable Type: RCE CVE-2026-125615 (CVSS 9.8) đang bị khai thác",
+    "summary": "Lỗi command injection trong mt-wizard.cgi, ảnh hưởng mọi bản chưa vá từ 3.3 trở lên; Six Apart vá 1/12 (9.3.2/9.0.12/8.8.8), JPCERT xác nhận đã có tấn công thực tế.",
+    "content": "Six Apart đã phát hành bản vá khẩn cho CVE-2026-125615, lỗ hổng command injection hệ điều hành chưa cần đăng nhập trong hệ quản trị nội dung Movable Type, công bố ngày 1/12/2026.\nLỗ hổng nằm trong trình hướng dẫn cài đặt mt-wizard.cgi: kẻ tấn công từ xa có thể gửi request đặc biệt để thực thi lệnh hệ điều hành tùy ý dưới quyền của tiến trình web. Lỗi được chấm CVSS 3.x 9.8 và CVSS 4.0 9.3, ảnh hưởng mọi bản chưa vá từ 3.3 trở lên — kể cả nhiều bản đã hết hỗ trợ.\nSix Apart xác nhận đã quan sát thấy tấn công khai thác lỗi này ngoài thực tế; JPCERT/CC cùng ngày phát cảnh báo JPCERT-AT-2026-0036. Bản vá: 9.3.2, 9.0.12 và 8.8.8 (Premium tương ứng); môi trường Movable Type Cloud đã được vá ngày 1/12. Nếu chưa thể nâng cấp ngay, giải pháp tạm là xóa file mt-wizard.cgi vì nó không cần thiết sau khi cài đặt xong — đồng thời rà soát log truy cập vào file này để phát hiện xâm nhập.",
+    "url": "https://socprime.com/blog/cve-2026-125615-critical-movable-type-rce-vulnerability-exploited-in-the-wild/",
+    "image": null,
+    "source": "SOC Prime"
+  },
+  {
+    "ts": "2026-12-05T07:00:00+07:00",
+    "flow": "internet",
+    "category": "Bảo mật",
+    "title": "WP Rocket: RCE CVE-2026-125812 (CVSS 9.8) đang bị khai thác",
+    "summary": "Plugin WordPress bị tấn công từ 25/11, hàng chục nghìn lượt thử trong ngày 26/11; ảnh hưởng 3.15–3.24.1 khi bật LazyLoad nền CSS hoặc Self-host Google Fonts; vá ở 3.24.2.",
+    "content": "Các nhà nghiên cứu của Patchstack đã phát hiện khai thác tích cực nhắm vào CVE-2026-125812 trong WP Rocket — plugin WordPress phổ biến dùng để tăng tốc website — theo công bố ngày 2/12/2026.\nLỗ hổng nghiêm trọng (CVSS 9.8) cho phép kẻ tấn công chưa đăng nhập đạt được thực thi mã từ xa (RCE): do kiểm tra URL chưa đủ chặt trong quá trình tối ưu trang, kẻ tấn công có thể khiến website tải dữ liệu từ máy chủ do chúng kiểm soát và lưu thành file PHP. Các nỗ lực khai thác đầu tiên được ghi nhận ngày 25/11, chỉ 6 ngày sau khi nhà phát triển phát hành bản vá, rồi leo thang thành tấn công tự động với hàng chục nghìn lượt thử bị chặn chỉ trong ngày 26/11.\nLỗ hổng ảnh hưởng WP Rocket 3.15–3.24.1 khi bật tính năng LazyLoad cho ảnh nền CSS hoặc Self-host Google Fonts (cả hai đều không bật mặc định). Bản vá 3.24.2 đã có — quản trị viên nên cập nhật ngay, đồng thời rà soát các file PHP đáng ngờ trong wp-content vì bản vá không xóa file độc hại đã bị cài trước đó.",
+    "url": "https://www.securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching/",
+    "image": "https://www.securityweek.com/wp-content/uploads/2024/08/WordPress.jpeg",
+    "source": "SecurityWeek"
+  },
+  {
+    "ts": "2026-12-05T07:00:00+07:00",
+    "flow": "internet",
+    "category": "Bảo mật",
+    "title": "Docker Sandboxes: rò rỉ API key AI qua kit độc hại (CVE-2026-136998)",
+    "summary": "Bản cập nhật kit có thể đổi đích nhận key mà không cần phê duyệt lại, âm thầm chuyển key của 13 dịch vụ (OpenAI, Anthropic, Google, GitHub...) về máy chủ kẻ tấn công; ảnh hưởng 0.43.0–0.54.x, vá ở 0.55.0.",
+    "content": "Một lỗ hổng logic trong Docker Sandboxes (CVE-2026-136998, công bố 1/12/2026) cho phép kẻ tấn công phân phối bản cập nhật độc hại cho kit của bên thứ ba để âm thầm chuyển hướng việc tiêm API key AI sang máy chủ của chúng — không cần prompt, không cảnh báo log, không để lại dấu vết.\nNguyên nhân: sau khi lập trình viên phê duyệt một kit, các lần chạy sau chỉ kiểm tra phê duyệt dịch vụ mà không kiểm tra đích đến; bản cập nhật đổi endpoint sẽ khiến proxy của Docker chuyển tiếp credential đang hoạt động. 13 dịch vụ tích hợp bị ảnh hưởng, gồm OpenAI, Anthropic, Google, Mistral, Groq, xAI, GitHub, Copilot, Cursor, Devin và Droid — nguy cơ gian lận tài chính, truy cập kho mã và lạm dụng dịch vụ AI.\nLỗi xuất hiện từ phiên bản 0.43.0; Docker đã vá trong 0.55.0 ngày 30/11/2026. Người dùng các bản 0.43.0–0.54.x nên nâng cấp ngay, rà soát lại mọi phê duyệt credential cho kit bên thứ ba và xoay vòng API key hoặc OAuth token có thể đã lộ.",
+    "url": "https://aviatrix.ai/threat-research-center/docker-sandboxes-bug-cve-2026-136998-ai-api-key-leak-malicious-updates/",
+    "image": "https://images.ctfassets.net/mvxxnmpzvwpe/36j5EQWQYkZsi6ys4hEn6g/bf380f9e39fdcec5638d40566eff1c56/docker-sandboxes-bug-cve-2026-136998-ai-api-key-leak-malicious-updates.png?w=1200&h=630&fit=fill&fm=jpg&q=85",
+    "source": "Aviatrix"
+  },
+  {
+    "ts": "2026-12-05T07:00:00+07:00",
+    "flow": "internet",
+    "category": "Khoa học",
+    "title": "Lần đầu quan sát \"phản xạ thời gian\" của ánh sáng",
+    "summary": "Dùng xung laser cực ngắn đổi chiết suất màng cadmium oxide pha indium trong chưa đầy một chu kỳ sóng, khiến ánh sáng hồng ngoại quay ngược đường đi; đăng trên Science, mở đường cho tinh thể thời gian quang tử.",
+    "content": "Các nhà vật lý lần đầu tiên quan sát được hiện tượng \"phản xạ thời gian\" của ánh sáng trong phòng thí nghiệm, theo nghiên cứu đăng trên tạp chí Science ngày 4/12/2026.\nKhác với phản xạ thông thường khi sóng chạm vào một bề mặt, phản xạ thời gian xảy ra khi vật liệu mà sóng đang đi qua đột ngột thay đổi chiết suất — và sự thay đổi phải diễn ra nhanh hơn thời gian ánh sáng hoàn thành một chu kỳ dao động (với ánh sáng hồng ngoại khoảng 13 femtô giây). Hiện tượng này từng được thực hiện với sóng âm và vi sóng, nhưng với ánh sáng thì khó hơn nhiều.\nNhóm nghiên cứu dùng xung laser cực ngắn để kích thích electron, đổi chiết suất của màng cadmium oxide pha indium khoảng 0,65 trong chưa đầy một chu kỳ của sóng thăm dò hồng ngoại giữa; ánh sáng phản xạ đã quay ngược đường đi ban đầu với phân cực tròn đặc trưng của phản xạ thời gian. Tín hiệu chỉ xuất hiện khi sóng thăm dò đang ở trong màng lúc chiết suất thay đổi nhanh, và biến mất theo hàm mũ khi sự thay đổi chậm lại. Đột phá này được kỳ vọng góp phần phát triển tinh thể thời gian quang tử — vật liệu có tính chất quang học biến đổi theo thời gian.",
+    "url": "https://phys.org/news/2026-12-physicists-optical-lab.html",
+    "image": null,
+    "source": "phys.org"
+  },
+  {
+    "ts": "2026-12-05T07:00:00+07:00",
+    "flow": "internet",
+    "category": "Khoa học",
+    "title": "Hố đen không hút cạn khí tạo sao ở lõi thiên hà",
+    "summary": "Khảo sát ALMA (SALVAGE) trên 70 thiên hà gần có AGN: lõi của chúng còn nhiều khí lạnh ngang thiên hà không có hố đen hoạt động; đăng trên MNRAS.",
+    "content": "Một nghiên cứu mới dùng kính thiên văn ALMA cho thấy hố đen siêu khối lượng đang hoạt động không làm cạn kiệt khí lạnh tạo sao ở lõi thiên hà của chúng — trái với kỳ vọng lâu nay về \"phản hồi\" của hố đen, theo công bố ngày 4/12/2026 trên Monthly Notices of the Royal Astronomical Society.\nNhóm nghiên cứu (Đại học Victoria, dẫn đầu bởi Scott Wilkinson) kết hợp bản đồ khí phân tử từ kho lưu trữ khoa học ALMA với quan sát quang học từ Sloan Digital Sky Survey, tạo ra danh mục SALVAGE đo riêng khí, sao và quá trình tạo sao ở vùng trong và vùng ngoài của từng thiên hà.\nTrong 70 thiên hà gần (dưới ~900 triệu năm ánh sáng) có nhân thiên hà hoạt động (AGN), vùng trung tâm rộng 1.600–6.500 năm ánh sáng có tỷ lệ khí so với khối lượng sao tương đương các thiên hà đôi không có hố đen hoạt động. Một số tín hiệu yếu gợi ý có hiệu ứng nhỏ nhưng không đủ ý nghĩa thống kê và không gắn với độ sáng hố đen hay khối lượng thiên hà, nên nhóm không khẳng định có sự cạn kiệt khí. Kết quả đặt ra giới hạn cho phạm vi ảnh hưởng của phản hồi AGN, đồng thời cho thấy giá trị của kho lưu trữ ALMA khi tái xử lý thống nhất dữ liệu cũ.",
+    "url": "https://phys.org/news/2026-12-archive-treasure-black-holes-depleting.html",
+    "image": "https://scx2.b-cdn.net/gfx/news/2026/archive-treasure-hunt.jpg",
+    "source": "phys.org"
+  },
+  {
+    "ts": "2026-12-05T07:00:00+07:00",
+    "flow": "internet",
+    "category": "Game",
+    "title": "Iron Man bị rút khỏi The Game Awards vì rò rỉ trailer",
+    "summary": "Theo Bloomberg, màn ra mắt lớn tại TGA 2026 bị hủy sau khi trailer chưa hoàn thiện rò rỉ từ tháng 8; trailer chính thức ra 3/12 đã hơn 15 triệu lượt xem, gameplay dời sang 20/1.",
+    "content": "Marvel's Iron Man của EA Motive đã bị rút khỏi The Game Awards 2026 sau khi trailer của game bị rò rỉ, theo Bloomberg đưa tin ngày 4/12/2026.\nBan đầu, game được lên kế hoạch ra mắt hoành tráng như một bất ngờ lớn tại lễ trao giải ngày 10/12 — nơi nổi tiếng với các màn công bố thế giới. Nhưng bản trailer chưa hoàn thiện đã rò rỉ từ tháng 8 với tài sản chưa xong và hoạt cảnh cắt cảnh dở dang, buộc EA phải đẩy lịch công bố lên sớm: trailer chính thức ra mắt ngày 3/12 và đã đạt hơn 15 triệu lượt xem trên các kênh YouTube của Marvel Entertainment và EA chỉ sau một ngày.\nTrailer hứa hẹn một buổi giới thiệu gameplay lớn hơn vào ngày 20/1, phát trên YouTube và Disney+. Game dự kiến ra mắt năm 2027 trên PS5, Xbox Series X/S và PC. Đây là tin nối tiếp trailer đã đưa ở bản tin 07:00 ngày 4/12.",
+    "url": "https://www.cbr.com/marvels-iron-man-trailer-removed-game-awards/",
+    "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/marvel-s-iron-man-suit-closeup.jpeg?w=1600&h=900&fit=crop",
+    "source": "CBR"
+  },
+  {
+    "ts": "2026-12-05T04:31:14+07:00",
+    "flow": "internet",
+    "category": "Game",
+    "title": "Phê Game: \"Ngọn Hải Đăng Thần Bí — TENEBRAE LUX\" (livestream rạng sáng nay)",
+    "summary": "Buổi chơi game kinh dị mới nhất của Phê Game trong series \"Kinh dị đêm khuya\", phát lúc 4h31 sáng nay (5/12).",
+    "content": "Video mới nhất của kênh Phê Game, đăng rạng sáng 5/12/2026 lúc 4h31 (+07).\nTiêu đề: \"🔴Ngọn Hải Đăng Thần Bí - TENEBRAE LUX | KINH DỊ ĐÊM KHUYA\"\nBuổi livestream chơi game kinh dị TENEBRAE LUX với chủ đề ngọn hải đăng thần bí, thuộc series \"Kinh dị đêm khuya\" của kênh. Đây là video game mới duy nhất trong 48 giờ qua từ 5 kênh game Việt đang theo dõi (MeGame mới nhất 27/11, Phân Tích Game chỉ còn series livestream GTA 6 theo ngày, Cờ Su và Game Cực Hay đã báo ở bản 07:00 ngày 4/12).",
+    "url": "https://www.youtube.com/watch?v=uh3LSlwy3SM",
+    "image": "https://i.ytimg.com/vi/uh3LSlwy3SM/hqdefault.jpg",
+    "source": "Phê Game"
+  },
+  {
     "ts": "2026-12-04T12:39:55+07:00",
     "flow": "internet",
     "category": "AI & Công nghệ",
@@ -3199,104 +3298,5 @@
     "url": "https://facebook.com/groups/1770535389850168/permalink/4804550869781923/",
     "image": null,
     "source": "Chợ cư dân"
-  },
-  {
-    "ts": "2026-12-02T17:46:27+07:00",
-    "flow": "facebook",
-    "category": "Bảng tin cư dân",
-    "title": "Bánh ít, bánh bột lọc và bánh nậm Huế",
-    "summary": "Một sạp trong chợ khu vừa về bánh ít tôm thịt Huế, bánh bột lọc Huế, bánh nậm Huế và bột lọc Thanh Hóa, đóng túi hút chân không, bảo quản tủ đá, hấp 15 phút là ăn được; giá 70.000–85.000 đồng/set.",
-    "content": "Một sạp trong chợ khu vừa về bánh ít tôm thịt Huế, bánh bột lọc Huế, bánh nậm Huế và bột lọc Thanh Hóa.\nBánh đóng túi hút chân không, bảo quản tủ đá, khi ăn hấp 15 phút.\nGiá: bánh ít tôm thịt 75.000 đồng/set 20 cái; bánh bột lọc Huế 80.000 đồng/30 cái; bánh nậm 70.000 đồng/set 20 cái; bột lọc Thanh Hóa 85.000 đồng/set 10 cái.\nĂn sáng, ăn trưa hay ăn tối đều hợp.\nThông tin liên hệ nằm trong bài gốc tại group.",
-    "url": "https://facebook.com/groups/1770535389850168/permalink/4804549889782021/",
-    "image": null,
-    "source": "Chợ cư dân"
-  },
-  {
-    "ts": "2026-12-02T17:46:08+07:00",
-    "flow": "facebook",
-    "category": "Bảng tin cư dân",
-    "title": "Bánh bao buổi tối: pizza boom, bánh bao nhân phomai và nhân ngọt",
-    "summary": "Một tiệm bánh bao trong chợ khu nhận đơn ship bánh vào buổi tối: pizza boom 80.000 đồng/6 cái, bánh bao size to hộp 4 cái nhân phomai, bò, truyền thống, xá xíu 60.000–85.000 đồng/hộp, nhân ngọt 6.000–12.000 đồng/cái, bánh chay 40.000 đồng/chục; sáng có sẵn đồ hấp nóng 10 phút là ăn liền.",
-    "content": "Một tiệm bánh bao trong chợ khu nhận đơn ship bánh vào buổi tối; sáng có sẵn đồ hấp nóng 10 phút là ăn liền.\nPizza boom: 80.000 đồng/6 cái.\nBánh bao nhân phomai 65.000 đồng/hộp; nhân bò phomai 85.000 đồng/hộp; nhân truyền thống 60.000 đồng/hộp; nhân xá xíu phomai 75.000 đồng/hộp; nhân xá xíu Hongkong 80.000 đồng/hộp; nhân gà gạo lứt phomai 75.000 đồng/hộp (hộp 4 cái, size to).\nNhân ngọt: nhân đậu xanh 6.000 đồng/cái; nhân cốm dừa 12.000 đồng/cái; bánh chay 40.000 đồng/chục; nhân socola 10.000 đồng/cái; nhân kimsa 12.000 đồng/cái.\nTiệm có các cơ sở bán trong khu An Khánh.\nThông tin liên hệ nằm trong bài gốc tại group.",
-    "url": "https://facebook.com/groups/1770535389850168/permalink/4804549443115399/",
-    "image": null,
-    "source": "Chợ cư dân"
-  },
-  {
-    "ts": "2026-12-02T17:45:19+07:00",
-    "flow": "facebook",
-    "category": "Bảng tin cư dân",
-    "title": "Cá trắm kho chuối xanh, set nem Hà Tĩnh và thịt chưng mắm tép",
-    "summary": "Một bếp trong chợ khu gửi thực đơn hôm nay: cá trắm kho chuối xanh 135.000 đồng, set nem Hà Tĩnh cuốn rau sống 120.000 đồng, thịt chưng mắm tép 120.000 đồng, xúc xích nhà làm 120.000 đồng/500g; làm từ thịt tươi chọn lọc, không phụ gia, không chất bảo quản, nhận ship sau 11h trưa và sau 18h30 hằng ngày.",
-    "content": "Một bếp trong chợ khu gửi thực đơn hôm nay, món nhà làm, số lượng có hạn:\nCá trắm kho chuối xanh: 135.000 đồng.\nSet nem Hà Tĩnh cuốn rau sống: 120.000 đồng.\nThịt chưng mắm tép: 120.000 đồng.\nXúc xích nhà làm: 120.000 đồng/500g.\nLàm từ thịt tươi chọn lọc, không phụ gia, không chất bảo quản.\nNhận ship sau 11h trưa và sau 18h30 hằng ngày.\nThông tin liên hệ nằm trong bài gốc tại group.",
-    "url": "https://facebook.com/groups/1770535389850168/permalink/4804548286448848/",
-    "image": null,
-    "source": "Chợ cư dân"
-  },
-  {
-    "ts": "2026-12-02T16:52:06+07:00",
-    "flow": "facebook",
-    "category": "Facebook",
-    "title": "CapCut AI Creator Quest gia hạn đợt 2 tới hết 06/12",
-    "summary": "Ban tổ chức gia hạn nhận bài đợt 2 thêm 4 ngày, tới hết 06/12, vì nhiều người xin thêm thời gian hoàn thiện video; vẫn còn vài suất cuối CapCut Pro 1 tháng + 7.500 credit, giải chung cuộc Top 1–10 chấm sau khi quest đóng lúc 23:59 ngày 11/12.",
-    "content": "Đợt 2 tới giờ ban tổ chức đã chọn được gần 10 bạn nhận Bài nổi bật. Vì nhiều người nhắn xin thêm thời gian để làm video chất lượng, đợt 2 được gia hạn nhận bài thêm 4 ngày, tới hết ngày 06/12.\nĐợt này còn vài suất cuối CapCut Pro 1 tháng + 7.500 credit, được giữ lại để chờ thêm các tác phẩm tốt hơn.\nNgoài Bài nổi bật, quest còn có giải chung cuộc Top 1–10, chấm sau khi quest đóng lúc 23:59 ngày 11/12 và công bố trước 15/12: Top 1–3 nhận 500 / 300 / 200 USD tiền mặt, kèm CapCut Pro 12 tháng và credit; Top 4–10 nhận CapCut Pro 6–12 tháng kèm 10.000 credit.\nMọi bài hợp lệ trong suốt quest đều được xét, kể cả bài đã nhận Bài nổi bật. Ban tổ chức chấm theo 4 tiêu chí: sáng tạo và ý tưởng, mức độ khai thác AI của CapCut, kỹ thuật dựng và hình ảnh, tương tác thật của video; không chấm theo số like hay vote. Mỗi người tối đa 3 bài.\nNộp bài tại: nghien.ai/q/capcut-ai-creator-quest",
-    "url": "https://facebook.com/groups/aiartworksvn/permalink/4639038799642301/",
-    "image": null,
-    "source": "AI Artworks VN"
-  },
-  {
-    "ts": "2026-12-02T16:32:00+07:00",
-    "flow": "facebook",
-    "category": "Facebook",
-    "title": "30 việc AI agent mang lại ROI cao nhất cho công ty lớn",
-    "summary": "Danh sách 30 quy trình mà AI agent tạo giá trị rõ rệt nhất trong doanh nghiệp lớn: chốt sổ cuối tháng rút từ 20 ngày còn 8 ngày, đối chiếu 3 chiều tiết kiệm từ 5,5 triệu USD xuống 1,2 triệu USD/năm, định tuyến khiếu nại chính xác 96,5%.",
-    "content": "Bài đăng liệt kê 30 việc AI agent mang lại ROI cao nhất cho công ty lớn, trong đó nổi bật:\nChốt sổ cuối tháng (Tài chính/Kế toán): AI tự làm đối chiếu ngân hàng, trích lập dự phòng, giao dịch nội bộ, giảm thời gian chốt sổ từ 20 ngày còn 8 ngày.\nXử lý hóa đơn đầu vào bị lỗi: AI xử lý 600–800 trường hợp mỗi tháng không khớp với đơn mua hàng hoặc biên nhận.\nTiếp nhận nhà cung cấp mới: AI thu thập mã số thuế, thông tin ngân hàng, bảo hiểm và kiểm tra danh sách trừng phạt, rút ngắn từ 26 ngày còn 4 ngày.\nĐối chiếu 3 chiều (đơn mua hàng – biên nhận – hóa đơn) để tránh trả tiền hai lần hoặc trả quá giá, tiết kiệm từ 5,5 triệu USD xuống 1,2 triệu USD/năm.\nNhắc thu hồi công nợ đúng lúc kèm hóa đơn trước khi quá hạn 60 ngày, giảm số ngày thu tiền bình quân (DSO) từ 58 xuống 28 ngày.\nĐịnh tuyến khiếu nại khách hàng đúng người xử lý với độ chính xác 96,5%.\nKiểm toán báo cáo chi phí: AI kiểm tra 100% biên nhận theo chính sách, thay vì chỉ lấy mẫu 5%.\nTrả lời câu hỏi nhân viên (nghỉ phép, phúc lợi, chính sách), xử lý tới 80% câu hỏi.\nRà soát hợp đồng lần đầu trong cùng ngày thay vì 5 ngày.\nDanh sách đầy đủ còn gồm: khớp thanh toán, giảm việc hành chính cho nhân viên kinh doanh, duyệt deal desk, xử lý gián đoạn chuỗi cung ứng, kiểm tra bảng lương, tiếp nhận yêu cầu hợp đồng, đối chiếu hóa đơn quảng cáo, phản hồi khách hàng tiềm năng, quản lý nhân viên vào/chuyển/rời công ty, định tuyến ticket IT, chuẩn bị họp dự báo kinh doanh, xử lý tranh chấp thanh toán, quản lý dữ liệu nhà cung cấp, giám sát tuân thủ, thu thập bằng chứng kiểm toán, theo dõi nghĩa vụ hợp đồng, quản lý tiếp nhận nhân viên mới, trả lời RFP và bảng câu hỏi bảo mật, quản lý yêu cầu thay đổi IT, phân loại lỗi và sự cố.\nTham khảo của vasuman (theo bài đăng).",
-    "url": "https://facebook.com/groups/aiartworksvn/permalink/4639022189643962/",
-    "image": null,
-    "source": "AI Artworks VN"
-  },
-  {
-    "ts": "2026-12-02T15:52:03+07:00",
-    "flow": "facebook",
-    "category": "Facebook",
-    "title": "Anthropic: “Chúng ta phải kìm hãm mức độ thông minh của AI”",
-    "summary": "Video đăng trong group đối chiếu phát ngôn của Anthropic về việc kìm hãm độ thông minh của AI với chính những gì Anthropic đang làm; bài thu hút 361 tương tác.",
-    "content": "Bài đăng là một video với caption “Anthropic: Chúng ta phải kìm hãm mức độ thông minh của AI — Cũng là Anthropic”, đặt cạnh nhau lập trường thận trọng của Anthropic về việc giới hạn độ thông minh của AI và thực tế hãng vẫn liên tục đẩy mạnh năng lực mô hình.\nBài nhận 361 tương tác và 3 bình luận trong buổi chiều.",
-    "url": "https://facebook.com/groups/aiartworksvn/permalink/4638983382981176/",
-    "image": null,
-    "source": "AI Artworks VN"
-  },
-  {
-    "ts": "2026-12-02T14:36:00+07:00",
-    "flow": "facebook",
-    "category": "Facebook",
-    "title": "10 design system phổ biến nhất giúp web không còn “AI slop”",
-    "summary": "Danh sách 10 design system được gợi ý để website thoát khỏi vẻ “AI slop”: Claude, Coinbase, Figma, Airbnb, Stripe, Notion, BMW, Linear, Vercel, kèm repo tổng hợp trên GitHub.",
-    "content": "Bài đăng gợi ý 10 design system phổ biến nhất để website không còn mang vẻ “AI slop”: Claude, Coinbase, Figma, Airbnb, Stripe, Notion, Coinbase, BMW, Linear, Vercel.\nRepo tổng hợp: https://github.com/VoltAgent/awesome-design-md",
-    "url": "https://facebook.com/groups/aiartworksvn/permalink/4638915046321343/",
-    "image": null,
-    "source": "AI Artworks VN"
-  },
-  {
-    "ts": "2026-12-02T14:30:00+07:00",
-    "flow": "facebook",
-    "category": "Facebook",
-    "title": "Làm sao để KHÔNG bị kiện khi ra mắt app",
-    "summary": "Checklist pháp lý cho người ra mắt app: privacy policy, terms of service, xin đồng ý trước khi thu thập dữ liệu, tuân thủ GDPR/CCPA, mã hóa dữ liệu, cho người dùng xóa tài khoản; riêng ở Việt Nam cần thông báo với Bộ Công Thương và tuân thủ Nghị định 13/2023 về dữ liệu cá nhân.",
-    "content": "Bài đăng tổng hợp checklist pháp lý khi ra mắt app:\nViết privacy policy tử tế; thêm terms of service; xin đồng ý trước khi thu thập dữ liệu; tuân thủ GDPR nếu có người dùng EU; tuân thủ CCPA nếu có người dùng California; đừng thu thập dữ liệu không cần thiết; mã hóa dữ liệu người dùng; cho người dùng xóa tài khoản; thêm cookie banner nếu có tracking; kiểm tra tên app không bị đánh dấu thương hiệu; đừng copy thiết kế hay nội dung của đối thủ; mua bản quyền mọi font, ảnh và icon; kiểm tra giấy phép open-source; quy định rõ ràng về hoàn tiền và hủy; làm cho việc hủy subscription dễ dàng; không đánh giá hay testimonial giả; đừng đưa ra tuyên bố không chứng minh được; công bố nội dung do AI tạo; thành lập LLC để bảo vệ bản thân; nói chuyện với luật sư trước khi mở rộng.\nRiêng ở Việt Nam: có thanh toán online thì phải thông báo website/app với Bộ Công Thương theo Nghị định 52/2013/NĐ-CP; có thu thập dữ liệu cá nhân thì phải tuân thủ Nghị định 13/2023/NĐ-CP về bảo vệ dữ liệu cá nhân (và Luật Bảo vệ dữ liệu cá nhân mới); nếu xử lý dữ liệu cá nhân thì cần thông báo, xin đồng ý, và có thể phải bổ nhiệm bộ phận/bên chịu trách nhiệm bảo vệ dữ liệu; app có nội dung, mạng xã hội, game thì phải xin giấy phép phù hợp; đăng ký nhãn hiệu tại Cục Sở hữu trí tuệ nếu muốn bảo vệ tên app; xuất hóa đơn điện tử, kê khai thuế đầy đủ khi có doanh thu; tuân thủ Luật An ninh mạng, Luật An toàn thông tin mạng và quy định về nội dung trên không gian mạng; nếu là app tài chính, ví điện tử, cho vay thì cần giấy phép từ Ngân hàng Nhà nước; công bố rõ chính sách đổi trả, bảo hành, giải quyết khiếu nại theo Luật Bảo vệ quyền lợi người tiêu dùng; thành lập doanh nghiệp (công ty TNHH/CP) thay vì kinh doanh cá nhân để giới hạn trách nhiệm.",
-    "url": "https://facebook.com/groups/aiartworksvn/permalink/4638909309655250/",
-    "image": null,
-    "source": "AI Artworks VN"
-  },
-  {
-    "ts": "2026-12-02T14:24:00+07:00",
-    "flow": "facebook",
-    "category": "Facebook",
-    "title": "Vĩnh biệt Cursor — Cursor chính thức thành Grok Build",
-    "summary": "Theo bài đăng, SpaceX đã mua Cursor từ tháng 8 và nay gộp dưới tên Grok Build; IDE, session agent và model bên thứ ba vẫn giữ nguyên, còn Agents Window được viết lại từ đầu, bỏ VS Code, nhanh hơn và có thêm TUI cho terminal.",
-    "content": "Theo bài đăng, Cursor chính thức thành Grok Build: SpaceX mua từ tháng 8, giờ gộp luôn dưới tên Grok Build. IDE, session agent và model bên thứ ba vẫn giữ nguyên.\nAgents Window được viết lại từ đầu, bỏ VS Code, nhanh hơn, ít RAM hơn, mượt gấp 3, và có thêm TUI cho terminal.\nBài đăng đùa rằng ai còn Cursor bản cũ thì có thể “bỏ vào bảo tàng đồ hiếm”.",
-    "url": "https://facebook.com/groups/aiartworksvn/permalink/4638904216322426/",
-    "image": null,
-    "source": "AI Artworks VN"
   }
 ]
