@@ -1,5 +1,115 @@
 [
   {
+    "ts": "2026-12-05T10:19:45+07:00",
+    "flow": "facebook",
+    "category": "Facebook",
+    "title": "Lỗ hổng bảo mật hơn 250 hãng bàn phím, chuột do driver OEM",
+    "summary": "Driver OEM của Shenzhen RongYuan Technology khiến ứng dụng chỉnh LED/macro của hơn 250 hãng bàn phím, chuột mở một webserver nội bộ (127.0.0.1:3814) không mật khẩu, không xác thực, CORS mở hoàn toàn — bất kỳ trang web nào cũng có thể truy cập và gán macro độc, ví dụ nhấn Enter là mở CMD chạy lệnh.",
+    "content": "Lỗ hổng tới từ công ty Shenzhen RongYuan Technology, chuyên làm driver OEM/ODM cho nhiều hãng bàn phím, chuột quen thuộc với người chơi phím cơ ở Việt Nam như Akko, MonsGeek, Epomaker, AJAZZ, FL-ESPORTS, Keydous, YUNZII, AttackShark, Darmoshark, Fantech, Keychron (Q1 HE), NuPhy, VGN, Langtu...\nỨng dụng chỉnh LED/macro chạy ngầm trên máy tính mở một webserver (127.0.0.1:3814) cho app Electron của hãng điều khiển, cài đặt thiết bị — nhưng không đặt mật khẩu, không xác thực và mở CORS * cho mọi trang web trên internet truy cập vào.\nTừ đó, kẻ tấn công có thể gán macro độc: chỉ cần người dùng nhấn Enter là mở CMD chạy lệnh, hoặc đơn giản là đổi LED/DPI của phím chuột mà không cần xin phép.\nBài đăng cho biết cách tự cứu duy nhất theo tác giả là vào Task Manager tắt app bàn phím/chuột đang chạy ngầm (đồng thời giải phóng tài nguyên máy tính).\nBản chứng minh khái niệm (PoC): https://github.com/Rickidevs/rongyuan-driver-cswsh/",
+    "url": "https://facebook.com/groups/j2team.community/permalink/3278611352470962/",
+    "image": null,
+    "source": "J2Team Community"
+  },
+  {
+    "ts": "2026-12-05T14:15:31+07:00",
+    "flow": "facebook",
+    "category": "Facebook",
+    "title": "Open-source VS Code workbench cho iPad, chạy Python thật ngay trên máy",
+    "summary": "Một thành viên J2Team open-source workbench VS Code cho iPad dựa trên Code-OSS và trình soạn thảo Monaco, chạy trong PythonIDE trên iPhone/iPad: chạy Python và JavaScript ngay trên máy, offline sau lần tải đầu tiên, dùng CPython 3.15.2 thật, giấy phép MIT.",
+    "content": "Tác giả vừa open-source một VS Code workbench cho iPad, dựa trên Code-OSS (lõi mã nguồn mở của VS Code) và trình soạn thảo Monaco. Workbench chạy trong PythonIDE, ứng dụng Python IDE trên iPhone và iPad — vì Microsoft không phát hành VS Code cho iPad, tác giả muốn có môi trường code giống trên máy tính ngay trên iPad.\nNó làm được: chạy Python và JavaScript ngay trên máy, offline sau lần tải đầu tiên; Python chạy bằng CPython 3.15.2 thật, không phải bản biên dịch, không cần kết nối server; mở nhiều file cạnh nhau, xem trước HTML và Markdown. Cách chạy: trong PythonIDE, mở thư mục iPad VSCode rồi chạy file iPadVSCode.py; lần đầu tải bản mới nhất từ GitHub (có xác minh SHA-256), sau đó dùng offline hoàn toàn. PythonIDE trên điện thoại cũng viết code và chạy thử ngay trên iPhone, không cần máy tính.\nChưa có (tác giả nói trước): chưa có extension marketplace, chưa có breakpoint debugger, chưa có Node.js. Đây là workbench, không phải VS Code bản desktop đầy đủ.\nRepo theo giấy phép MIT: https://github.com/jinwandalaohu66/PythonIDE-iPad-VSCode",
+    "url": "https://facebook.com/groups/j2team.community/permalink/3278825045782926/",
+    "image": null,
+    "source": "J2Team Community"
+  },
+  {
+    "ts": "2026-12-05T16:57:02+07:00",
+    "flow": "facebook",
+    "category": "Facebook",
+    "title": "Ephapse — web AI miễn phí gom nhiều model của sinh viên năm 3",
+    "summary": "Một sinh viên năm 3 kinh tế - tài chính tự làm web AI miễn phí tên Ephapse, gom các model AI free qua nhà cung cấp bên thứ ba (theo tác giả: Claude, Gemini, GPT-6 Luna, DeepSeek V4.1 Flash...), kèm mục Dự án, tự động hoá và Bot theo nhóm với một bot lãnh đạo điều phối.",
+    "content": "Tác giả là sinh viên năm 3 ngành kinh tế - tài chính, đam mê mày mò AI và công nghệ tối ưu hiệu suất. Sau khi trải nghiệm gói Gemini Edu miễn phí 1 năm và thấy Gemini làm việc với hội thoại dài hay giật lag, trả lời hời hợt, tác giả quyết định làm một trang web AI tên Ephapse để tối ưu chi phí (có thể là 0đ) và trải nghiệm người dùng, tận dụng các model AI free không giới hạn của nhà cung cấp bên thứ ba cho người làm văn phòng hay đi học.\nTheo tác giả, web cho dùng nhiều model của các hãng theo nhu cầu mà không lo bị reset dữ liệu và cá nhân hoá lại từ đầu, phục vụ cả research và tra cứu thông tin, bài báo, vấn đề thường ngày — trong đó có Claude, Gemini (model Gemini 3.8 Flash đang cho free), ChatGPT (model GPT-6 Luna đang cho free), DeepSeek (model DeepSeek V4.1 Flash 1017 đang cho free). Tác giả cho biết bên cung cấp thứ ba cho dùng free model GPT-6 Luna mà không yêu cầu thẻ thanh toán hay nạp tiền trước.\nTính năng: mục Dự án (Projects) như các web AI hiện nay; mục tự động hoá một việc hay quy trình mỗi ngày/giờ (gửi email nhắc lịch họp, tổng hợp tin tức thế giới và báo cáo qua email, kiểm tra và tổng hợp mail quan trọng...); mục Bot với một bot lãnh đạo điều phối các bot chuyên trách (content creator, lập trình viên, nhà nghiên cứu, tìm kiếm...) theo một lệnh duy nhất; mục đổi theme/linh vật bằng lệnh /theme, mở khoá theo bảng xếp hạng token đã dùng.\nTrải nghiệm miễn phí tại: www.ephapse.net",
+    "url": "https://facebook.com/groups/j2team.community/permalink/3278990212433076/",
+    "image": null,
+    "source": "J2Team Community"
+  },
+  {
+    "ts": "2026-12-05T08:35:12+07:00",
+    "flow": "facebook",
+    "category": "Facebook",
+    "title": "Nếu AI có thể distill AI, vậy sao không cho hai đứa học lẫn nhau?",
+    "summary": "Bài thảo luận trên AI Artworks VN: Jensen Huang nói distillation là chuyện bình thường, trong khi Anthropic lo Claude bị các model Trung Quốc khai thác ở quy mô công nghiệp; tác giả đặt câu hỏi về việc cho hai model trao đổi output qua lại mỗi ngày — và lưu ý kỹ thuật rằng nếu không có cơ chế lưu trữ, đánh giá và huấn luyện lại thì đó chỉ là trò chuyện, chưa phải học.",
+    "content": "Jensen Huang nói distillation là chuyện bình thường. Anthropic thì đang lo Claude bị các model Trung Quốc khai thác ở quy mô công nghiệp.\nTác giả đặt ra một trò vui: thử copy output của 2 model qua lại, hàng ngày, với số lượt đủ lớn — sau một thời gian, lượng thông tin mà mỗi bên khai thác được từ bên kia sẽ là bao nhiêu? Tưởng như chỉ đang cho hai AI trò chuyện, thực ra là đang xây một đường ống trao đổi tri thức giữa hai hệ thống, nơi mỗi bên có thể khai thác output của bên còn lại để cải thiện mô hình của mình.\nLưu ý kỹ thuật: copy output qua lại chưa tự động khiến hai model học được gì cả. Nếu không có cơ chế lưu trữ, đánh giá và huấn luyện lại, chúng chỉ đang trao đổi thông tin trong phiên hội thoại. Nhưng nếu có pipeline thu thập và distillation thì câu chuyện lập tức khác — đó chính là ranh giới giữa conversation và knowledge extraction.\nTác giả kết bằng hình ảnh kẻ đứng giữa điều phối toàn bộ cuộc trao đổi: không biết mỗi câu lệnh mình gửi đi đều đáng tiền — vừa tạo ra giá trị cho cả hai bên, vừa phải trả tiền để mua quyền được tạo ra giá trị đó.",
+    "url": "https://facebook.com/groups/aiartworksvn/permalink/4642891425923705/",
+    "image": null,
+    "source": "AI Artworks VN"
+  },
+  {
+    "ts": "2026-12-05T17:27:00+07:00",
+    "flow": "facebook",
+    "category": "Bảng tin cư dân",
+    "title": "Món chiều nay sẵn: giả cầy giòn 80k, cá nục rim 70k, ba chỉ kho dừa 60k",
+    "summary": "Một sạp trong chợ khu báo các món chiều nay đã sẵn: giả cầy giòn 80k, cá nục rim 70k, ba chỉ kho dừa 60k, ba chỉ xào thập cẩm 50k, ốc chuối đậu 45k, cùng gà luộc, cóc chua ngọt, cá trắm kho và thịt chân giò hấp.",
+    "content": "Một sạp trong chợ khu báo các món chiều nay đã sẵn, mời khách đặt.\nGiả cầy giòn 80k; cá nục rim 70k; ba chỉ kho dừa 60k; ba chỉ xào thập cẩm 50k; ốc chuối đậu 45k.\nNgoài ra còn có gà luộc, cóc chua ngọt, cá trắm kho và thịt chân giò hấp.\nThông tin liên hệ nằm trong bài gốc tại group.",
+    "url": "https://facebook.com/groups/1770535389850168/permalink/4809131572657186/",
+    "image": null,
+    "source": "Chợ cư dân"
+  },
+  {
+    "ts": "2026-12-05T17:27:00+07:00",
+    "flow": "facebook",
+    "category": "Bảng tin cư dân",
+    "title": "Chả cá lăng ướp sẵn 99k/2 hộp, đổi bữa chiều cuối tuần",
+    "summary": "Một sạp trong chợ khu còn 8 hộp chả cá lăng cuối tuần: 99k/2 hộp (mỗi hộp 500g), 55k/1 hộp; chả đã ướp sẵn, về chỉ việc cho vào nồi chiên không dầu hoặc rán lên, đảo cùng hành thì là.",
+    "content": "Một sạp trong chợ khu còn 8 hộp chả cá lăng, mời các bác đổi bữa chiều cuối tuần.\nGiá: 99k/2 hộp (mỗi hộp 500g), 55k/1 hộp.\nChả cá lăng ướp sẵn rồi, về chỉ việc cho vào nồi chiên không dầu, hoặc rán lên, đảo qua cùng hành thì là thơm lừng; thêm ít bún với rau sống là có bữa chả cá như ngoài hàng.\nThông tin liên hệ nằm trong bài gốc tại group.",
+    "url": "https://facebook.com/groups/1770535389850168/permalink/4809130805990596/",
+    "image": null,
+    "source": "Chợ cư dân"
+  },
+  {
+    "ts": "2026-12-05T17:26:00+07:00",
+    "flow": "facebook",
+    "category": "Bảng tin cư dân",
+    "title": "Lòng chần chấm mắm tôm, giò xào tai lưỡi nhà làm 90k/500g",
+    "summary": "Một sạp trong chợ khu bán lòng chần chấm mắm tôm nhà tự làm: dồi 50k/xuất 550g, dồi mix gan 50k/500g, lòng đầy đủ 70k/500g hoặc 135k/1kg, canh tiết 15k/tô, cháo 15k–35k/tô; giò xào tai lưỡi và dăm bông 90k/500g, giả cầy chân giò 100k/suất.",
+    "content": "Một sạp trong chợ khu bán lòng chần chấm mắm tôm, lòng nhà tự làm, nguyên liệu tươi, sơ chế kỹ.\nLòng chần: dồi 50k/xuất 550g; dồi mix gan 50k/xuất 500g; lòng đầy đủ 70k/xuất 500g, 135k/xuất 1kg. Set lòng đầy đủ gồm dạ dày, dải, lòng dồi, lòng non, gan, cuống họng, nõn đuôi. Nước trần dùng để trần nóng lại lòng và có thể làm canh.\nKhác: dăm bông, giò xào tai lưỡi nhà làm 90k/500g; giả cầy chân giò 100k/suất; canh tiết 15k/tô; cháo không nhân 15k/tô, cháo full nhân 35k/tô.\nThông tin liên hệ nằm trong bài gốc tại group.",
+    "url": "https://facebook.com/groups/1770535389850168/permalink/4809129939324016/",
+    "image": null,
+    "source": "Chợ cư dân"
+  },
+  {
+    "ts": "2026-12-05T17:26:00+07:00",
+    "flow": "facebook",
+    "category": "Bảng tin cư dân",
+    "title": "Cua biển tự nhiên: cua thịt, cua gạch nhiều loại 450k–820k/kg",
+    "summary": "Một sạp hải sản trong chợ khu có cua biển tự nhiên, hàng không dây, tuyển chọn: cua yếm đào gạch vàng và cua thịt 2–3 lạng/con 450k/kg, cua thịt to 650k/kg, cua thịt vip 690k/kg, cua thịt cồ 800k/kg, cua gạch to 820k/kg; hấp free từ 1kg kèm sả và nước chấm.",
+    "content": "Một sạp hải sản trong chợ khu có cua biển tự nhiên, hàng hiếm, bố gửi ra được chục cân, toàn cua chắc thơm ngon; cua thịt – cua gạch VIP, hàng không dây, tuyển chọn, ăn đãi khách đều xịn.\nGiá: cua yếm đào gạch vàng béo ngon 2–3 lạng/con 450k/kg; cua thịt 2–3 lạng/con 450k/kg; cua thịt to 3–5 lạng/con 650k/kg; cua thịt vip 5–7 lạng/con 690k/kg; cua thịt cồ 9 lạng–1kg/con 800k/kg; cua gạch to 3–5 lạng 820k/kg.\nHấp free từ 1kg, tặng kèm sả và nước chấm; dưới 1kg phụ phí hấp 30k. Miễn ship quanh khu vực An Khánh và Tây Mỗ.\nThông tin liên hệ nằm trong bài gốc tại group.",
+    "url": "https://facebook.com/groups/1770535389850168/permalink/4809129572657386/",
+    "image": null,
+    "source": "Chợ cư dân"
+  },
+  {
+    "ts": "2026-12-05T17:25:00+07:00",
+    "flow": "facebook",
+    "category": "Bảng tin cư dân",
+    "title": "Bánh Huế chuẩn gốc: bột lọc, bánh nậm, bánh ít, bánh ram ít, bánh trôi nước",
+    "summary": "Một sạp trong chợ khu sẵn đủ bộ bánh Huế chuẩn gốc, cấp đông tiêu chuẩn từ Huế, mua về cất ngăn đá, lúc ăn chỉ cần hấp hoặc luộc vài phút: bột lọc lá chuối 75k/set 30 chiếc, lọc trần nhân tôm 95k/set 50 chiếc, bánh nậm 75k/set 20 chiếc, bánh ít 75k/set 20 chiếc, set mix 3 loại 95k/set 30 chiếc, bánh ram ít 105k/set 20 chiếc, bánh trôi nước Huế 75k/set 20 viên.",
+    "content": "Một sạp trong chợ khu sẵn đủ bộ các dòng bánh Huế chuẩn gốc cho các bác đổi bữa sáng hay ăn xế chiều.\nBánh bột lọc lá chuối: 75k/set 30 chiếc, 120k/set 50 chiếc (vỏ trong dẻo dai, nhân tôm thịt đậm đà — hấp 20 phút). Bánh lọc trần nhân tôm: 95k/set 50 chiếc (luộc sôi 7–8 phút, trộn hành phi gia vị thưởng thức ngay). Bánh nậm lá dong: 75k/set 20 chiếc (bột gạo mềm mịn, nhân tôm thịt băm thơm bùi — hấp 20 phút). Bánh ít lá chuối: 75k/set 20 chiếc (vỏ nếp dẻo thơm mùi lá chuối, nhân tôm thịt đậm vị — hấp 20 phút). Set bánh mix 3 loại (lọc – nậm – ít): 95k/set 30 chiếc (hấp 20 phút, đủ vị cho cả nhà). Bánh ram ít: 105k/set 20 chiếc (kèm sẵn 20 đế ram giòn rụm — hấp bánh ít 20 phút rồi xếp lên đế ram). Bánh trôi nước Huế: 75k/set 20 viên (mix hai nhân đậu xanh và mè đen, dẻo mềm thanh ngọt).\nTất cả bánh đều cấp đông tiêu chuẩn từ Huế, mua về cất thẳng ngăn đá bảo quản, lúc ăn chỉ cần lấy ra hấp hoặc luộc vài phút là nóng hổi thơm lừng như mới gói xong.\nThông tin liên hệ nằm trong bài gốc tại group.",
+    "url": "https://facebook.com/groups/1770535389850168/permalink/4809128982657445/",
+    "image": null,
+    "source": "Chợ cư dân"
+  },
+  {
+    "ts": "2026-12-05T17:22:00+07:00",
+    "flow": "facebook",
+    "category": "Bảng tin cư dân",
+    "title": "Thịt bò cỏ quê nấu cơm tối: gầu bò 320k/kg, bắp hoa 320k/kg, sườn bò 200k/kg",
+    "summary": "Một sạp trong chợ khu bán thịt bò cỏ quê mới thịt sáng sớm, hỗ trợ thái theo yêu cầu, ship nấu cơm tối: gầu bò 320k/kg, lõi rùa 38k/lạng, bắp hoa bò 320k/kg, u vai hoa 330k/kg, lõi vai 320k/kg, thăn vai và diềm thăn 300k/kg, dẻ sườn 230k/kg, sườn bò 200k/kg; kèm giò lụa, mọc, xúc xích nhà làm và rau củ quả.",
+    "content": "Một sạp trong chợ khu bán thịt bò cỏ quê mới thịt sáng sớm, thịt tươi dẻo, hỗ trợ thái theo yêu cầu, ship nấu cơm tối.\nGầu bò giòn ngon, phù hợp xào lăn, luộc, nhúng, tái chanh, nấu phở: 320k/kg. Lõi rùa — phần thịt ngon nhất của con bò, xào, luộc, tái, nhúng, kho đều ngon: 38k/lạng (tầm 2–3 lạng/cái). Bắp hoa bò mềm ngọt, luộc, kho, xào, nhúng tái: 320k/kg (mỗi cái tầm hơn 4–6 lạng). U vai hoa dắt mỡ, giòn mềm, nướng, nhúng tái, xào: 330k/kg. Lõi vai mềm dắt mỡ, nướng, nhúng tái, xào: 320k/kg. Thăn vai mềm, nấu cháo, xào, nhúng tái: 300k/kg. Diềm thăn mềm ngon, xào, luộc, nhúng tái: 300k/kg. Dẻ sườn rút xương, xào, sốt vang, om dưa, hầm canh: 230k/kg. Sườn bò, nấu canh củ quả, lẩu sườn bò: 200k/kg (phần này có xương).\nKèm theo: giò nạc (giò lụa) gói lá chuối 90k/5 lạng, cắt lẻ khoanh từ 2 lạng (20k/lạng); mọc nấm, mọc trắng (giò sống) đóng cốc 3–4 lạng; xúc xích nhà làm — cả 3 món đồng giá 180k/kg (90k/5 lạng).\nRau củ quả hôm nay: dứa đồi Bỉm Sơn 50k/2 quả (tầm 8 lạng/quả, cần gọt thì nhắn); dưa chuột 30k/kg; súp lơ xanh đầu mùa 23k/cây to; rau khoai lang, mùng tơi, dền cơm đồng giá 15k/mớ; mùi tía ta, thì là đồng giá 5k/mớ. Mix các loại thoải mái.\nThông tin liên hệ nằm trong bài gốc tại group.",
+    "url": "https://facebook.com/groups/1770535389850168/permalink/4809125242657819/",
+    "image": null,
+    "source": "Chợ cư dân"
+  },
+  {
     "ts": "2026-12-05T13:13:20+07:00",
     "flow": "internet",
     "category": "Game",
@@ -3188,115 +3298,5 @@
     "url": "https://firstwordpharma.com/story/8510954",
     "image": null,
     "source": "FirstWord Pharma"
-  },
-  {
-    "ts": "2026-12-03T02:28:00+07:00",
-    "flow": "internet",
-    "category": "Bảo mật",
-    "title": "Foxconn xác nhận bị xâm nhập, nhóm WhiteArmor đòi 15 triệu USD tiền chuộc",
-    "summary": "Foxconn xác nhận máy chủ bị xâm nhập sau khi nhóm tống tiền WhiteArmor tuyên bố lấy 55 GB dữ liệu và đòi 15 triệu USD bằng Bitcoin, dọa công khai ngày 19/12.",
-    "content": "Foxconn (Hon Hai Precision Industry) — nhà sản xuất hợp đồng lớn nhất thế giới, lắp ráp thiết bị cho Apple và sản xuất máy chủ AI — xác nhận máy chủ đã bị xâm nhập, sau khi nhóm tống tiền WhiteArmor đăng tải thông tin trên trang rò rỉ của chúng. Foxconn cho biết không phát hiện mã hóa độc hại trên hệ thống, dịch vụ IT vẫn hoạt động bình thường, máy chủ bị xâm nhập đã được khóa và các lỗ hổng liên quan đã được vá; hãng không ghi nhận tác động đáng kể về tài chính hay hoạt động.\nWhiteArmor tuyên bố đã lấy 55 GB dữ liệu gồm 30.120 file — hồ sơ tuyển dụng và nhân sự chứa số CMND Trung Quốc, số điện thoại, địa chỉ nhà; thông tin nhà cung cấp, hồ sơ ra vào nhà máy và dữ liệu đấu thầu — và đòi 15 triệu USD bằng Bitcoin, dọa công khai dữ liệu ngày 19/12. Lưu ý: khối lượng và loại dữ liệu bị lấy là tuyên bố của nhóm tấn công, chưa được Foxconn xác thực; một số nguồn khác dẫn con số 12 GB.\nĐây là vụ tống tiền dữ liệu (data extortion) chứ không phải mã hóa ransomware truyền thống — kẻ tấn công không khóa hệ thống mà đe dọa công khai dữ liệu đã lấy.",
-    "url": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
-    "image": "https://www.bleepstatic.com/content/hl-images/2026/05/13/Foxconn-headpic.jpg",
-    "source": "BleepingComputer"
-  },
-  {
-    "ts": "2026-12-03T07:00:00+07:00",
-    "flow": "internet",
-    "category": "Game",
-    "title": "Marvel's Iron Man của EA Motive tung trailer hé lộ đầy đủ tối nay",
-    "summary": "Game Iron Man của EA Motive cuối cùng cũng có trailer chính thức đầu tiên: phát sóng hôm nay 3/12 lúc 23h giờ Việt Nam; game xác nhận trên PS5, Xbox Series X|S và PC.",
-    "content": "Sau khi công bố từ tháng 9/2022 và rò rỉ gameplay mùa hè 2026, game Iron Man của EA Motive cuối cùng cũng có trailer chính thức đầu tiên. Trailer đầy đủ phát sóng hôm nay 3/12 lúc 8h sáng giờ PT (23h tối nay giờ Việt Nam); tài khoản chính thức của game đăng teaser ngắn cho thấy Tony Stark mặc giáp.\nGame xác nhận phát hành trên PlayStation 5, Xbox Series X|S và PC, chạy Unreal Engine 5, thể loại chơi đơn do EA Motive phát triển (studio từng làm Dead Space remake và Star Wars: Squadrons) phối hợp Marvel Games. Chưa có ngày ra mắt.\nTeaser cũng hé lộ nhân vật Pepper Potts và James Rhodes sẽ xuất hiện, theo các hình ảnh rò rỉ trước đó.",
-    "url": "https://gameinformer.com/2026/12/02/reveal-trailer-for-motives-iron-man-game-debuts-tomorrow",
-    "image": "https://static.gameinformer.com/sites/default/files/styles/og_image/public/2026/12/02/b4d04cd6/marvels-iron-man-motive-screenshot.jpg.webp",
-    "source": "Game Informer"
-  },
-  {
-    "ts": "2026-12-02T18:33:00+07:00",
-    "flow": "internet",
-    "category": "Game",
-    "title": "Video mới — Game Cực Hay: \"Bạn PHẢI CHƠI Tựa Game Này (Nếu Thích Paper, Please)\"",
-    "summary": "Video mới đăng tối 2/12 của Game Cực Hay giới thiệu một tựa game theo phong cách Paper, Please — dòng game mô phỏng giấy tờ, quyết định đạo đức từng ca.",
-    "content": "Game Cực Hay đăng video mới tối 2/12 giới thiệu một tựa game mà kênh cho rằng người chơi nhất định phải thử nếu yêu thích Paper, Please — dòng game mô phỏng công việc giấy tờ với những quyết định đạo đức nặng nề trong từng ca xử lý.\nVideo thuộc mạch nội dung giới thiệu game đáng chơi của kênh, không phải bản tin tổng hợp.",
-    "url": "https://www.youtube.com/watch?v=poMpxcAMUGE",
-    "image": "https://i.ytimg.com/vi/poMpxcAMUGE/hqdefault.jpg",
-    "source": "Game Cực Hay"
-  },
-  {
-    "ts": "2026-12-02T21:57:45+07:00",
-    "flow": "facebook",
-    "category": "Bảng tin cư dân",
-    "title": "Set cá rô đồng rim sẵn 165.000đ, nấu canh hay bún đều tiện",
-    "summary": "Một sạp trong chợ khu bán set cá rô đồng rim sẵn, đặc sản Hải Dương: 165.000đ/set gồm một hộp cá 400g và hai chai nước hầm xương cá, về chỉ việc nấu canh, bún hay ăn cùng cơm.",
-    "content": "Một sạp trong chợ khu bán set cá rô đồng rim sẵn, đặc sản Hải Dương, tiện cho người bận rộn: mua về cất tủ lạnh, đến bữa chỉ việc bỏ ra nấu.\n\nSet 165.000đ gồm: 01 hộp cá 400g và 02 chai nước hầm xương cá. Dùng nấu canh cá rô, bún hoặc bánh đa cá rô, hoặc ăn trực tiếp cùng cơm.\n\nThông tin liên hệ nằm trong bài gốc tại group.",
-    "url": "https://facebook.com/groups/1770535389850168/permalink/4804868306416846/",
-    "image": null,
-    "source": "Chợ cư dân"
-  },
-  {
-    "ts": "2026-12-02T21:54:13+07:00",
-    "flow": "facebook",
-    "category": "Bảng tin cư dân",
-    "title": "Gà ta thả vườn 105.000đ/kg, hỗ trợ làm sạch",
-    "summary": "Một sạp trong chợ khu bán gà ta thả vườn: gà trống 2,5–3kg và gà mái 1,9–2kg mỗi con, đồng giá 105.000đ/kg cả lông, hỗ trợ làm sạch và trả đủ lòng mề.",
-    "content": "Một sạp trong chợ khu bán gà trống và gà mái ta thả vườn, có sẵn ngày mai, ship tận phòng. Gà trống size 2,5–3kg/con, gà mái 1,9–2kg/con cả lông.\n\nĐồng giá 105.000đ/kg cả lông. Sạp hỗ trợ làm sạch, trả đủ tim gan lòng mề. Thịt chắc, ngọt, có trứng non; nấu canh, tần thuốc bắc, luộc hay rang gừng đều ngon.\n\nThông tin liên hệ nằm trong bài gốc tại group.",
-    "url": "https://facebook.com/groups/1770535389850168/permalink/4804864556417221/",
-    "image": null,
-    "source": "Chợ cư dân"
-  },
-  {
-    "ts": "2026-12-02T21:51:50+07:00",
-    "flow": "facebook",
-    "category": "Bảng tin cư dân",
-    "title": "Đồ quê sẵn: chuối tây, mật ong nhãn, nấm hương và mộc nhĩ",
-    "summary": "Một sạp trong chợ khu bán đồ quê sẵn: chuối tây 20.000–25.000đ/nải, dọc mùng làm sẵn 50.000đ/kg, lạc đỏ bóc tay 45.000đ/nửa cân, bánh đa và bún khô 35.000đ/kg, mật ong nhãn 140.000–200.000đ/chai, nấm hương 35.000đ/lạng, mộc nhĩ 30.000đ/2 lạng.",
-    "content": "Một sạp trong chợ khu bán đồ quê sẵn, đơn gửi sáng thứ 2.\n\nChuối tây: 20.000–25.000đ/nải. Dọc mùng làm sẵn: 50.000đ/kg, chia 2 túi. Lạc đỏ bóc tay: 45.000đ/nửa cân. Bánh đa Thái Bình: 35.000đ/kg. Bún khô sợi nhỏ: 35.000đ/kg.\n\nMật ong nhãn chai to 1,5 lít: 200.000đ. Mật ong nhãn chai nhỏ 1 lít: 140.000đ. Nấm hương cúc: 35.000đ/lạng. Mộc nhĩ: 30.000đ/2 lạng.\n\nThông tin liên hệ nằm trong bài gốc tại group.",
-    "url": "https://facebook.com/groups/1770535389850168/permalink/4804861093084234/",
-    "image": null,
-    "source": "Chợ cư dân"
-  },
-  {
-    "ts": "2026-12-02T21:50:31+07:00",
-    "flow": "facebook",
-    "category": "Bảng tin cư dân",
-    "title": "Cam Cao Phong Hòa Bình 70.000đ/2kg, loại VIP",
-    "summary": "Một sạp trong chợ khu bán cam Cao Phong Hòa Bình, cam lai xoàn vỏ rám già, ngọt lịm: 70.000đ/2kg loại VIP, trả đơn ngày mai.",
-    "content": "Một sạp trong chợ khu bán cam Cao Phong Hòa Bình, trả đơn ngày mai.\n\nCam lai xoàn vỏ rám già, ngọt lịm: 70.000đ/2kg, loại VIP.\n\nThông tin liên hệ nằm trong bài gốc tại group.",
-    "url": "https://facebook.com/groups/1770535389850168/permalink/4804859059751104/",
-    "image": null,
-    "source": "Chợ cư dân"
-  },
-  {
-    "ts": "2026-12-02T21:49:21+07:00",
-    "flow": "facebook",
-    "category": "Bảng tin cư dân",
-    "title": "Gạo ST25 lúa tôm 230.000đ/bao 10kg và gạo quê dẻo ngon",
-    "summary": "Một sạp trong chợ khu bán gạo quê: gạo ST25 lúa tôm Sóc Trăng 230.000đ/bao 10kg, gạo Bắc Hương 199.000đ/10kg, gạo Tám Thái 210.000đ/10kg; mua từ 20kg giảm 10.000đ/10kg, miễn ship tận cửa.",
-    "content": "Một sạp trong chợ khu bán các dòng gạo quê dẻo ngon, miễn ship tận cửa.\n\nGạo ST25 lúa tôm Sóc Trăng: 230.000đ/bao 10kg. Gạo Bắc Hương: 199.000đ/10kg. Gạo Tám Thái: 210.000đ/10kg.\n\nMua từ 20kg giảm 10.000đ/10kg.\n\nThông tin liên hệ nằm trong bài gốc tại group.",
-    "url": "https://facebook.com/groups/1770535389850168/permalink/4804857563084587/",
-    "image": null,
-    "source": "Chợ cư dân"
-  },
-  {
-    "ts": "2026-12-02T21:47:32+07:00",
-    "flow": "facebook",
-    "category": "Bảng tin cư dân",
-    "title": "Xúc xích phomai nhà làm 195.000đ/kg",
-    "summary": "Một sạp trong chợ khu bán xúc xích nhà làm: xúc xích phomai 195.000đ/kg (110.000đ/500g) và xúc xích ức gà nấm 190.000đ/kg (100.000đ/500g).",
-    "content": "Một sạp trong chợ khu bán xúc xích nhà làm, sạch và an toàn.\n\nXúc xích phomai: 195.000đ/kg, 110.000đ/500g. Xúc xích ức gà nấm: 190.000đ/kg, 100.000đ/500g.\n\nThông tin liên hệ nằm trong bài gốc tại group.",
-    "url": "https://facebook.com/groups/1770535389850168/permalink/4804854829751527/",
-    "image": null,
-    "source": "Chợ cư dân"
-  },
-  {
-    "ts": "2026-12-02T21:23:05+07:00",
-    "flow": "facebook",
-    "category": "Bảng tin cư dân",
-    "title": "Ổi lê giòn ngọt và lạc luộc chín",
-    "summary": "Một sạp trong chợ khu bán ổi lê giòn ngọt đậm và lạc luộc chín: ổi 75.000đ/2kg hoặc 110.000đ/3kg, lạc chín 55.000đ/kg.",
-    "content": "Một sạp trong chợ khu bán ổi lê và lạc luộc, hái chiều mai.\n\nỔi lê giòn ngọt đậm: 75.000đ/2kg, 110.000đ/3kg. Lạc luộc chín, đã nhặt sạch củ xấu và củ non: 55.000đ/kg.\n\nThông tin liên hệ nằm trong bài gốc tại group.",
-    "url": "https://facebook.com/groups/1770535389850168/permalink/4804816273088716/",
-    "image": null,
-    "source": "Chợ cư dân"
   }
 ]
