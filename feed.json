@@ -1,5 +1,16 @@
 [
   {
+    "ts": "2026-12-05T22:00:00+07:00",
+    "flow": "internet",
+    "category": "AI & Công nghệ",
+    "title": "Bài toán OpenAI \"vô tình\" giải luôn bài toán mở từ thập niên 1970",
+    "summary": "Trong bản thảo ω = 9/4 của một model OpenAI chưa phát hành, Or Zamir (Đại học Tel Aviv) và Ryan Williams (MIT) phát hiện model đã chứng minh trước một chặn dưới siêu tuyến tính cho bài toán element distinctness bằng mạch Boolean — bài toán mở từ đầu thập niên 1970. OpenAI không nêu bật kết quả này trong bài; phần mạch Boolean chưa được kiểm chứng bằng Lean và chưa qua bình duyệt.",
+    "content": "New Scientist (4/12) đưa tin: bản thảo \"The matrix multiplication exponent is nine fourths\" của một model OpenAI chưa phát hành — bản thảo chứng minh số mũ nhân ma trận ω = 9/4 — hóa ra còn chứa một kết quả khó hơn mà dường như không ai trong OpenAI để ý.\nOr Zamir (Đại học Tel Aviv) và Ryan Williams (MIT), khi đọc kỹ bản thảo, phát hiện model đã chứng minh trước một chặn dưới siêu tuyến tính cho bài toán element distinctness (kiểm tra mọi phần tử trong một danh sách có khác nhau không) bằng mạch Boolean. Chặn dưới tỉ lệ n·(log n)^a, trong khi các chặn dưới từng biết cho dạng bài này chỉ tuyến tính. Bài toán này mở từ đầu thập niên 1970; Williams gọi nó là \"hố đen nghiên cứu\".\nZamir nhận xét bản thảo viết kém, dài và rối, và không rõ có ai xem kỹ trước khi phát hành không. Lưu ý quan trọng: chỉ phần nhân ma trận của bản thảo được kiểm chứng bằng Lean; phần mạch Boolean là hệ quả được các nhà nghiên cứu bên ngoài rút ra, chưa được kiểm chứng bằng Lean và chưa qua bình duyệt — vẫn là tuyên bố cần thẩm định. Đây là diễn biến mới của câu chuyện ω = 9/4 đã được theo dõi từ 26/11.",
+    "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+    "image": null,
+    "source": "New Scientist"
+  },
+  {
     "ts": "2026-12-05T21:18:10+07:00",
     "flow": "facebook",
     "category": "Bảng tin cư dân",
@@ -3287,16 +3298,5 @@
     "url": "https://roboticsbusinessnews.com/news/16/4036/serve-robotics-introduces-shared-space-foundation-model-to-advance-physical-ai-for-delivery-robots.html",
     "image": "https://roboticsbusinessnews.com/uploads/articles/images_1_-4036.jpeg",
     "source": "Robotics Business News"
-  },
-  {
-    "ts": "2026-12-03T12:25:49+07:00",
-    "flow": "internet",
-    "category": "Bảo mật",
-    "title": "Lỗ hổng telnetd Netkit cho phép chiếm quyền root không cần đăng nhập (CVE-2026-141380, CVSS 9.8)",
-    "summary": "Nhà nghiên cứu Liad Levy công bố 2/12: bản vá Debian từ 2015 nới lỏng kiểm tra biến môi trường trong thương lượng Telnet, cho phép chèn biến như LD_PRELOAD trước khi đăng nhập; ảnh hưởng Debian 13, Ubuntu 25.04/25.10, Kali Rolling và Gentoo; chưa có bản vá chính thức.",
-    "content": "Nhà nghiên cứu Liad Levy đã công bố trên mailing list oss-security ngày 2/12 một lỗ hổng nghiêm trọng trong Netkit telnetd, mã CVE-2026-141380, điểm CVSS 9.8.\nGốc rễ là một bản vá Debian từ tháng 3/2015 nhằm đóng bug #237268, vô tình nới lỏng kiểm tra biến môi trường trong bộ xử lý thương lượng tùy chọn Telnet: daemon có thể chấp nhận biến môi trường do client cung cấp ngoài danh sách cho phép, trước cả bước xác thực. Khi telnetd chạy dưới quyền root, kẻ tấn công có thể chèn LD_PRELOAD để thực thi code trước khi hiện lời nhắc đăng nhập; với daemon không chạy root, Levy cũng xác minh được một đường vòng qua cơ chế xử lý credential của util-linux login 2.40+.\nCác gói telnetd và telnetd-ssl của Debian từ source 0.17-42 trở xuống bị ảnh hưởng; Levy xác minh khai thác thành công trên Debian 13 Trixie, Ubuntu 25.04, 25.10 và Kali Rolling, cùng một đường tấn công riêng trên cấu hình xinetd của Gentoo. Chưa có bản vá chính thức — khuyến nghị tắt dịch vụ telnet không dùng, giới hạn listener trong mạng quản lý tin cậy và rà soát cấu hình inetd/xinetd/systemd.",
-    "url": "https://cyberpress.org/critical-linux-telnetd-flaw/",
-    "image": "https://cyberpress.org/wp-content/uploads/2026/12/critical-linux-telnetd-flaw-could-let-hackers-gain-root-access-without-authentication1-6b10fcedb6b99.webp",
-    "source": "CyberPress"
   }
 ]
